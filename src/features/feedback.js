@@ -73,28 +73,46 @@
     form.append(label, words, trap, row, el('p', 'feedback-note', t.note));
     details.append(form);
 
-    words.addEventListener('input', () => {
-      send.disabled = !words.value.trim();
+    // A single explanation dialog serves many rooms. Keep each draft, including a pending submission,
+    // with the room where it was written. A late response must never clear a newer draft.
+    const drafts = new Map();
+    const pending = new Set();
+    const key = () => where().room;
+    function update() {
+      send.disabled = pending.has(key()) || !words.value.trim();
+      send.textContent = pending.has(key()) ? t.sending : t.send;
       status.textContent = '';
+      delete status.dataset.result;
+    }
+    const showDraft = () => {
+      words.value = drafts.get(key()) ?? '';
+      trap.value = '';
+      update();
+    };
+    document.addEventListener('wonderlattice:room', showDraft);
+    words.addEventListener('input', () => {
+      drafts.set(key(), words.value);
+      update();
     });
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
-      if (!words.value.trim() || send.textContent === t.sending) return;
-      send.disabled = true;
-      send.textContent = t.sending;
-      status.textContent = '';
-      const result = await post({ message: words.value, trap: trap.value, lang: W.lang, ...where() });
-      send.textContent = t.send;
-      status.textContent = t[result];
-      status.dataset.result = result;
+      const room = key(),
+        message = words.value;
+      if (!message.trim() || pending.has(room)) return;
+      pending.add(room);
+      update();
+      const result = await post({ message, trap: trap.value, lang: W.lang, ...where() });
+      pending.delete(room);
+      if (result === 'sent' && drafts.get(room) === message) drafts.delete(room);
+      if (key() !== room) return;
+      update();
+      if (words.value !== message) return;
       if (result === 'sent') words.value = '';
       send.disabled = !words.value.trim();
+      status.textContent = t[result];
+      status.dataset.result = result;
     });
-    // A dialog that closes forgets the last result; unsent words stay, in case the visitor comes back for them.
-    host.closest('dialog')?.addEventListener('close', () => {
-      status.textContent = '';
-      delete status.dataset.result;
-    });
+    host.closest('dialog')?.addEventListener('close', update);
   }
 
   W.feedback = {

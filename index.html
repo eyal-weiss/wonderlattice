@@ -194,9 +194,11 @@
               <button class="button" id="home-surprise">
                 <span aria-hidden="true">⚄</span> <span data-t="home.surprise">Surprise me</span>
               </button>
+              <button class="button" data-jump="room-list-title" data-t="home.browse">Browse by theme</button>
               <p id="whats-new" class="whats-new" hidden></p>
             </div>
           </div>
+          <button id="featured-room" hidden></button>
         </div>
         <!-- The route: room 1, 2, 3… joined by one line, each in its theme's colour. -->
         <section
@@ -211,7 +213,8 @@
         </section>
         <div class="map-key" id="map-key"></div>
         <section class="room-list" aria-labelledby="room-list-title">
-          <h2 id="room-list-title" data-t="map.listTitle">All experiments</h2>
+          <h2 tabindex="-1" id="room-list-title" data-t="map.listTitle">All experiments</h2>
+          <button class="button back-to-map" data-jump="home-title" data-t="home.back">Back to map</button>
           <div class="room-list-themes" id="room-list"></div>
         </section>
       </main>
@@ -409,7 +412,7 @@
           aria-label="Starting patterns"
           data-t-attr="aria-label:motion.presetsLabel"
         ></div>
-        <div class="connection">
+        <div class="connection" id="motion-connection">
           <p data-t="motion.connectionHtml">
             <strong>What if a drawing had a voice?</strong> Follow the connection between circular motion, waves, and
             sound.
@@ -656,6 +659,10 @@
       <p class="display-note" data-t="display.contrastNote">
         Brighter text, stronger outlines. It comes on by itself when your device asks for more contrast.
       </p>
+      <label class="toggle display-contrast">
+        <input type="checkbox" id="include-language" checked />
+        <span data-t="display.includeLanguage">Include the language in copied links</span>
+      </label>
       <p class="display-note" data-t="display.note">
         Your choice is kept in this browser. Words drawn inside the pictures keep their size; to enlarge everything,
         pictures included, use your browser’s zoom.
@@ -790,6 +797,7 @@
     <!-- /languages -->
     <script src="./src/core/stage.js"></script>
     <script src="./src/features/guests.js"></script>
+    <script src="./src/features/threads.js"></script>
     <script src="./src/features/trail.js"></script>
     <script src="./src/features/feedback.js"></script>
     <script src="./src/rooms/motion/model.js"></script>

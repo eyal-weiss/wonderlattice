@@ -3,6 +3,8 @@
 // «نرد» (die), «مسار» (path) and «جرس» (bell) masculine: كرة واحدة، كرتان، 3 كرات، 11 كرة، 2,000 كرة. The words in
 // the picture follow the page's right-to-left direction; only the spinner's axis numbers are drawn left to right.
 Wonderlattice.defineText('galton', 'ar', {
+  concept: 'لوح غالتون',
+  playQuestion: 'لماذا ترسم قفزات الكرات العشوائية شكل جرس؟',
   eyebrow: 'الاحتمالات',
   name: 'الشكل المختبئ داخل العشوائية',
   tagline: 'كل كرة ترتدّ يسارًا أو يمينًا عشوائيًا. ومعًا تبني الكرات الجرس نفسه في كل مرة.',

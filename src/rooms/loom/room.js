@@ -18,6 +18,7 @@
   const PICKS_PER_SECOND = 6;
   const HEAD_START = 0.6; // the share of the cloth already woven when weaving starts, so it never opens bare
   const reduced = W.prefersReducedMotion();
+  let changed = null;
   let layout = null; // the last drawn geometry, for clicks on the tie-up
 
   const yarn = (s, dark) => PALETTES[s.palette][dark ? 0 : 1];
@@ -105,7 +106,7 @@
   }
 
   /** The cloth, with `picks` passes woven since weaving started on top of the head start. */
-  function drawCloth(ctx, s, box, picks) {
+  function drawCloth(ctx, s, box, picks, mark) {
     const k = Math.max(7, Math.min(14, box.width / 26));
     const columns = Math.floor(box.width / k),
       rows = Math.floor(box.height / k),
@@ -147,6 +148,18 @@
           warpThread(x, y, k, shade(warp, 0.6));
           weftThread(x, y, k, weft);
         }
+        if (
+          mark &&
+          L.orders[s.threading][j % L.orders[s.threading].length] === mark.shaft &&
+          L.orders[s.treadling][i % L.orders[s.treadling].length] === mark.treadle
+        ) {
+          ctx.strokeStyle = '#15151e';
+          ctx.lineWidth = 3;
+          ctx.strokeRect(x + 1, y + 1, k - 2, k - 2);
+          ctx.strokeStyle = '#ffce45';
+          ctx.lineWidth = 1.5;
+          ctx.strokeRect(x + 1, y + 1, k - 2, k - 2);
+        }
       }
     }
     // The shuttle carrying the next pass across.
@@ -169,7 +182,7 @@
     ctx.fillRect(0, 0, width, height);
     layout = measure(width, height);
     const picks = reduced ? Infinity : clock * PICKS_PER_SECOND;
-    const weaving = drawCloth(ctx, s, layout.cloth, picks);
+    const weaving = drawCloth(ctx, s, layout.cloth, picks, changed);
     drawDraft(ctx, s, layout.draft, weaving);
     ctx.fillStyle = '#98aab7';
     ctx.font = '600 11px system-ui';
@@ -230,6 +243,7 @@
   }
 
   function toggle(s, stage, treadle, shaft) {
+    changed = { treadle, shaft };
     s.tieup ^= 1 << (treadle * L.SHAFTS + shaft);
     stage.setChosen(-1);
     stage.refresh();
@@ -316,6 +330,7 @@
       );
       panel.querySelectorAll('[data-select]').forEach((input) =>
         input.addEventListener('change', () => {
+          changed = null;
           s[input.dataset.select] = Number(input.value);
           stage.setChosen(-1);
           stage.sync();
@@ -334,14 +349,18 @@
     draw,
     preview,
     trailCanvas,
-    onPreset: announce,
+    enter() {
+      changed = null;
+    },
+    onPreset(s) {
+      changed = null;
+      announce(s);
+    },
 
     /** "Surprise me": a random tie-up whose threads all interlace, with floats of at most three. */
     action(s, stage) {
-      let next;
-      do next = Math.floor(Math.random() * 65536);
-      while (next === s.tieup || L.longestFloat({ ...s, tieup: next }) > 3);
-      s.tieup = next;
+      changed = null;
+      s.tieup = L.surprise(s);
       stage.setChosen(-1);
       stage.refresh();
       stage.draw();

@@ -109,6 +109,8 @@
   }
 
   const Wonderlattice = {
+    // Built room pages sit two or three directories below the assets. Disk copies stay relative.
+    asset: (path) => (document.documentElement.dataset.room ? '/' : './') + path,
     TAU: Math.PI * 2,
     $,
     clamp: (x, a, b) => Math.max(a, Math.min(b, x)),
@@ -200,34 +202,44 @@
         const words = Wonderlattice.languageFiles?.[lang]?.includes(id)
           ? [`./src/lang/${lang}/${id}.js${version ? `?v=${version}` : ''}`]
           : [];
-        const scripts = [...card.scripts.slice(0, -1), ...words, card.scripts.at(-1)];
-        const elements = [
-          ...card.styles
-            .filter((href) => !arrived.has(href))
-            .map((href) => Object.assign(document.createElement('link'), { rel: 'stylesheet', href })),
-          ...scripts
-            .filter((src) => !arrived.has(src))
-            .map((src) => Object.assign(document.createElement('script'), { src, async: false })),
-        ];
-        let left = elements.length;
-        // A file that didn't arrive, or a room whose code arrived but didn't define it: a later try starts again.
-        const fail = () => {
-          delete loading[id];
-          left = -1; // report once
-          reject(new Error(`Could not load the ${id} room`));
-        };
-        if (!left) return fail();
-        for (const element of elements) {
-          const address = element.getAttribute(element.localName === 'link' ? 'href' : 'src');
-          element.onerror = () => left >= 0 && fail();
-          element.onload = () => {
-            arrived.add(address);
-            if (--left !== 0) return;
-            if (waiting.has(byId[id])) fail();
-            else resolve(byId[id]);
-          };
-          document.head.append(element);
-        }
+        // Fetch prerequisites together, but never execute the definition with missing words, model or styles.
+        // Wait for all outstanding requests before allowing a retry to avoid registering a dictionary twice.
+        const load = (address, style = false) =>
+          new Promise((done, fail) => {
+            if (arrived.has(address)) return done();
+            const url = Wonderlattice.asset(address.slice(2));
+            const element = style
+              ? Object.assign(document.createElement('link'), { rel: 'stylesheet', href: url })
+              : Object.assign(document.createElement('script'), { src: url, async: false });
+            element.onload = () => {
+              arrived.add(address);
+              done();
+            };
+            element.onerror = () => {
+              element.remove();
+              fail(new Error('Could not load ' + address));
+            };
+            document.head.append(element);
+          });
+        const definition = card.scripts.at(-1);
+        Promise.allSettled([
+          ...card.styles.map((href) => load(href, true)),
+          ...[...card.scripts.slice(0, -1), ...words].map((src) => load(src)),
+        ])
+          .then(async (results) => {
+            const failed = results.find((r) => r.status === 'rejected');
+            if (failed) throw failed.reason;
+            await load(definition);
+            if (waiting.has(byId[id])) {
+              arrived.delete(definition);
+              throw new Error('Room did not register: ' + id);
+            }
+            resolve(byId[id]);
+          })
+          .catch((error) => {
+            delete loading[id];
+            reject(error);
+          });
       }));
     },
 
@@ -249,22 +261,22 @@
      */
     published: (id) => Object.values(Wonderlattice.languageFiles ?? {}).every((files) => files.includes(id)),
 
-    /**
-     * The page language, fixed for the whole visit: ?lang=he, then a saved
-     * choice, then English; only languages that are defined count. Changing
-     * language reloads the page, so rooms can read their words once.
-     */
+    /** The Spanish path explicitly requests Spanish. Unqualified links honor the recipient's choice. */
+    requestedLanguage() {
+      try {
+        return (
+          new URLSearchParams(location.search).get('lang') ||
+          (document.documentElement.dataset.language === 'es' && 'es') ||
+          localStorage.getItem('wonderlattice.lang') ||
+          localStorage.getItem('wonderloom.lang')
+        );
+      } catch {
+        return null; // Storage unavailable, or a Node test.
+      }
+    },
     get lang() {
       if (chosenLang) return chosenLang;
-      let asked = null;
-      try {
-        asked =
-          new URLSearchParams(location.search).get('lang') ||
-          localStorage.getItem('wonderlattice.lang') ||
-          localStorage.getItem('wonderloom.lang'); // the site's earlier name
-      } catch {
-        /* no address or storage (e.g. Node tests) */
-      }
+      const asked = Wonderlattice.requestedLanguage();
       chosenLang = asked && languages[asked] ? asked : 'en';
       return chosenLang;
     },
@@ -352,7 +364,7 @@
       return (extras[path] ??= new Promise((resolve, reject) => {
         const version = Wonderlattice.fileVersions?.[path];
         const script = Object.assign(document.createElement('script'), {
-          src: `./${path}${version ? `?v=${version}` : ''}`,
+          src: Wonderlattice.asset(path) + (version ? `?v=${version}` : ''),
         });
         script.onload = resolve;
         script.onerror = () => {
@@ -441,10 +453,18 @@
     isWeb: () => /^https?:$/.test(location.protocol),
 
     /** A link to these settings. On the published site each room has a share page with its own link preview. */
-    shareLink: (params) =>
-      params.get('room') && document.querySelector('meta[name="wonderlattice-room-pages"]')
-        ? `${location.origin}/room/${params.get('room')}/#${params}`
-        : location.origin + location.pathname + '#' + params.toString(),
+    includeLanguage: () => $('include-language').checked,
+    shareLink(params, language = true) {
+      const spanish =
+        language &&
+        Wonderlattice.lang === 'es' &&
+        document.querySelector('meta[name="wonderlattice-es-pages"]')?.content.split(' ').includes(params.get('room'));
+      const path =
+        params.get('room') && document.querySelector('meta[name="wonderlattice-room-pages"]')
+          ? (spanish ? '/es' : '') + '/room/' + params.get('room') + '/'
+          : location.pathname;
+      return location.origin + path + (language ? '?lang=' + Wonderlattice.lang : '') + '#' + params;
+    },
 
     /** Copy text, falling back to a dialog with the text selected for manual copying. */
     async copyText(text, { copied, description }) {

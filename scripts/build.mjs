@@ -112,8 +112,7 @@ const version = (path) =>
     .digest('hex')
     .slice(0, 10);
 
-// The published site loads each room only when it's needed: when it's opened, or when its card comes into view on
-// the home map. The page itself carries just the cards (src/rooms/cards.js, read from the rooms by
+// The published site loads each room when it opens. The map uses thumbnails. The page itself carries just the cards (src/rooms/cards.js, read from the rooms by
 // scripts/room-cards.mjs), so it stays small however many rooms there are. A room with its own layout stays in the
 // page, since its panel and tools are there from the start. Opened from disk, and in the standalone file, every
 // room still loads with the page.
@@ -185,7 +184,6 @@ for (const path of [...scripts, 'src/rooms/cards.js'])
   published = published.replace(`src="./${path}"`, `src="./${path}?v=${version(path)}"`);
 if (lazy.some(({ id }) => published.includes(`/src/rooms/${id}/`)))
   throw new Error('The published page still loads a room that should load on demand');
-writeFileSync(join(dist, 'index.html'), published);
 
 // A share page per room (/room/<id>/): link previews read no further than the address before "#", so a
 // link to #room=dice looks like any other link to the site. These pages carry the room's own title,
@@ -205,10 +203,94 @@ writeFileSync(
 })();
 `,
 );
+const W = globalThis.Wonderlattice;
+// readCards runs in an isolated browser. The build's own registry needs the same ids for related links.
+W.defineCards(cards);
+await import(pathToFileURL(join(root, 'src/features/threads.js')).href);
+const pilots = roomIds.filter((id) => W.published(id) && W.text(id).concept);
+for (const id of pilots) await import(pathToFileURL(join(root, `src/lang/es/${id}.js`)).href);
+
+// Share controls need to know which URLs have a localized preview.
+const localized = '<meta name="wonderlattice-es-pages" content="' + pilots.join(' ') + '" />';
+published = published.replace('<meta name="twitter:card"', localized + '\n    <meta name="twitter:card"');
+writeFileSync(join(dist, 'index.html'), published);
+
+function referencePage(id, lang, image) {
+  const raw = W.dictionaries()[id][lang];
+  if (
+    ![raw?.concept, raw?.name, raw?.playQuestion, raw?.tagline, raw?.insight?.title, raw?.insight?.html].every(
+      (s) => typeof s === 'string' && s.trim(),
+    )
+  )
+    throw new Error('Incomplete ' + lang + ' page for ' + id);
+  W.lang = lang;
+  const t = W.text(id);
+  const title = attr(t.concept + ' · ' + t.name + ' · Wonderlattice');
+  const path = (code) => (code === 'es' ? '/es' : '') + '/room/' + id + '/';
+  const href = SITE + path(lang);
+  const description = attr(t.playQuestion + ' ' + t.tagline);
+  // Never interpolate translated markup into the document. Rebuild paragraphs as text and allow
+  // only the sources in the English dictionary. The interactive explanation keeps its full formatting.
+  const plain = (html) => attr(html.replace(/<[^>]*>/g, '')).replace(/&amp;(#\d+|#x[\da-f]+|[a-z]+);/gi, '&$1;');
+  const paragraphs = [...t.insight.html.split(/<details\b/)[0].matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)]
+    .map(([, p]) => `<p>${plain(p)}</p>`)
+    .join('');
+  const links = (html) => [...html.matchAll(/<a [^>]*href="(https:[^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
+  const sources = links(W.dictionaries()[id].en.insight.html)
+    .map(([, url, label]) => {
+      const translated = links(t.insight.html).find((m) => m[1] === url);
+      return `<a href="${attr(url.replaceAll('&amp;', '&'))}">${plain(translated?.[2] || label)}</a>`;
+    })
+    .join(' · ');
+  if (!sources || !paragraphs) throw new Error('Missing reference material for ' + id);
+  const related = W.related(id)
+    .map(
+      ({ to }) =>
+        `<a href="${lang === 'es' && pilots.includes(to) ? '/es' : ''}/room/${to}/?lang=${lang}">${attr(words[lang]?.[to]?.name ?? words.en[to].name)}</a>`,
+    )
+    .join(' · ');
+  if (!related) throw new Error('Missing related rooms for ' + id);
+  const article = `<article id="reference" data-title="${title}" lang="${lang}">
+    <h2>${attr(t.concept)}</h2><p>${attr(t.playQuestion)}</p>
+    <details><summary>${attr(t.insight.title)}</summary>${paragraphs}<p>${sources}</p></details>
+    <p>${related}</p></article>`;
+  const head = `<title>${title}</title>
+    <meta name="theme-color" content="#f4f5f0" />
+    <meta name="description" content="${description}" />
+    <link rel="canonical" href="${href}" />
+    <link rel="alternate" hreflang="en" href="${SITE}${path('en')}" />
+    <link rel="alternate" hreflang="es" href="${SITE}${path('es')}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="${title}" />
+    <meta property="og:description" content="${description}" />
+    <meta property="og:url" content="${href}" />
+    <meta property="og:image" content="${SITE}/${image}" />
+    <meta name="wonderlattice-room-pages" content="1" />
+    ${localized}
+    `;
+  const file = published
+    .replace(
+      '<html lang="en">',
+      `<html lang="${lang}" data-language="${lang}" data-room="${id}" data-home-title="${attr(html.match(/<title [^>]*>(.*?)<\/title>/)[1])}">`,
+    )
+    .replace(/<title [\s\S]*?(?=<meta name="twitter:card")/, () => head)
+    .replaceAll('="./', '="/')
+    .replace('<main id="home"', '<main hidden id="home"')
+    .replace('<footer', () => article + '\n    <footer');
+  if (!file.includes('id="reference"')) throw new Error('Missing reference page anchor');
+  mkdirSync(join(dist, path(lang)), { recursive: true });
+  writeFileSync(join(dist, path(lang), 'index.html'), file);
+  W.lang = 'en';
+}
+
 for (const id of roomIds) {
   const t = globalThis.Wonderlattice.text(id);
   const name = t.name ?? t.title;
   const image = existsSync(join(root, `assets/rooms/${id}.jpg`)) ? `assets/rooms/${id}.jpg` : 'assets/social.jpg';
+  if (pilots.includes(id)) {
+    for (const lang of ['en', 'es']) referencePage(id, lang, image);
+    continue;
+  }
   mkdirSync(join(dist, 'room', id), { recursive: true });
   writeFileSync(
     join(dist, 'room', id, 'index.html'),
@@ -244,6 +326,7 @@ for (const id of roomIds) {
 // published room (Wonderlattice.published: on the map, in every language). A room still waiting for translations
 // joins the sitemap when it joins the map. Without these files, the host answers both addresses with the home page.
 const listed = ['/', ...roomIds.filter((id) => globalThis.Wonderlattice.published(id)).map((id) => `/room/${id}/`)];
+listed.push(...pilots.map((id) => `/es/room/${id}/`));
 writeFileSync(
   join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>
@@ -257,6 +340,6 @@ writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nDisallow: /api/\n\nSitem
 const kb = (text) => (Buffer.byteLength(text) / 1024).toFixed(0) + ' KB';
 console.log(
   `Built dist/ (${scripts.length} scripts, ${styles.length} stylesheets, ${roomIds.length} room share pages, ` +
-    `a sitemap of ${listed.length - 1} published rooms; ${lazy.length} rooms load on demand)`,
+    `a sitemap of ${listed.length - 1} experiment pages; ${lazy.length} rooms load on demand)`,
 );
 console.log(`Built dist/wonderlattice-standalone.html (${kb(standalone)})`);

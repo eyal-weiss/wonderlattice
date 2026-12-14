@@ -51,7 +51,7 @@ test('a room never offers a room waiting for its translations as the next stop',
   await page.reload();
   await expectRoom(page, 'cheaters');
   expect(await page.evaluate((id) => globalThis.Wonderlattice.published(id), target)).toBe(false);
-  await expect(page.locator('#connection')).toBeHidden();
+  await expect(page.locator('#connection button')).not.toHaveAttribute('data-go', target);
 });
 
 test('today, the rooms on the map are those every language has words for', async ({ page }) => {

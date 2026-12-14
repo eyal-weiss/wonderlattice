@@ -7,15 +7,7 @@
  */
 (() => {
   const W = Wonderlattice;
-  let asked = null;
-  try {
-    asked =
-      new URLSearchParams(location.search).get('lang') ||
-      localStorage.getItem('wonderlattice.lang') ||
-      localStorage.getItem('wonderloom.lang'); // the site's earlier name
-  } catch {
-    /* no address or storage */
-  }
+  const asked = W.requestedLanguage();
   const files = asked && Object.hasOwn(W.languageFiles ?? {}, asked) ? W.languageFiles[asked] : null;
   if (!files) return;
   // On the published site the build adds a fingerprint per file, so a browser never mixes old and new words.
@@ -24,6 +16,6 @@
     // A room the published site loads on demand brings its words when it comes (Wonderlattice.loadRoom).
     if (W.loadsLater(scope)) continue;
     const version = versions[scope] ? `?v=${versions[scope]}` : '';
-    document.write(`<script src="./src/lang/${asked}/${scope}.js${version}"></script>`);
+    document.write(`<script src="${W.asset('src/lang/')}${asked}/${scope}.js${version}"></script>`);
   }
 })();

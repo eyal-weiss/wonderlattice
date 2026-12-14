@@ -14,6 +14,7 @@
 
   const settings = Object.create(null); // room id → live settings object
   const chosen = Object.create(null); // room id → highlighted preset index, or -1
+  let pendingFrame = false;
   let room = null; // the stage room being shown, or null
   let playing = !reduced,
     clock = 0,
@@ -90,7 +91,7 @@
   /** A room's starting settings, once its code is here (on the published site, when it's first opened). */
   function adopt(r) {
     if (!isStageRoom(r) || !W.isLoaded(r.id) || settings[r.id]) return;
-    settings[r.id] = { ...r.defaults };
+    settings[r.id] = structuredClone(r.defaults);
     chosen[r.id] = r.defaultPreset ?? 0;
   }
 
@@ -102,6 +103,11 @@
     bindInput();
     new ResizeObserver(size).observe(canvas.parentElement);
     document.addEventListener('visibilitychange', () => (last = 0));
+  }
+
+  function animate() {
+    if (!room || room.drawOnChange || pendingFrame) return;
+    pendingFrame = true;
     requestAnimationFrame(frame);
   }
 
@@ -133,6 +139,7 @@
     panel.querySelectorAll('[data-check]').forEach((input) =>
       input.addEventListener('change', () => {
         settings[room.id][input.dataset.check] = input.checked;
+        sync();
         draw();
       }),
     );
@@ -182,6 +189,7 @@
   /** Show a stage room. Called by the app after navigation bookkeeping. */
   function enter(next) {
     room = next;
+    animate();
     // Touch: a finger on the canvas scrolls the page unless the room drags there (pointer.drag).
     canvas.dataset.touch = next.pointer?.drag === true ? 'drag' : 'scroll';
     clock = 0;
@@ -203,7 +211,7 @@
     labelBigScreen();
     // A canvas that takes keys is an interactive widget, not a picture: screen readers then pass keys
     // through to it. The visible tip describes how to use it.
-    const interactive = !!(room.pointer && (room.pointer.arrow || room.pointer.key || room.pointer.down));
+    const interactive = !!(room.pointer && (room.pointer.arrow || room.pointer.key));
     canvas.setAttribute('role', interactive ? 'application' : 'img');
     canvas.tabIndex = interactive ? 0 : -1;
     if (interactive) {
@@ -220,7 +228,7 @@
       b.className = 'scene-preset';
       b.innerHTML = `<span class="number" aria-hidden="true">${p.badge}</span><strong>${p.name}</strong><span>${p.note}</span>`;
       b.addEventListener('click', () => {
-        Object.assign(settings[room.id], p.settings);
+        Object.assign(settings[room.id], structuredClone(p.settings));
         chosen[room.id] = index;
         clock = 0;
         room.onPreset?.(settings[room.id], stage);
@@ -229,10 +237,6 @@
       });
       presets.appendChild(b);
     });
-    $('connection').innerHTML =
-      `<p>${room.connection.html}</p><button class="button" data-go="${room.connection.go}">${room.connection.label}</button>`;
-    // A room still waiting for its translations isn't offered as the next stop (see W.published).
-    $('connection').hidden = !W.published(room.connection.go);
     renderControls();
     room.enter?.(settings[room.id], stage);
     size();
@@ -255,7 +259,7 @@
   }
 
   /** The link "Copy this exploration" copies, and "Send to phones" shows. */
-  const link = () => W.shareLink(new URLSearchParams({ room: room.id, ...settings[room.id] }));
+  const link = (language = true) => W.shareLink(W.app.params(), language);
 
   function bindTransport() {
     $('scene-focus').addEventListener('click', () => W.bigScreen.set(!W.bigScreen.on));
@@ -291,8 +295,8 @@
     });
     $('scene-share').addEventListener('click', () => {
       const web = W.isWeb();
-      const s = settings[room.id];
-      const text = web ? link() : words().shareText(room.title) + '\n' + JSON.stringify(s, null, 2);
+      const s = W.app.snapshot();
+      const text = web ? link(W.includeLanguage()) : words().shareText(room.title) + '\n' + JSON.stringify(s, null, 2);
       W.copyText(text, {
         copied: web ? words().linkCopied : words().settingsCopied,
         description: web ? words().linkDescription : words().settingsDescription,
@@ -346,7 +350,7 @@
       if (!drag) room?.pointer?.leave?.();
     });
     canvas.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') return void room?.pointer?.escape?.();
+      if (e.key === 'Escape') return void room?.pointer?.escape?.(settings[room.id], stage);
       if (e.code === 'Space') {
         // Space plays and pauses, except in still rooms, which have no Pause.
         e.preventDefault();
@@ -370,6 +374,8 @@
   }
 
   function frame(ms) {
+    pendingFrame = false;
+    if (!room || room.drawOnChange) return;
     const dt = last ? Math.min(0.035, (ms - last) / 1000) : 0;
     last = ms;
     if (room && !document.hidden && !document.querySelector('dialog[open]') && playing) {
@@ -377,6 +383,6 @@
       room.step?.(dt, settings[room.id], stage);
       draw();
     }
-    requestAnimationFrame(frame);
+    animate();
   }
 })();

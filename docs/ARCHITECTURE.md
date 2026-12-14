@@ -29,6 +29,7 @@ src/
   core/stage.js            the shared stage used by canvas rooms (#new-room)
   core/app.js              home map, room switching, history and shared links, dialogs, trail and agent wiring; runs last
   features/guests.js       renders a room's mathematician visitors
+  features/threads.js      related rooms and the idea behind each connection
   features/trail.js        My trail (localStorage, export/import)
   features/feedback.js     the feedback box: a message to the maker, at the end of each explanation and in About
   rooms/<id>/model.js      the room's mathematics: pure functions, no DOM, unit-tested in Node
@@ -74,6 +75,13 @@ map, a list names every room by theme. A new room joins the route where it adds 
 `tests/unit/route.test.mjs` checks that neighbours never share a theme, that every theme appears among the first ten
 rooms, and that every room has its pictures (each at most 20 KB); `tests/browser/rooms.spec.js` checks that each
 room sits next to the one before it at four screen widths.
+
+**Other ways in.** Browse by theme and the map key move focus to the list or a theme heading. A monthly
+invitation uses an existing thumbnail, so only a hover or keyboard focus needs a full card image.
+The numbered route is independent of the paths in `src/features/threads.js`. Adjacent ids on each path are
+related in both directions. Its first two ids name the shared `app.threads` dictionary entry. The room suggests
+an unvisited neighbor when possible. My trail draws from the same paths and favors rooms outside the saved collection.
+The browser checks cover incoming links, two or three choices per published room and walks of at least ten rooms.
 
 **Rooms wait for their translations.** A new room arrives in English and its translations follow, so until every
 language has its words (a file in `src/lang/<code>/`, listed in `src/lang/languages.js` by `npm run i18n:sync`), the
@@ -137,20 +145,22 @@ Optional hooks, all given `(settings, stage)` unless noted: `bindControls(panel,
 `readouts(s)` to update status text, `step(dt, s, stage)` per animation frame, `action` for the third transport
 button, `reset` for "Start again", `onPreset`, `onInput`, `enter` when the room opens, `pointer: { down, move, up, leave, escape, arrow, key }` (`key(event, s, stage)` receives
 other keys pressed on the canvas and returns true when it handled one; `down` also receives the pointer event, and
-`up(event)` the pointerup or pointercancel event, so a room can ignore other buttons and cancelled gestures), `extraSettings()` / `restore(saved, s, stage)` for trail state that isn't in `settings`, and
+`up(event)` the pointerup or pointercancel event, so a room can ignore other buttons and canceled gestures), `extraSettings()` / `restore(saved, s)` for extra state (see Shared links), and
 `silence()` / `soundOn()` for rooms that make sound, and `preview(ctx, width, height)` to draw the room's picture for
 the map and link previews, made by `npm run previews` (by default the picture shows `draw()` with `defaults` plus optional `previewSettings`, at clock 0; a room whose `draw`
 touches the page or needs set-up must supply `preview`).
 
 Stage extras:
 
-- `still: true` hides Pause, for turn-based rooms with no continuous animation.
+- `still: true` hides Pause. Some still rooms animate briefly. Add `drawOnChange: true` only for a room
+  with no animation at all, such as shots. The stage redraws on layout and control changes. A custom action
+  that changes the picture must request `stage.draw()`. Supply a text outcome in the panel or scene status.
 - `trailCanvas(s, stage)` returns a canvas to save as the trail picture, e.g. a finished drawing rather than a
   mid-animation frame.
 - `pointer.drag` says where a finger drags instead of scrolling the page. Leave it out for rooms that only take taps
   (the canvas then scrolls like the rest of the page); `true` for rooms that drag anywhere on the canvas; or a function
   `(p, s, stage) => boolean` for rooms that drag only in places, such as the plane's left picture.
-- A room with any `pointer` hook gets an interactive canvas (`role="application"`, described by the visible tip), so
+- A room with a `pointer.arrow` or `pointer.key` handler gets an interactive canvas (`role="application"`, described by the visible tip), so
   keep the tip's keyboard hints accurate.
 - Call `Wonderlattice.announce(text)` when a result settles, so screen readers hear it once. Don't put `role="status"` on
   panels that are rebuilt often.
@@ -229,7 +239,7 @@ a phone: nothing may stick out, every control must be reachable, and all page te
 ## The feedback box
 
 Each room's explanation ends with a closed line, "Send a message to the maker", and About has one too
-(`src/features/feedback.js`). Nothing is sent until the visitor presses Send. Then the words, the page they came from
+(`src/features/feedback.js`). Drafts stay in memory, separately for each room and form. Nothing is sent until the visitor presses Send. Then the words, the page they came from
 (`place`: an explanation or About, and the room) and the page language go, as JSON, to `/api/feedback` on the site's
 own address, so the Content-Security-Policy (`connect-src 'self'`) needs no change.
 
@@ -266,7 +276,7 @@ Tests: `tests/unit/feedback.test.mjs` runs the function against a stand-in GitHu
 4. Optionally add a visitor: a drawn `sketch` (below) needs no image rights. A photograph goes in `portraits/`, with
    its source and rights in `docs/PORTRAITS.md`.
 5. Add a browser test for its surprise. Mention it in the page `description` and the README if it deserves it.
-6. Optional: add trail `bridges` in `src/features/trail.js`, and room-specific CSS in `src/rooms/<id>/room.css`
+6. Add related destinations in `src/features/threads.js` and translate the connecting idea. Optionally add room-specific CSS in `src/rooms/<id>/room.css`
    (`npm run rooms` links it; the build inlines it). Size its text in rem and give it high-contrast rules (see
    Display settings).
 7. Run `npm run previews -- <id>` and commit what it makes: the room's picture on the home map
@@ -286,8 +296,8 @@ when it's needed, so the page stays small however many rooms there are:
   files. `scripts/room-cards.mjs` reads the cards from the rooms themselves, by running the page's scripts in Node
   against a browser that does nothing, so there's nothing extra to keep up to date. The published `index.html` loads
   the cards in place of the rooms' `<script>` and `<link>` tags.
-- `Wonderlattice.loadRoom(id)` brings a room's files once, in order: its model, its words (English, then the page
-  language), then its code, and its stylesheet. The app calls it when a room is opened (from the map, the room bar, a
+- `Wonderlattice.loadRoom(id)` fetches the independent model, English and translated dictionaries and styles
+  together. Once they all succeed it loads the room definition. A retry reuses the successful files. The app calls it when a room is opened (from the map, the room bar, a
   shared link or the trail) and waits for it; a room that finishes loading after the visitor has moved on stays shut,
   and one that can't load says so. The home map needs no room's code: its pictures are small ready-made images
   (`assets/rooms/thumbs/`), loaded as they come into view. A room with its own layout (the drawing room) stays in the
@@ -302,13 +312,25 @@ load as they come into view.
 
 ## Shared links and saved moments are public contracts
 
-Link previews (Facebook, WhatsApp, X) read no further than the address before `#`, so the build also makes a share page
-per room, `dist/room/<id>/index.html`, with the room's own title, tagline and picture (`assets/rooms/<id>.jpg`, made by
-`npm run previews`). It forwards to `/#room=<id>…`, keeping the settings after `#` and `?lang=`. On the built site
-"Copy this exploration" links to the share page (`/room/<id>/#room=<id>&…`); opened from disk it links to the page
-itself. Both kinds of link keep working. The build also writes `dist/sitemap.xml`, listing the home page and the share page of every
-published room (`Wonderlattice.published`), and `dist/robots.txt`, which points search engines to it; a room joins the
-sitemap when it joins the map.
+The app takes a detached copy of the settings for My trail, copying, classroom QR codes and language changes.
+Stage rooms declare numeric `ranges` and boolean defaults. Extra numeric fields such as camera angles or a Sudoku
+board come from `extraSettings()`, which must also work before the room opens. Use `readLink(query, saved)` for
+other formats such as a list of block centers. Validate these values in `restore(saved, settings)` before using
+them. Restoration runs before entry, so leave work on the stage or controls to `enter`. The drawing room supplies
+its own `params()`. A link describes the experiment's controls and declared extras. It does not freeze an animation,
+save interaction history, or replay random events. A count-only block link keeps the original best stack behavior.
+
+QR codes include the current language. Display can omit the language from copied links so a recipient's saved
+choice takes effect. An explicit `?lang=` takes precedence, followed by an explicit Spanish path, then the saved
+choice, then English. The built site uses `/room/<id>/` before the hash so previews have a room title, tagline
+and picture. Most share pages forward to the home page with the query and hash intact. From disk the copy
+buttons provide settings instead.
+
+Traffic, shots, ribbon, Galton and hotel have playable pages at both `/room/<id>/` and `/es/room/<id>/`.
+The build uses the room's `concept`, `playQuestion`, explanation, sources and related rooms to include a readable
+article in the HTML. It hides the article when the visitor changes room or language. Keep assets relative on disk
+and use `Wonderlattice.asset(path)` for dynamic requests from nested pages. The build lists published pages
+in `sitemap.xml` and points to it from `robots.txt`.
 
 Links like `#room=motion&k=-5&r=42&p=0&ink=0` and trail exports (`wonderlattice-trail`, version 1) live outside the app.
 Keep existing parameter names (for example `ink`, not `palette`, in drawing links) and accept old values. If a
@@ -341,6 +363,8 @@ carries a fingerprint of its contents.
 - `npm run test:browser` runs behaviour tests in Chromium: every room, keyboard navigation, sound on/off, shared links,
   PNG export, the trail, reduced motion, phone widths, `file://`, and the standalone file. Locally you can use your
   installed Chrome: `PW_CHANNEL=chrome npm run test:browser`.
+- With Playwright WebKit installed, `PW_WEBKIT=1 npm run test:browser -- mobile-play` runs the touch checks
+  for dice, navigation and copying a changed scene. Leave `PW_CHANNEL` unset for WebKit.
 - `npm run lint`, `npm run format:check` (`npm run format` fixes formatting).
 - `npm run check` runs all of the above. CI (`.github/workflows/ci.yml`) runs it on every pull request, in three jobs
   side by side: the quick checks and the build, the browser tests on the source, and the browser tests on the built

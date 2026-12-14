@@ -1,5 +1,7 @@
 // The fixed text of the page (index.html, elements marked data-t).
 Wonderlattice.defineText('shots', 'fr', {
+  concept: 'Paradoxe de Simpson',
+  playQuestion: 'Le meilleur tireur peut-il perdre au classement général ?',
   eyebrow: 'STATISTIQUE',
   name: 'Deux joueurs, trois classements',
   tagline: 'Un tireur peut gagner de près et gagner de loin, et pourtant perdre au total.',
@@ -34,6 +36,8 @@ Wonderlattice.defineText('shots', 'fr', {
   attemptsHint: 'Combien de tirs de ce type\u202f?',
   makesOf: (makes, attempts) => `${makes} sur ${attempts}`,
   percent: (pct) => `${Math.round(pct * 100)}\u202f%`,
+  closeAttempts: 'Tirs de près',
+  incomplete: 'Pas encore de comparaison globale',
   verdict: {
     tied: 'Les deux joueurs sont à égalité au total.',
     aWins: 'Le joueur A mène au total.',

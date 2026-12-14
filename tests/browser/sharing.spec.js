@@ -6,7 +6,7 @@ test('copying a pattern produces a link that reopens it', async ({ page }) => {
   await page.goto('/#room=motion');
   await page.locator('#share').click();
   const link = await page.evaluate(() => window.__clipboard.at(-1));
-  expect(link).toBe(await expectedLink(page, 'motion', 'room=motion&k=-5&r=42&p=0&ink=0'));
+  expect(link).toBe(await expectedLink(page, 'motion', 'room=motion&k=-5&r=42&p=0&ink=0&speed=1&arms=false'));
   await openRoom(page, 'traffic');
   await page.locator('#scene-action').click();
   await page.locator('#scene-share').click();

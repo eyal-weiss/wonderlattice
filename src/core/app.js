@@ -102,7 +102,7 @@
     // Newest first; rooms that went live on the same day in a fixed order (by id), since the room list's order is
     // the route, not the order of arrival.
     const fresh = ordered()
-      .filter((room) => room.added && Date.parse(room.added) >= since)
+      .filter((room) => room.added && Date.parse(room.added) > since && Date.parse(room.added) <= Date.now())
       .sort((a, b) => b.added.localeCompare(a.added) || b.id.localeCompare(a.id))
       .slice(0, NEW_MOST);
     newest = fresh.map((room) => room.id);
@@ -124,8 +124,8 @@
   const themeColour = (theme) => `var(--t-${theme})`;
   // The map shows the middle of each room's picture (a small square); its card, the whole picture, fetched only when
   // someone points at the room. The standalone file carries the squares inside it and uses them for both.
-  const thumbOf = (id) => W.thumbSources?.[id] ?? `./assets/rooms/thumbs/${id}.webp`;
-  const wideThumbOf = (id) => W.thumbSources?.[id] ?? `./assets/rooms/thumbs/${id}-wide.webp`;
+  const thumbOf = (id) => W.thumbSources?.[id] ?? W.asset(`assets/rooms/thumbs/${id}.webp`);
+  const wideThumbOf = (id) => W.thumbSources?.[id] ?? W.asset(`assets/rooms/thumbs/${id}-wide.webp`);
 
   /** Places on the lattice, in lattice units (x in half steps; odd rows sit half a step over), one per room. */
   function routePlaces(count, width) {
@@ -184,6 +184,21 @@
       );
     for (const button of $('map-rooms').querySelectorAll('.map-room'))
       button.addEventListener('click', () => open(button.dataset.room));
+    const picks = ['wheels', 'traffic', 'flock'].filter((id) => W.room(id) && W.published(id));
+    if (picks.length) {
+      const room = W.room(picks[new Date().getUTCMonth() % picks.length]);
+      const feature = $('featured-room');
+      feature.dataset.go = room.id;
+      const picture = document.createElement('img');
+      picture.src = thumbOf(room.id);
+      picture.alt = '';
+      const caption = document.createElement('span');
+      const title = document.createElement('strong');
+      title.textContent = room.name;
+      caption.append(title, ' ', room.tagline);
+      feature.replaceChildren(picture, caption);
+      feature.hidden = false;
+    }
     buildKey();
     buildRoomList();
     markVisited();
@@ -264,7 +279,10 @@
       `<path class="map-arrow" d="M14.5 4 L19.5 8 L14.5 12"/></svg>${t.map.key(ordered().length)}</p>` +
       `<ul class="map-legend">${W.themes
         .filter((theme) => ordered().some((r) => r.theme === theme.id))
-        .map((theme) => `<li style="--c:${themeColour(theme.id)}"><i></i>${theme.name}</li>`)
+        .map(
+          (theme) =>
+            `<li style="--c:${themeColour(theme.id)}"><button data-jump="theme-${theme.id}"><i></i>${theme.name}</button></li>`,
+        )
         .join('')}</ul>`;
   }
 
@@ -277,7 +295,7 @@
         if (!mine.length) return '';
         return (
           `<section class="room-list-theme" style="--c:${themeColour(theme.id)}" aria-labelledby="theme-${theme.id}">` +
-          `<h3 id="theme-${theme.id}"><i aria-hidden="true"></i>${theme.name}</h3><p>${theme.blurb}</p><ul>` +
+          `<h3 tabindex="-1" id="theme-${theme.id}"><i aria-hidden="true"></i>${theme.name}</h3><p>${theme.blurb}</p><ul>` +
           mine
             .map(
               (room) =>
@@ -365,16 +383,26 @@
     W.bigScreen.set(false);
   }
 
-  const homeTitle = document.title;
+  const page = document.documentElement.dataset;
+  let routedUrl = location.href;
+  const homeTitle = W.dictionaries().page?.[W.lang]?.head?.title ?? page.homeTitle ?? document.title;
+  function reference(id) {
+    if (!page.room) return;
+    const article = $('reference');
+    article.hidden = page.room !== id || W.lang !== page.language;
+    if (!article.hidden) document.title = article.dataset.title;
+  }
 
   function showHome() {
     navigation++; // a room still loading won't open over the map
     document.body.classList.remove('loading-room');
     leaveRoom();
     current = null;
+    reference(null);
     document.title = homeTitle;
     stage.leave();
     document.body.dataset.room = 'home';
+    document.dispatchEvent(new Event('wonderlattice:room'));
     markVisited();
     for (const panel of new Set(rooms.map(panelOf))) $(panel).hidden = true;
     $('room-bar').hidden = true;
@@ -393,6 +421,7 @@
     current = next;
     document.body.dataset.room = id;
     document.title = W.text('app').pageTitle(next.name);
+    reference(id);
     $('home').hidden = true;
     for (const panel of new Set(rooms.map(panelOf))) $(panel).hidden = panel !== panelOf(next);
     updateRoomBar();
@@ -400,6 +429,22 @@
       stage.leave();
       next.enter?.();
     } else stage.enter(next);
+    document.dispatchEvent(new Event('wonderlattice:room'));
+    const host = $(next.layout === 'custom' ? 'motion-connection' : 'connection');
+    const link = W.related(id, visitedRooms())[0];
+    if (link) {
+      const message = document.createElement('p');
+      message.textContent = W.text('app').threads[link.topic];
+      const button = document.createElement('button');
+      button.className = 'button';
+      button.dataset.go = link.to;
+      button.textContent = W.text('app').trail.explore(W.room(link.to).name);
+      host.replaceChildren(message, button);
+      host.hidden = false;
+    } else if (next.connection && W.published(next.connection.go)) {
+      host.innerHTML = `<p>${next.connection.html}</p><button class="button" data-go="${next.connection.go}">${next.connection.label}</button>`;
+      host.hidden = false;
+    } else host.hidden = true;
   }
 
   function updateRoomBar() {
@@ -422,7 +467,12 @@
 
   /** Record a navigation in the browser history without routing it a second time. */
   function setHash(hash) {
-    if (location.hash.slice(1) === hash) return;
+    if (location.hash.slice(1) === hash && !(page.room && location.pathname !== '/')) return;
+    if (page.room) {
+      history.pushState(null, '', '/?lang=' + W.lang + (hash ? '#' + hash : ''));
+      routedUrl = location.href;
+      return;
+    }
     expectedHash = hash;
     location.hash = hash;
   }
@@ -451,7 +501,7 @@
     // Focus moves only on Back and Forward, never when the page first opens.
     const navigating = routed;
     routed = true;
-    const hash = location.hash.slice(1);
+    const hash = location.hash.slice(1) || (page.room && location.pathname !== '/' ? 'room=' + page.room : '');
     if (expectedHash !== null && hash === expectedHash) {
       expectedHash = null;
       return;
@@ -488,12 +538,20 @@
     else {
       const s = stage.settingsFor(id);
       for (const [key, [min, max, kind]] of Object.entries(room.ranges ?? {})) {
-        if (!q.has(key)) continue;
+        if (!q.get(key)?.trim()) continue;
         const n = Number(q.get(key));
         if (Number.isFinite(n) && n >= min && n <= max && (kind !== 'integer' || Number.isInteger(n))) s[key] = n;
       }
-      for (const key of booleanKeys(room)) if (q.has(key)) s[key] = q.get(key) === 'true';
-      stage.setChosenFor(id, -1);
+      for (const key of booleanKeys(room)) if (['true', 'false'].includes(q.get(key))) s[key] = q.get(key) === 'true';
+      const saved = { ...s };
+      for (const key of Object.keys(room.extraSettings?.() ?? {})) {
+        if (q.has(key) && q.get(key).trim()) saved[key] = Number(q.get(key));
+      }
+      room.readLink?.(q, saved);
+      if ([...q.keys()].some((key) => key !== 'room')) {
+        room.restore?.(saved, s);
+        stage.setChosenFor(id, -1);
+      }
     }
     choose(id);
     return true;
@@ -501,13 +559,22 @@
 
   const booleanKeys = (room) => Object.keys(room.defaults ?? {}).filter((k) => typeof room.defaults[k] === 'boolean');
 
+  // All four exits (trail, copy, phones and language changes) start from the same detached values.
+  function snapshot() {
+    return structuredClone({ ...stage.settingsFor(current.id), ...current.extraSettings?.() });
+  }
+
+  function params() {
+    return current.params?.() ?? new URLSearchParams({ room: current.id, ...snapshot() });
+  }
+
   /** What the trail saves for the current room. */
   function capture() {
     if (current.layout === 'custom') return current.capture();
     return {
       room: current.id,
       title: $('scene-name').textContent,
-      settings: { ...stage.settingsFor(current.id), ...current.extraSettings?.() },
+      settings: snapshot(),
       // A room can offer a finished picture for the trail (e.g. the whole cloth), not a mid-animation frame.
       canvas: current.trailCanvas?.(stage.settingsFor(current.id), stage) ?? $('scene-canvas'),
     };
@@ -539,7 +606,7 @@
         s[key] = n;
     }
     for (const key of booleanKeys(room)) if (typeof saved[key] === 'boolean') s[key] = saved[key];
-    room.restore?.(saved, s, stage);
+    room.restore?.(saved, s);
     stage.setChosenFor(room.id, -1);
     open(room.id);
   }
@@ -569,6 +636,13 @@
     document.addEventListener('click', (e) => {
       const go = e.target.closest('[data-go]');
       if (go) open(go.dataset.go);
+    });
+    $('home').addEventListener('click', (event) => {
+      const jump = event.target.closest('[data-jump]');
+      if (!jump) return;
+      const target = $(jump.dataset.jump);
+      target.focus({ preventScroll: true });
+      target.scrollIntoView({ block: 'start' });
     });
     $('room-home').addEventListener('click', goHome);
     // Skip past the header to the main content: the first card on the map, or the room's title.
@@ -660,6 +734,7 @@
       }
       const url = new URL(location.href);
       url.searchParams.set('lang', e.target.value);
+      if (current) url.hash = params().toString();
       location.href = url.href;
     });
   }
@@ -675,6 +750,9 @@
     for (const input of sizes) input.addEventListener('change', () => display.setTextSize(input.value));
     $('high-contrast').addEventListener('change', (e) => display.setHighContrast(e.target.checked));
     // The device's contrast setting can change while the page is open.
+    const include = $('include-language');
+    include.checked = display.includeLanguage;
+    include.addEventListener('change', () => display.setIncludeLanguage(include.checked));
     display.onChange(show);
     show();
     $('display-open').addEventListener('click', () => $('display-dialog').showModal());
@@ -740,7 +818,17 @@
     buildHome();
     bindDialogs();
     route();
-    window.addEventListener('hashchange', route);
+    // Reference pages also change path with pushState. Back can change the path alone,
+    // or fire both events. Route each destination only once.
+    if (page.room) {
+      const follow = () => {
+        if (location.href === routedUrl) return;
+        routedUrl = location.href;
+        route();
+      };
+      window.addEventListener('popstate', follow);
+      window.addEventListener('hashchange', follow);
+    } else window.addEventListener('hashchange', route);
     // The big screen ends with Escape, or when the browser leaves full screen (Escape does that too).
     document.addEventListener('fullscreenchange', () => {
       if (!document.fullscreenElement) W.bigScreen.set(false);
@@ -767,6 +855,6 @@
     registerAgentTools();
   }
 
-  W.app = { open, goHome };
+  W.app = { open, goHome, params, snapshot };
   start();
 })();

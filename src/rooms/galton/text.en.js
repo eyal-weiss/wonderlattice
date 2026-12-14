@@ -1,5 +1,7 @@
 /* The shape hiding inside randomness · visitor-facing words (English). */
 Wonderlattice.defineText('galton', 'en', {
+  concept: 'Galton board',
+  playQuestion: 'Why do random bounces make a bell?',
   eyebrow: 'PROBABILITY',
   name: 'The shape hiding inside randomness',
   tagline: 'Every ball bounces left or right at random. Together they build the same bell every time.',

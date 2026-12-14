@@ -1,5 +1,7 @@
 /* Where is the other side? · visitor-facing words (ar). */
 Wonderlattice.defineText('ribbon', 'ar', {
+  concept: 'شريط موبيوس',
+  playQuestion: 'كم وجهًا يمكن أن يكون لشريط من الورق؟',
   eyebrow: 'الطوبولوجيا · ثلاثي الأبعاد',
   name: 'أين الوجه الآخر؟',
   tagline: 'أديروا أحد طرفَي شريط نصف لفّة، فيختفي أحد وجهيه.',
@@ -46,6 +48,7 @@ Wonderlattice.defineText('ribbon', 'ar', {
   tiltDown: 'إمالة المنظر إلى الأسفل',
   nameOneSided: 'شريط موبيوس',
   nameTwoSided: 'الطوق الملتوي',
+  halfway: 'دورة واحدة · عبر خط المنتصف',
   statusOneSided: 'وجه واحد · حافة واحدة',
   statusTwoSided: 'وجهان · حافتان',
   showEdges: 'تتبّع الحافة',

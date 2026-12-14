@@ -32,9 +32,9 @@
       farAttempts,
       closeMakes,
       farMakes,
-      closePct: closeAttempts > 0 ? closeMakes / closeAttempts : 0,
-      farPct: farAttempts > 0 ? farMakes / farAttempts : 0,
-      overallPct: totalAttempts > 0 ? totalMakes / totalAttempts : 0,
+      closePct: closeAttempts > 0 ? closeMakes / closeAttempts : null,
+      farPct: farAttempts > 0 ? farMakes / farAttempts : null,
+      overallPct: totalAttempts > 0 ? totalMakes / totalAttempts : null,
     };
   }
 

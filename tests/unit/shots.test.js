@@ -31,8 +31,9 @@ test('playerStats computes makes and percentages from attempts and a fixed rate'
   assert.equal(stats.overallPct, 0.5);
 });
 
-test('a player with zero attempts in a category has 0% there, not an error', () => {
+test('a player with zero attempts in a category has no observed percentage there', () => {
   const stats = playerStats(0.9, 0.4, 0, 100);
-  assert.equal(stats.closePct, 0);
+  assert.equal(stats.closePct, null);
+  assert.equal(playerStats(0.9, 0.4, 0, 0).overallPct, null);
   assert.equal(stats.farPct, 0.4);
 });

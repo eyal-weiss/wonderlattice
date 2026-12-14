@@ -153,3 +153,46 @@ test('opened from a file, the box points to GitHub instead of sending', async ({
     'https://github.com/eyal-weiss/wonderlattice/issues',
   );
 });
+
+test('unsent words belong to the original room', async ({ page }) => {
+  const messages = await inbox(page);
+  await page.goto('/#room=traffic');
+  const form = box(page, 'insight-dialog');
+  await page.locator('#scene-why').click();
+  await form.locator('summary').click();
+  await form.locator('textarea').fill('About the shortcut');
+  await page.locator('#insight-close').click();
+  await openRoom(page, 'flock');
+  await page.locator('#scene-why').click();
+  await expect(form.locator('textarea')).toHaveValue('');
+  await form.locator('textarea').fill('About the birds');
+  await page.locator('#insight-close').click();
+  await openRoom(page, 'traffic');
+  await page.locator('#scene-why').click();
+  await expect(form.locator('textarea')).toHaveValue('About the shortcut');
+  await form.getByRole('button', { name: 'Send' }).click();
+  await expect(form.locator('textarea')).toHaveValue('');
+  expect(messages[0]).toMatchObject({ room: 'traffic', message: 'About the shortcut' });
+});
+
+test('a late response leaves newer feedback intact', async ({ page }) => {
+  let reply;
+  const wait = new Promise((resolve) => (reply = resolve));
+  await page.route('**/api/feedback', async (route) => {
+    await wait;
+    await route.fulfill({ status: 200, body: '{}' });
+  });
+  await page.goto('/#room=traffic');
+  const form = box(page, 'insight-dialog');
+  await page.locator('#scene-why').click();
+  await form.locator('summary').click();
+  await form.locator('textarea').fill('First');
+  const request = page.waitForRequest('**/api/feedback');
+  await form.getByRole('button', { name: 'Send' }).click();
+  await request;
+  await form.locator('textarea').fill('Second');
+  reply();
+  await expect(form.getByRole('button', { name: 'Send', exact: true })).toBeEnabled();
+  await expect(form.locator('textarea')).toHaveValue('Second');
+  await expect(form.getByRole('status')).toBeEmpty();
+});

@@ -1,4 +1,6 @@
 Wonderlattice.defineText('traffic', 'he', {
+  concept: 'פרדוקס ברס',
+  playQuestion: 'האם קיצור דרך יכול לעכב את כולם?',
   eyebrow: 'תורת המשחקים',
   name: 'הקיצור המפתה',
   tagline: 'כביש חדש שמאט את כל הנהגים.',

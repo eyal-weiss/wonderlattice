@@ -141,6 +141,18 @@ test('maps room: keys move a pin, a drag moves a pin, and a tap drops a sticker'
   const sea = await onMercator(page, settings, [-60, -120]);
   await page.mouse.click(sea.x, sea.y);
   await expect(page.locator('#announcer')).toHaveText(/^A sticker at 60°S, drawn ×(3\.9|4|4\.1) its true size\.$/);
+  const stickers = () => page.evaluate(() => globalThis.Wonderlattice.app.snapshot().dots);
+  const dots = await stickers();
+  expect(dots).toHaveLength(2);
+  await page.locator('#scene-share').click();
+  const link = await page.evaluate(() => window.__clipboard.at(-1));
+  await page.goto('about:blank');
+  await page.goto(link);
+  await expect(page.locator('body')).toHaveAttribute('data-room', 'maps');
+  expect(await stickers()).toEqual(dots);
+  await page.goto('/?bad=1#room=maps&dots=100,0');
+  await expect(page.locator('body')).toHaveAttribute('data-room', 'maps');
+  expect(await stickers()).toEqual([]);
 });
 
 test.describe('on a touch screen', () => {

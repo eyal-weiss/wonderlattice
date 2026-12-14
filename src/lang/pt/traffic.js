@@ -1,4 +1,6 @@
 Wonderlattice.defineText('traffic', 'pt', {
+  concept: 'Paradoxo de Braess',
+  playQuestion: 'Um atalho pode atrasar todo mundo?',
   eyebrow: 'TEORIA DOS JOGOS',
   name: 'O atalho tentador',
   tagline: 'Uma rua nova que deixa todo motorista mais lento.',

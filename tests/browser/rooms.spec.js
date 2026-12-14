@@ -212,7 +212,7 @@ test('waves room: sound is opt-in and stops when leaving', async ({ page }) => {
   await expect(page.locator('#scene-action')).toHaveText('Sound on · mute');
   expect((await tool(page, 'read_exploration')).soundOn).toBe(true);
   await setRange(page, '#c-ratio', 1.02);
-  await expect(page.locator('#scene-status')).toHaveText('220 Hz + 224.4 Hz');
+  await expect(page.locator('#scene-status')).toHaveText('220 Hz + 224.4 Hz · 4.4 beats/s');
   await openRoom(page, 'flock');
   expect((await tool(page, 'read_exploration')).soundOn).toBe(false);
   await openRoom(page, 'waves');

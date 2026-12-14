@@ -1,5 +1,7 @@
 /* La forme cachée dans le hasard · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('galton', 'fr', {
+  concept: 'Planche de Galton',
+  playQuestion: 'Pourquoi des rebonds au hasard dessinent-ils une cloche ?',
   eyebrow: 'PROBABILITÉS',
   name: 'La forme cachée dans le hasard',
   tagline:

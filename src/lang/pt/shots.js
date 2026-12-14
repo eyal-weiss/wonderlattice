@@ -1,5 +1,7 @@
 // The fixed text of the page (index.html, elements marked data-t).
 Wonderlattice.defineText('shots', 'pt', {
+  concept: 'Paradoxo de Simpson',
+  playQuestion: 'O melhor arremessador pode perder no placar geral?',
   eyebrow: 'ESTATÍSTICA',
   name: 'Dois jogadores, três placares',
   tagline: 'Um arremessador pode vencer de perto e vencer de longe, e mesmo assim perder no total.',
@@ -34,6 +36,8 @@ Wonderlattice.defineText('shots', 'pt', {
   attemptsHint: 'Quantos arremessos deste tipo?',
   makesOf: (makes, attempts) => `${makes} de ${attempts}`,
   percent: (pct) => `${Math.round(pct * 100)}%`,
+  closeAttempts: 'Arremessos de perto',
+  incomplete: 'Ainda não há comparação geral',
   verdict: {
     tied: 'Os dois jogadores estão empatados no total.',
     aWins: 'O jogador A lidera no total.',

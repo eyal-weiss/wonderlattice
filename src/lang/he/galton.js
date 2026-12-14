@@ -1,5 +1,7 @@
 /* The shape hiding inside randomness · visitor-facing words (he). */
 Wonderlattice.defineText('galton', 'he', {
+  concept: 'לוח גלטון',
+  playQuestion: 'למה קפיצות אקראיות יוצרות צורה של פעמון?',
   eyebrow: 'הסתברות',
   name: 'הצורה שמסתתרת בתוך האקראיות',
   tagline: 'כל כדור קופץ ימינה או שמאלה באקראי. יחד הם בונים את אותו פעמון בכל פעם.',

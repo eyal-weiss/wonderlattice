@@ -1,5 +1,7 @@
 /* The tempting shortcut · visitor-facing words (ar). */
 Wonderlattice.defineText('traffic', 'ar', {
+  concept: 'مفارقة برايس',
+  playQuestion: 'هل يمكن أن يؤخّر الاختصار الجميع؟',
   eyebrow: 'نظرية الألعاب',
   name: 'الاختصار المُغري',
   tagline: 'طريق جديد يجعل كل السائقين أبطأ.',

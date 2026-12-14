@@ -60,7 +60,7 @@
   else if (location.protocol !== 'file:') {
     const preload = document.createElement('link');
     Object.assign(preload, { rel: 'preload', as: 'font', type: 'font/woff2', crossOrigin: 'anonymous' });
-    preload.href = './fonts/rubik-latin.woff2';
+    preload.href = (root.dataset.room ? '/' : './') + 'fonts/rubik-latin.woff2';
     document.head.append(preload);
   }
 
@@ -69,6 +69,12 @@
 
   window.WonderlatticeDisplay = {
     sizes: SIZES,
+    get includeLanguage() {
+      return read('wonderlattice.includeLanguage') !== 'false';
+    },
+    setIncludeLanguage(on) {
+      keep('wonderlattice.includeLanguage', String(on));
+    },
     get textSize() {
       return textSize;
     },

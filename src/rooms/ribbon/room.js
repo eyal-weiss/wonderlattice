@@ -80,6 +80,12 @@
     if (s.walk) {
       const period = TAU * (oneSided ? 2 : 1),
         u = walk % period;
+      if (oneSided && u >= TAU) {
+        const halfway = at(TAU, s.width * 0.6);
+        ctx.strokeStyle = '#ffe5a8';
+        ctx.lineWidth = 2;
+        ctx.strokeRect(halfway.x - 6, halfway.y - 6, 12, 12);
+      }
       curve(s.width * 0.6, u, '#ffe5a8', 2);
       const p = at(u, s.width * 0.6),
         start = at(0, s.width * 0.6);
@@ -187,12 +193,18 @@
     readouts(s) {
       const oneSided = s.twists % 2 === 1;
       $('scene-name').textContent = oneSided ? t.nameOneSided : t.nameTwoSided;
-      $('scene-status').textContent = oneSided ? t.statusOneSided : t.statusTwoSided;
+      $('scene-status').textContent = oneSided
+        ? s.walk && walk % (TAU * 2) >= TAU
+          ? t.halfway
+          : t.statusOneSided
+        : t.statusTwoSided;
       $('scene-action').textContent = s.edges ? t.hideEdges : t.showEdges;
     },
 
     step(dt, s, stage) {
+      const previous = Math.floor(walk / TAU);
       walk += dt * 0.7;
+      if (Math.floor(walk / TAU) !== previous) stage.sync();
       if (s.spin && !stage.dragging) ry += dt * 0.13;
     },
     draw,
@@ -201,8 +213,9 @@
       stage.refresh();
       stage.draw();
     },
-    reset() {
+    reset(s, stage) {
       walk = 0;
+      stage.sync();
       rx = -0.5;
       ry = 0.25;
     },

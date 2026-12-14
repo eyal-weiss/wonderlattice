@@ -392,6 +392,8 @@
 
   // ── Controls ───────────────────────────────────────────────────────────────
 
+  const validPosition = (x) => Number.isFinite(x) && Math.abs(x) <= 100;
+
   function controls(s, stage) {
     return (
       stage.slider('blocks', t.blocks, 0, 50, 1, s.centres.length, '', t.blocksHint) +
@@ -424,7 +426,7 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'floor' },
 
-    defaults: { centres: [], blocks: 0 },
+    defaults: { centres: [-0.5, -0.5, -0.5, -0.5], blocks: 4 },
     ranges: { blocks: [0, 50, 'integer'] },
     defaultPreset: -1, // the straight opening stack isn't one of the presets
 
@@ -484,19 +486,6 @@
       if (s.blocks !== s.centres.length) s.centres = M.optimalStack(s.blocks);
     },
 
-    enter(s, stage) {
-      // A shared link gives only the number of blocks: build that many at their best.
-      if (s.blocks !== s.centres.length) s.centres = M.optimalStack(s.blocks);
-      // A first visit starts with 4 blocks stacked straight, flush with the table's edge: the best stack is for the
-      // visitor to find (or to ask for).
-      if (s.centres.length === 0) {
-        s.centres = [-0.5, -0.5, -0.5, -0.5];
-        s.blocks = 4;
-      }
-      // renderControls runs before enter; call refresh so readouts show the updated state.
-      stage.refresh();
-    },
-
     /** "Best Stack" button: snap all blocks to their optimal positions. */
     action(s, stage) {
       const n = s.centres.length;
@@ -523,11 +512,32 @@
       stage.refresh();
     },
 
-    restore(saved, s) {
-      if (Array.isArray(saved.centres)) {
-        s.centres = saved.centres.map(Number);
-        s.blocks = s.centres.length;
+    readLink(q, saved) {
+      const raw = q.get('centres');
+      if (q.has('blocks') && (!q.get('blocks').trim() || Number(q.get('blocks')) !== saved.blocks)) return;
+      if (!q.has('blocks') && raw === null) return;
+      const positions =
+        raw && raw.length <= 1500 ? raw.split(',').map((value) => (value.trim() ? Number(value) : NaN)) : [];
+      if (!q.has('blocks')) {
+        if (raw.length > 1500 || positions.length > 50 || !positions.every(validPosition)) return;
+        saved.blocks = positions.length;
       }
+      saved.centres = positions;
+    },
+    restore(saved, s) {
+      const positions = saved.centres;
+      if (
+        Array.isArray(positions) &&
+        positions.length <= 50 &&
+        positions.every(validPosition) &&
+        (saved.blocks === undefined || positions.length === saved.blocks)
+      )
+        s.blocks = positions.length;
+      // A count alone is the original link format. Zero is a deliberately empty table.
+      s.centres =
+        Array.isArray(positions) && positions.length === s.blocks && positions.every(validPosition)
+          ? positions.slice()
+          : M.optimalStack(s.blocks);
     },
 
     pointer: {

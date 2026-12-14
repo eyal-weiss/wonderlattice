@@ -102,10 +102,10 @@
     ctx.textAlign = 'center';
     ctx.fillStyle = '#a7c7c5';
     ctx.font = '12px system-ui';
-    ctx.fillText(t.labels.congestion, width * 0.2, height * 0.17);
+    ctx.fillText(Number(((flow.upper + flow.middle) / 100).toFixed(2)) + t.minutes, width * 0.2, height * 0.17);
     ctx.fillText(t.labels.fixed, width * 0.69, height * 0.16);
     ctx.fillText(t.labels.fixed, width * 0.2, height * 0.89);
-    ctx.fillText(t.labels.congestion, width * 0.7, height * 0.89);
+    ctx.fillText(Number(((flow.lower + flow.middle) / 100).toFixed(2)) + t.minutes, width * 0.7, height * 0.89);
     ctx.fillStyle = shortcut ? '#e2ccff' : '#9ba8ad';
     ctx.fillText(shortcut ? t.labels.shortcutOpen : t.labels.shortcutClosed, width * 0.43 + 40, height * 0.51);
     ctx.fillStyle = '#98aab7';

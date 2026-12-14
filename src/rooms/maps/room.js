@@ -1346,8 +1346,16 @@
     },
 
     // Stickers dropped by hand, as latitude, longitude, latitude, longitude…
-    extraSettings: () =>
-      dots.length ? { dots: dots.flatMap((d) => d.centre.map((x) => Math.round(x * 10) / 10)) } : {},
+    extraSettings: () => ({
+      dots: dots.flatMap((d) => d.centre.map((x) => Math.round(x * 10) / 10)),
+    }),
+    readLink(query, saved) {
+      const value = query.get('dots');
+      if (value === null || value.length > 600) return;
+      const numbers = value ? value.split(',').map((n) => (n.trim() ? Number(n) : NaN)) : [];
+      if (numbers.length % 2 || numbers.length > 2 * MOST) return;
+      if (numbers.every((n, i) => Number.isFinite(n) && Math.abs(n) <= (i % 2 ? 180 : 75))) saved.dots = numbers;
+    },
     restore(saved) {
       const list = saved.dots;
       if (!Array.isArray(list) || list.length % 2) return;

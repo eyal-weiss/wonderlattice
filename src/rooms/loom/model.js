@@ -134,6 +134,19 @@
     return Math.max(weft, warp);
   }
 
+  // With both orders doubled, only a checkerboard and its inverse avoid four consecutive
+  // like crossings. They also work for every other order, so the search always has a bounded fallback.
+  function surprise(s, random = Math.random) {
+    if (s.threading !== 3 || s.treadling !== 3) {
+      for (let i = 0; i < 48; i++) {
+        const tieup = Math.floor(random() * 65536);
+        if (tieup !== s.tieup && longestFloat({ ...s, tieup }) <= 3) return tieup;
+      }
+    }
+    const options = [tieups.plain, tieups.plain ^ 65535].filter((x) => x !== s.tieup);
+    return options[Math.floor(random() * options.length)];
+  }
+
   Wonderlattice.models.loom = Object.freeze({
     SHAFTS,
     orders,
@@ -145,6 +158,7 @@
     cloth,
     repeat,
     longestFloat,
+    surprise,
     period,
   });
 })();
