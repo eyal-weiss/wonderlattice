@@ -1,5 +1,7 @@
 /* El hotel que siempre está lleno · palabras para el visitante (es). */
 Wonderlattice.defineText('hotel', 'es', {
+  concept: 'Hotel de Hilbert',
+  playQuestion: '¿Puede un hotel lleno alojar a infinitos huéspedes más?',
   eyebrow: 'INFINITO',
   name: 'El hotel que siempre está lleno',
   tagline:

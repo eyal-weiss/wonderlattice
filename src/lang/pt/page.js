@@ -30,6 +30,8 @@ Wonderlattice.defineText('page', 'pt', {
     listTitle: 'Todos os experimentos',
   },
   home: {
+    browse: 'Ver por tema',
+    back: 'Voltar ao mapa',
     title: 'Siga sua curiosidade.',
     intro:
       'O Wonderlattice é uma coleção gratuita de pequenos experimentos práticos com grandes ideias matemáticas. Escolha um e brinque. Não há nada para acertar e nenhum cadastro.',
@@ -92,6 +94,7 @@ Wonderlattice.defineText('page', 'pt', {
     send: 'Enviar para celulares',
   },
   display: {
+    includeLanguage: 'Incluir o idioma nos links copiados',
     title: 'Exibição',
     close: 'Fechar as configurações de exibição',
     size: 'Tamanho do texto',

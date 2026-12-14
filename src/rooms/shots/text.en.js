@@ -1,5 +1,7 @@
 /* Two players, three leaderboards · visitor-facing words (English). */
 Wonderlattice.defineText('shots', 'en', {
+  concept: 'Simpson’s paradox',
+  playQuestion: 'Can the better shooter lose overall?',
   eyebrow: 'STATISTICS',
   name: 'Two players, three leaderboards',
   tagline: 'A shooter can win close range and win far range, yet lose overall.',
@@ -38,6 +40,8 @@ Wonderlattice.defineText('shots', 'en', {
   makesOf: (makes, attempts) => `${makes} of ${attempts}`,
   percent: (pct) => `${Math.round(pct * 100)}%`,
 
+  closeAttempts: 'Shots taken up close',
+  incomplete: 'No overall comparison yet',
   verdict: {
     tied: 'Both players are level overall.',
     aWins: 'Player A leads overall.',

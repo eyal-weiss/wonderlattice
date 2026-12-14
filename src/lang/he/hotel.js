@@ -1,5 +1,7 @@
 /* The hotel that is always full · visitor-facing words (he). */
 Wonderlattice.defineText('hotel', 'he', {
+  concept: 'המלון של הילברט',
+  playQuestion: 'האם מלון מלא יכול לארח עוד אינסוף אורחים?',
   eyebrow: 'אינסוף',
   name: 'המלון שתמיד מלא',
   tagline: 'כל החדרים תפוסים, ובכל זאת נכנס עוד אורח, ואחר כך אינסוף אורחים. ואז מגיע אוטובוס שלעולם לא ייכנס.',

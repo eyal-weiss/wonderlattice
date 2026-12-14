@@ -1,4 +1,6 @@
 Wonderlattice.defineText('traffic', 'fr', {
+  concept: 'Paradoxe de Braess',
+  playQuestion: 'Un raccourci peut-il ralentir tout le monde ?',
   eyebrow: 'THÉORIE DES JEUX',
   name: 'Le raccourci tentant',
   tagline: 'Une nouvelle route qui ralentit tous les conducteurs.',

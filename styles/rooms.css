@@ -376,3 +376,32 @@
 :root[data-contrast='more'] .traffic-time span {
   color: var(--ink);
 }
+
+.shot-mix {
+  height: 0.45rem;
+  margin-block-start: 0.35rem;
+  background: var(--muted);
+  border-radius: 1rem;
+  overflow: hidden;
+}
+.shot-mix i {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  border-inline-end: 2px solid var(--edge);
+}
+
+#reference {
+  max-width: 65ch;
+  margin: 2rem auto;
+  padding: 1rem;
+  line-height: 1.6;
+  color: var(--ink);
+}
+#reference a {
+  color: var(--em);
+}
+#reference summary {
+  cursor: pointer;
+  font-weight: 700;
+}

@@ -248,7 +248,9 @@
     },
 
     readouts(s) {
-      $('scene-status').textContent = t.status(Math.round(s.f), tenths(s.f * s.ratio));
+      $('scene-status').textContent =
+        t.status(Math.round(s.f), tenths(s.f * s.ratio)) +
+        (beat(s) >= 0.05 && beat(s) <= 12 ? ' · ' + t.pulse(tenths(beat(s))) : '');
       $('scene-action').textContent = sounding ? t.soundOn : t.soundOff;
     },
 

@@ -47,6 +47,7 @@ Wonderlattice.defineText('waves', 'fr', {
   viewGroup: 'Vue des ondes',
   viewWaves: 'Additionner les ondes',
   viewPortrait: 'Portrait en cercle',
+  pulse: (rate) => `${rate} battements/s`,
   beatDetail: (f, g, d) => `Vos sons : ${f} Hz et ${g} Hz. Leur différence de fréquence est de ${d} Hz.`,
   status: (f, g) => `${f} Hz + ${g} Hz`,
   labels: {

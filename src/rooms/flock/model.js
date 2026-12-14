@@ -21,6 +21,16 @@
     });
   }
 
+  function agreement(birds) {
+    let x = 0,
+      y = 0;
+    for (const b of birds) {
+      x += b.vx;
+      y += b.vy;
+    }
+    return Math.hypot(x, y) / birds.length;
+  }
+
   /**
    * Advance the flock by dt seconds. `aspect` is canvas width / height, and
    * `point` an optional attractor/repeller in unit coordinates.
@@ -28,8 +38,7 @@
    */
   function step(birds, s, dt, aspect, point) {
     const next = [];
-    let avx = 0,
-      avy = 0;
+
     for (let i = 0; i < birds.length; i++) {
       const b = birds[i];
       let sx = 0,
@@ -84,11 +93,9 @@
       vx /= speed;
       vy /= speed;
       next.push({ x: wrap(b.x + (vx * 0.105 * dt) / aspect), y: wrap(b.y + vy * 0.105 * dt), vx, vy });
-      avx += vx;
-      avy += vy;
     }
-    return { birds: next, order: Math.hypot(avx, avy) / birds.length };
+    return { birds: next, order: agreement(next) };
   }
 
-  Wonderlattice.models.flock = Object.freeze({ SIGHT, seed, step, wrap, delta });
+  Wonderlattice.models.flock = Object.freeze({ SIGHT, seed, agreement, step, wrap, delta });
 })();

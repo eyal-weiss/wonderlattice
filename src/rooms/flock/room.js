@@ -13,6 +13,7 @@
 
   function seedFlock(s, stage) {
     birds = model.seed(s.count);
+    order = model.agreement(birds);
     stage.clear();
   }
 
@@ -99,7 +100,7 @@
     connection: { ...t.connection, go: 'waves' },
 
     defaults: { align: 1.2, cohesion: 0.6, separate: 1.5, count: 130, attract: true, trails: true, neighbors: false },
-    ranges: { align: [0, 2], cohesion: [0, 2], separate: [0, 2] },
+    ranges: { count: [30, 250, 'integer'], align: [0, 2], cohesion: [0, 2], separate: [0, 2] },
     defaultPreset: 0,
     presets: [
       { badge: '↗', settings: { align: 1.2, cohesion: 0.6, separate: 1.5 } },
@@ -131,12 +132,12 @@
     insight: t.insight,
 
     controls: (s, stage) =>
+      stage.check('neighbors', t.neighbors, s.neighbors) +
       stage.slider('align', t.align, 0, 2, 0.05, s.align, '') +
       stage.slider('cohesion', t.cohesion, 0, 2, 0.05, s.cohesion, '') +
       stage.slider('separate', t.separate, 0, 2, 0.05, s.separate, '') +
       `<div class="control"><label for="flock-influence">${t.influence}</label><select id="flock-influence"><option value="attract" ${s.attract ? 'selected' : ''}>${t.attract}</option><option value="repel" ${!s.attract ? 'selected' : ''}>${t.repel}</option></select></div>` +
       stage.check('trails', t.trails, s.trails) +
-      stage.check('neighbors', t.neighbors, s.neighbors) +
       `<div class="wide readout">${t.agreement} <span id="flock-order"></span><div class="meter"><span id="flock-meter"></span></div></div>`,
 
     bindControls(panel, s) {
@@ -166,7 +167,7 @@
 
     enter(s, stage) {
       point = null;
-      if (!birds.length) seedFlock(s, stage);
+      if (birds.length !== s.count) seedFlock(s, stage);
     },
     step(dt, s, stage) {
       ({ birds, order } = model.step(birds, s, dt, stage.width / stage.height, point));
@@ -194,14 +195,6 @@
         point ??= { x: 0.5, y: 0.5 };
         point = { x: clamp(point.x + dx * 0.05, 0, 1), y: clamp(point.y + dy * 0.05, 0, 1) };
       },
-    },
-
-    /** A saved moment may carry a flock size; reseed only when it differs. */
-    restore(saved, s, stage) {
-      if (Number.isInteger(saved.count) && saved.count >= 30 && saved.count <= 250 && saved.count !== s.count) {
-        s.count = saved.count;
-        seedFlock(s, stage);
-      }
     },
   });
 })();

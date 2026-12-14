@@ -1,4 +1,6 @@
 Wonderlattice.defineText('ribbon', 'he', {
+  concept: 'טבעת מביוס',
+  playQuestion: 'כמה צדדים יכולים להיות לרצועת נייר?',
   eyebrow: 'טופולוגיה · תלת־ממד',
   name: 'איפה הצד השני?',
   tagline: 'תנו לסרט חצי פיתול, ואחד הצדדים שלו נעלם.',
@@ -45,6 +47,7 @@ Wonderlattice.defineText('ribbon', 'he', {
   tiltDown: 'הטיית התצוגה למטה',
   nameOneSided: 'טבעת מביוס',
   nameTwoSided: 'הטבעת המפותלת',
+  halfway: 'הקפה אחת · מעבר לקו האמצע',
   statusOneSided: 'צד אחד · שפה אחת',
   statusTwoSided: 'שני צדדים · שתי שפות',
   showEdges: 'לעקוב אחרי השפה',

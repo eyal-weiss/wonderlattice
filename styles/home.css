@@ -699,3 +699,74 @@ a.brand:focus-visible {
 :root[data-contrast='more'] .map-cell {
   fill: color-mix(in srgb, var(--c) 18%, var(--panel));
 }
+
+.home-intro > div {
+  min-width: 0;
+}
+#featured-room {
+  display: flex;
+  flex: 0 1 24rem;
+  gap: 1rem;
+  align-self: center;
+  align-items: center;
+  text-align: start;
+  background: var(--panel);
+  border: 2px solid var(--edge);
+  color: var(--ink);
+  border-radius: 1rem;
+  padding: 0.75rem;
+  font-size: 0.9375rem;
+  line-height: 1.35;
+  box-shadow: var(--pop);
+}
+#featured-room img {
+  width: 32%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+#featured-room strong {
+  display: block;
+  font-size: 1.125rem;
+  margin-block-end: 0.25rem;
+}
+#featured-room:hover strong {
+  text-decoration: underline;
+}
+.map-legend button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: inherit;
+  font: inherit;
+  background: none;
+  padding: 0.45rem 0;
+  border: none;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.back-to-map {
+  margin-block-end: 1rem;
+}
+.home-intro h1,
+.room-list :is(h2, h3) {
+  scroll-margin-block-start: 1rem;
+}
+@media (max-width: 960px) {
+  .home-intro {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+  #featured-room {
+    flex: auto;
+    width: 100%;
+    align-self: stretch;
+  }
+  #featured-room img {
+    max-width: 5rem;
+  }
+  .home-extras {
+    gap: 0.65rem;
+  }
+}

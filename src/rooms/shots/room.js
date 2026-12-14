@@ -154,6 +154,8 @@
     legend.forEach((line, i) => ctx.fillText(line, box.x + box.w / 2, oy + d + small * (1.5 + 1.25 * i)));
   }
 
+  const percent = (pct) => (pct === null ? '—' : t.percent(pct));
+
   function draw(ctx, s, stage) {
     const { width, height } = stage;
     const { a, b } = compare(fullSettings(s));
@@ -236,7 +238,7 @@
         [t.players.a, t.short.a, g.aPct, g.aVal, '#f7c998'],
         [t.players.b, t.short.b, g.bPct, g.bVal, '#b4eed3'],
       ]) {
-        const leads = pct > (who === t.players.a ? g.bPct : g.aPct);
+        const leads = g.aPct !== null && g.bPct !== null && pct > (who === t.players.a ? g.bPct : g.aPct);
         const h = g.overall ? barH * 1.3 : barH;
         const percentFont = `${leads ? 700 : 400} ${small + 1}px system-ui`;
         if (compact) {
@@ -248,7 +250,7 @@
           ctx.font = percentFont;
           ctx.fillStyle = leads ? '#f4f5e9' : '#8795a8';
           ctx.textAlign = 'right';
-          ctx.fillText(t.percent(pct), pad + fullWidth, mid);
+          ctx.fillText(percent(pct), pad + fullWidth, mid);
         } else {
           ctx.font = `${small}px system-ui`;
           ctx.fillStyle = '#aebbc6';
@@ -257,7 +259,7 @@
           ctx.font = percentFont;
           ctx.fillStyle = leads ? '#f4f5e9' : '#8795a8';
           ctx.textAlign = 'right';
-          ctx.fillText(t.percent(pct), pad + fullWidth, y + small);
+          ctx.fillText(percent(pct), pad + fullWidth, y + small);
           y += small + 4;
         }
         ctx.fillStyle = '#1d2832';
@@ -282,10 +284,12 @@
   /** The verdict text: who leads overall, and whether that's a reversal from both individual categories. */
   function outcome(s) {
     const { a, b } = compare(fullSettings(s));
-    const aWinsBoth = a.closePct > b.closePct && a.farPct > b.farPct;
-    const bWinsBoth = b.closePct > a.closePct && b.farPct > a.farPct;
+    const observed = [a.closePct, a.farPct, b.closePct, b.farPct].every((x) => x !== null);
+    const aWinsBoth = observed && a.closePct > b.closePct && a.farPct > b.farPct;
+    const bWinsBoth = observed && b.closePct > a.closePct && b.farPct > a.farPct;
     let verdict;
-    if (a.overallPct === b.overallPct) verdict = t.verdict.tied;
+    if (a.overallPct === null || b.overallPct === null) verdict = t.incomplete;
+    else if (a.overallPct === b.overallPct) verdict = t.verdict.tied;
     else if (a.overallPct > b.overallPct) verdict = bWinsBoth ? t.verdict.reversal(t.players.b) : t.verdict.aWins;
     else verdict = aWinsBoth ? t.verdict.reversal(t.players.a) : t.verdict.bWins;
     return { a, b, verdict };
@@ -296,7 +300,26 @@
   }
 
   function readouts(s) {
-    const { verdict } = outcome(s);
+    const { a, b, verdict } = outcome(s);
+    for (const [id, player] of [
+      ['a', a],
+      ['b', b],
+    ]) {
+      const total = player.closeAttempts + player.farAttempts;
+      const share = total ? player.closeAttempts / total : null;
+      const bar = $('mix-' + id);
+      bar.hidden = !total;
+      bar.firstElementChild.style.width = 100 * share + '%';
+      $('rates-' + id).textContent = [
+        t.players[id],
+        t.closeLabel + ' ' + percent(player.closePct),
+        t.farLabel + ' ' + percent(player.farPct),
+        t.overallLabel + ' ' + percent(player.overallPct),
+        ...(total
+          ? [t.closeAttempts + ' ' + t.makesOf(player.closeAttempts, total) + ' (' + percent(share) + ')']
+          : []),
+      ].join(' · ');
+    }
     $('scene-status').textContent = verdict;
   }
 
@@ -355,8 +378,15 @@
     insight: t.insight,
 
     still: true,
+    drawOnChange: true,
 
     controls: (s, stage) =>
+      ['a', 'b']
+        .map(
+          (id) => `<div class="wide"><span id="rates-${id}"></span>
+      <div class="shot-mix" id="mix-${id}" aria-hidden="true"><i></i></div></div>`,
+        )
+        .join('') +
       stage.slider('aClose', `${t.players.a} · ${t.closeLabel}`, 0, 1000, 10, s.aClose, '', t.attemptsHint) +
       stage.slider('aFar', `${t.players.a} · ${t.farLabel}`, 0, 1000, 10, s.aFar, '', t.attemptsHint) +
       stage.slider('bClose', `${t.players.b} · ${t.closeLabel}`, 0, 1000, 10, s.bClose, '', t.attemptsHint) +
@@ -372,18 +402,17 @@
       // categories, so the visitor can watch the leaderboard flip in front of them.
       [s.aClose, s.aFar] = [s.aFar, s.aClose];
       [s.bClose, s.bFar] = [s.bFar, s.bClose];
+      stage.setChosen(
+        stage.current.presets.findIndex((p) => Object.keys(p.settings).every((key) => s[key] === p.settings[key])),
+      );
       stage.refresh();
       stage.draw();
       announce(s);
     },
     reset(s, stage) {
-      Object.assign(s, { aClose: 10, aFar: 900, bClose: 900, bFar: 10 });
-      ['aClose', 'aFar', 'bClose', 'bFar'].forEach((key) => {
-        const input = $('c-' + key);
-        if (input) input.value = s[key];
-        const out = $('v-' + key);
-        if (out) out.textContent = s[key];
-      });
+      Object.assign(s, stage.current.defaults);
+      stage.setChosen(stage.current.defaultPreset);
+      stage.refresh();
       announce(s);
     },
   });

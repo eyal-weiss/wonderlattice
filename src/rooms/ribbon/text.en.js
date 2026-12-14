@@ -1,5 +1,7 @@
 /* Where is the other side? · visitor-facing words (English). */
 Wonderlattice.defineText('ribbon', 'en', {
+  concept: 'Möbius strip',
+  playQuestion: 'How many sides can a strip of paper have?',
   eyebrow: 'TOPOLOGY · 3D',
   name: 'Where is the other side?',
   tagline: 'Give a ribbon half a twist and one of its sides disappears.',
@@ -41,6 +43,7 @@ Wonderlattice.defineText('ribbon', 'en', {
 
   nameOneSided: 'The Möbius ribbon',
   nameTwoSided: 'The twisted band',
+  halfway: 'One lap · opposite side of the centerline',
   statusOneSided: 'One side · one edge',
   statusTwoSided: 'Two sides · two edges',
   showEdges: 'Follow the edge',

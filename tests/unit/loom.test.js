@@ -119,3 +119,18 @@ test('an unpressed tie-up square has a border at least 3:1 against the panel and
     }
   }
 });
+
+test('Surprise always terminates with a different interlaced draft, even with a stuck random source', () => {
+  for (let threading = 0; threading < 4; threading++)
+    for (let treadling = 0; treadling < 4; treadling++) {
+      for (const tieup of [0, L.tieups.plain, 65535 ^ L.tieups.plain]) {
+        const draft = { ...base, threading, treadling, tieup };
+        const next = L.surprise(draft, () => 0);
+        assert.notEqual(next, tieup);
+        assert.ok(
+          L.longestFloat({ ...draft, tieup: next }) <= 3,
+          JSON.stringify({ threading, treadling, tieup, next }),
+        );
+      }
+    }
+});

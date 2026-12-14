@@ -14,8 +14,8 @@ Nobody answers questions during a run. When something needs a decision, list it 
   pull request.
 - **Only approved work.** Take only issues labelled `ready to build` (the owner adds it), plus translating rooms
   that have already merged.
-- **No more than three pull requests waiting.** The runner checks before starting, and the step checks again before
-  it opens a new one: `gh pr list --state open` must list fewer than 3.
+- **No more than three pull requests waiting.** At the limit, only repair existing work. Check again before
+  opening a new one: `gh pr list --state open` must list fewer than 3.
 - **Don't edit `docs/STATUS.md`** in room pull requests (they would conflict); it's updated separately.
 - Follow AGENTS.md, CONTRIBUTING.md and the add-a-room checklist in docs/ARCHITECTURE.md like any contributor.
 
@@ -35,12 +35,13 @@ Do the first of these that has something to do.
 1. **Fix a loop pull request.** If an open pull request from an `agent/` branch has failing CI, or review comments
    from the owner that haven't been answered, address them, push, and reply to each comment.
 2. **Resume.** If an issue is `in progress` for the loop and its branch exists without a pull request, continue it.
-3. **Translate.** If a merged room is still English-only in some languages (`npm run i18n:check` lists its strings as
-   untranslated), open one pull request translating it into every language, following docs/TRANSLATING.md and each
-   language's conventions in its `language.js`. Look at the room in each language at phone width, and right to left
-   in Hebrew. A new room is hidden from the map until every language has it (docs/ARCHITECTURE.md, "The route"), so
-   this pull request is the one that shows it to visitors: set the room's `added` to the day you open it, so the
-   map's "New" line announces it then, and say in the pull request that it puts the room on the map.
+3. **Translate.** Check for untranslated rooms on main even when the approved issue queue is empty.
+   Use `npm run i18n:check` to find missing words. Skip a room already covered by a translation pull request.
+   Otherwise translate one room into every missing language in a single pull request. Follow docs/TRANSLATING.md
+   and each language's conventions in its `language.js`. Check phone widths in each language and right-to-left
+   layout in Hebrew and Arabic. The translation puts the room on the map (docs/ARCHITECTURE.md, "The route").
+   Use a provisional `added` date and test the announcement relative to it. Flag the release date for verification
+   before merging so the room appears on the map's "New" line for its full first 30 days.
 4. **Build the next approved issue.** Choose from open `ready to build` issues that aren't `in progress`, in this
    order: anything labelled `feedback` or `bug` first, then anything labelled `next`, then the issue the runner
    passes.
@@ -84,7 +85,7 @@ reviews:
   button) before opening the pull request.
 - **Date:** set the room's `added` to the day you open the pull request (`'YYYY-MM-DD'`); the translation that puts
   the room on the map sets it again.
-- **Text:** every visitor-facing word goes in `text.en.js`, in British spelling. New rooms ship in English; translation
+- **Text:** every visitor-facing word goes in `text.en.js`, in American English. New rooms ship in English; translation
   is a separate step, after the room merges. Until then the room stays off the map (docs/ARCHITECTURE.md, "The
   route"): it opens only from a direct link.
 

@@ -1,4 +1,6 @@
 Wonderlattice.defineText('traffic', 'es', {
+  concept: 'Paradoja de Braess',
+  playQuestion: '¿Puede un atajo retrasar a todos?',
   eyebrow: 'TEORÍA DE JUEGOS',
   name: 'El atajo tentador',
   tagline: 'Una carretera nueva que hace más lento a cada conductor.',

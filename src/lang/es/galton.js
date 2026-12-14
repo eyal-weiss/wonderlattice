@@ -1,5 +1,7 @@
 /* La forma escondida en el azar · palabras para el visitante (es). */
 Wonderlattice.defineText('galton', 'es', {
+  concept: 'Tablero de Galton',
+  playQuestion: '¿Por qué los rebotes al azar dibujan una campana?',
   eyebrow: 'PROBABILIDAD',
   name: 'La forma escondida en el azar',
   tagline: 'Cada bola rebota a izquierda o derecha al azar. Juntas forman la misma campana cada vez.',

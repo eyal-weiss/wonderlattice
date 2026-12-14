@@ -11,7 +11,7 @@
   const biography = (page) => `https://mathshistory.st-andrews.ac.uk/Biographies/${page}/`;
   const commons = (file) => `https://commons.wikimedia.org/wiki/File:${file}`;
   // The single-file export (npm run build) embeds portraits as data URLs here.
-  const portrait = (file) => W.portraitSources?.[file] ?? `./portraits/${file}`;
+  const portrait = (file) => W.portraitSources?.[file] ?? W.asset('portraits/' + file);
   const selected = Object.create(null);
   const words = () => W.text('app').guests;
 

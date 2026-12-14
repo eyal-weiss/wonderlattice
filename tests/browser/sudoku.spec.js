@@ -127,7 +127,14 @@ test('sudoku room: a shared link restores the puzzle and the symbols', async ({ 
   await page.locator('[data-style="1"]').click();
   await page.locator('#scene-share').click();
   const link = await page.evaluate(() => window.__clipboard.at(-1));
-  expect(link).toBe(await expectedLink(page, 'sudoku', 'room=sudoku&puzzle=2&style=1&network=false'));
+  expect(link).toBe(
+    await expectedLink(
+      page,
+      'sudoku',
+      'room=sudoku&puzzle=2&style=1&network=false&board=' +
+        (await page.evaluate(() => globalThis.Wonderlattice.app.snapshot().board)),
+    ),
+  );
 
   await page.goto('/');
   await page.goto('/#room=sudoku&puzzle=1&style=2');
@@ -240,4 +247,15 @@ test('sudoku room: colours carry their shapes, faded choices are explained, and 
   const target = await squareCentre(page, 3, 0);
   await page.mouse.click(target.x, target.y);
   expect(await canvasLabel(page)).toContain('Row 4, column 1, empty');
+});
+
+test('a shared Sudoku board keeps the visitor’s moves on a fresh visit', async ({ page }) => {
+  await page.goto('/#room=sudoku');
+  await page.getByRole('button', { name: 'Place orange' }).click();
+  await page.locator('#scene-share').click();
+  const link = await page.evaluate(() => window.__clipboard.at(-1));
+  await page.goto('about:blank');
+  await page.goto(link);
+  await expectRoom(page, 'sudoku');
+  await expect(page.locator('#sudoku-filled')).toHaveText('9/16');
 });

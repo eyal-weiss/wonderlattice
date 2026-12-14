@@ -267,12 +267,23 @@
   }
 
   /** The link "Copy this pattern" copies, and "Send to phones" shows. */
-  const link = () =>
-    W.shareLink(new URLSearchParams({ room: 'motion', k: state.k, r: state.r, p: state.p, ink: state.palette }));
+  const params = () =>
+    new URLSearchParams({
+      room: 'motion',
+      k: state.k,
+      r: state.r,
+      p: state.p,
+      ink: state.palette,
+      speed: state.speed,
+      arms: state.arms,
+    });
+  const link = (language = true) => W.shareLink(params(), language);
 
   function share() {
     const web = W.isWeb();
-    const text = web ? link() : words.shareText(state.k, state.r, state.p, words.paletteNames[state.palette]);
+    const text = web
+      ? link(W.includeLanguage())
+      : words.shareText(state.k, state.r, state.p, words.paletteNames[state.palette]);
     W.copyText(text, {
       copied: web ? words.linkCopied : words.settingsCopied,
       description: web ? words.linkDescription : words.settingsDescription,
@@ -468,6 +479,7 @@
     },
 
     /** Shared links: #room=motion&k=…&r=…&p=…&ink=… */
+    params,
     applyParams(q) {
       if (!q.has('k')) return false;
       const k = Number(q.get('k')),
@@ -480,6 +492,8 @@
         r: Math.round(r),
         p: Math.round(p),
         palette,
+        ...(q.has('arms') ? { arms: q.get('arms') === 'true' } : {}),
+        ...([0.5, 1, 3].includes(Number(q.get('speed'))) ? { speed: Number(q.get('speed')) } : {}),
         name: words.names.shared,
       });
       selected = -1;

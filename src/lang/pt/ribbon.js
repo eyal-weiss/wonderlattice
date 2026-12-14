@@ -1,4 +1,6 @@
 Wonderlattice.defineText('ribbon', 'pt', {
+  concept: 'Faixa de Möbius',
+  playQuestion: 'Quantos lados uma faixa de papel pode ter?',
   eyebrow: 'TOPOLOGIA · 3D',
   name: 'Cadê o outro lado?',
   tagline: 'Dê meia torção numa fita e um dos lados desaparece.',
@@ -46,6 +48,7 @@ Wonderlattice.defineText('ribbon', 'pt', {
   tiltDown: 'Inclinar a vista para baixo',
   nameOneSided: 'A faixa de Möbius',
   nameTwoSided: 'A faixa torcida',
+  halfway: 'Uma volta · do outro lado do eixo',
   statusOneSided: 'Um lado · uma borda',
   statusTwoSided: 'Dois lados · duas bordas',
   showEdges: 'Seguir a borda',

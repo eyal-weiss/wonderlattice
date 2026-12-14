@@ -1,5 +1,7 @@
 // The fixed text of the page (index.html, elements marked data-t).
 Wonderlattice.defineText('shots', 'he', {
+  concept: 'הפרדוקס של סימפסון',
+  playQuestion: 'האם השחקן שקולע טוב יותר יכול להפסיד בסך הכול?',
   eyebrow: 'סטטיסטיקה',
   name: 'שני שחקנים, שלוש טבלאות',
   tagline: 'שחקן יכול לנצח מקרוב ולנצח מרחוק, ובכל זאת להפסיד בסך הכול.',
@@ -32,7 +34,9 @@ Wonderlattice.defineText('shots', 'he', {
   overallLabel: 'בסך הכול',
   attemptsHint: 'כמה זריקות מהסוג הזה?',
   makesOf: (makes, attempts) => `${makes} מתוך ${attempts}`,
-  percent: (pct) => `${Math.round(pct * 100)}%`,
+  percent: (pct) => `\u2066${Math.round(pct * 100)}%\u2069`,
+  closeAttempts: 'זריקות מקרוב',
+  incomplete: 'עדיין אין השוואה כוללת',
   verdict: {
     tied: 'שני השחקנים שקולים בסך הכול.',
     aWins: 'שחקן א׳ מוביל בסך הכול.',

@@ -1,5 +1,7 @@
 /* L’hôtel toujours complet · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('hotel', 'fr', {
+  concept: 'Hôtel de Hilbert',
+  playQuestion: 'Un hôtel complet peut-il accueillir une infinité de nouveaux clients ?',
   eyebrow: 'INFINI',
   name: 'L’hôtel toujours complet',
   tagline:

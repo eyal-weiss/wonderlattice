@@ -1,5 +1,7 @@
 /* The hotel that is always full · visitor-facing words (English). */
 Wonderlattice.defineText('hotel', 'en', {
+  concept: 'Hilbert’s hotel',
+  playQuestion: 'Can a full hotel take infinitely many new guests?',
   eyebrow: 'INFINITY',
   name: 'The hotel that is always full',
   tagline: 'Every room is taken, yet one more guest fits, then endlessly many. Then comes a coach that never can.',

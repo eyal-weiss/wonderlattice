@@ -103,3 +103,27 @@ test('a saved moment in a room that hasn’t loaded yet reopens it, with the way
   expect(rooms.has('treasure')).toBe(true);
   await expect(page.locator('#trail-return')).toBeVisible();
 });
+
+for (const file of [
+  'rooms/treasure/model.js',
+  'rooms/treasure/text.en.js',
+  'lang/es/treasure.js',
+  'rooms/treasure/room.css',
+  'rooms/treasure/room.js',
+]) {
+  test('retry after interruption of ' + file, async ({ page }) => {
+    page.expectErrors(/^Failed to load resource/);
+    await page.route('**/src/' + file + '*', (route) => route.abort(), { times: 1 });
+    await page.goto('/?lang=es');
+    await page.locator('#card-treasure').click();
+    await expect(page.locator('#toast')).not.toBeEmpty();
+    await expectRoom(page, 'home');
+    await page.locator('#card-treasure').click();
+    await expectRoom(page, 'treasure');
+    await expect(page.locator('#room-title')).toHaveText('El detector de tesoros imperfecto.');
+    await expect(page.locator('#scene-action')).toHaveText('Recorrer la isla');
+    expect(
+      await page.evaluate(() => [...document.styleSheets].some((s) => s.href?.includes('/treasure/room.css'))),
+    ).toBe(true);
+  });
+}

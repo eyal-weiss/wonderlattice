@@ -1,4 +1,6 @@
 Wonderlattice.defineText('ribbon', 'fr', {
+  concept: 'Ruban de Möbius',
+  playQuestion: 'Combien de faces une bande de papier peut-elle avoir ?',
   eyebrow: 'TOPOLOGIE · 3D',
   name: 'Où est l’autre face ?',
   tagline: 'Donnez une demi-torsion à un ruban, et l’une de ses faces disparaît.',
@@ -47,6 +49,7 @@ Wonderlattice.defineText('ribbon', 'fr', {
   tiltDown: 'Incliner la vue vers le bas',
   nameOneSided: 'Le ruban de Möbius',
   nameTwoSided: 'L’anneau tordu',
+  halfway: 'Un tour · de l’autre côté de l’axe',
   statusOneSided: 'Une face · un bord',
   statusTwoSided: 'Deux faces · deux bords',
   showEdges: 'Suivre le bord',

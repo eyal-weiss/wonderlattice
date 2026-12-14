@@ -44,6 +44,7 @@ Wonderlattice.defineText('waves', 'he', {
   viewGroup: 'תצוגת הגל',
   viewWaves: 'חיבור גלים',
   viewPortrait: 'דיוקן מעגלי',
+  pulse: (rate) => `${rate} פעימות בשנייה`,
   beatDetail: (f, g, d) =>
     `הצלילים שלכם: \u2066${f} Hz\u2069 ו־\u2066${g} Hz\u2069. הפרש התדירויות ביניהם הוא \u2066${d} Hz\u2069.`,
   status: (f, g) => `\u2066${f} Hz + ${g} Hz\u2069`,

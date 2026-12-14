@@ -13,14 +13,6 @@
   // Before 2026-09-24 the site was called Wonderloom; its saved trails and exports still open.
   const OLD_KEY = 'wonderloom.trail.v1',
     FORMATS = ['wonderlattice-trail', 'wonderloom-trail'];
-  // Threads between rooms, offered once a visitor has saved something from one side.
-  // Their words are in the 'app' text under trail.bridges, keyed "a-b".
-  const bridges = [
-    ['motion', 'waves'],
-    ['flock', 'traffic'],
-    ['ribbon', 'motion'],
-    ['loom', 'flock'],
-  ];
   const words = () => W.text('app').trail;
   const name = (id) => W.room(id)?.name ?? id;
   let entries = [],
@@ -217,14 +209,24 @@
     const connections = $('trail-connections');
     connections.replaceChildren();
     const visited = new Set(entries.map((e) => e.room));
-    bridges
-      .filter(([a, b]) => W.room(a) && W.room(b) && (visited.has(a) || visited.has(b)))
-      .forEach(([a, b]) => {
-        const thought = words().bridges[`${a}-${b}`];
+    const offered = new Set();
+    const pairs = new Set();
+    const links = [...visited].flatMap((id) => W.related(id, visited));
+    links
+      .sort((a, b) => Number(visited.has(a.to)) - Number(visited.has(b.to)))
+      .filter(({ from, to }) => {
+        const pair = [from, to].sort().join('/');
+        if (offered.has(to) || pairs.has(pair)) return false;
+        pairs.add(pair);
+        offered.add(to);
+        return true;
+      })
+      .slice(0, 3)
+      .forEach(({ from: a, to: b, topic }) => {
+        const thought = W.text('app').threads[topic];
         const bridge = el('div', 'trail-bridge');
         bridge.append(el('span', 'eyebrow', name(a) + ' ↔ ' + name(b)), el('p', '', thought));
-        // Suggest the side not yet visited; if both are, the second.
-        const target = visited.has(a) && !visited.has(b) ? b : visited.has(b) && !visited.has(a) ? a : b;
+        const target = b;
         const go = el('button', 'button', words().explore(name(target)));
         go.addEventListener('click', () => {
           $('trail-dialog').close();

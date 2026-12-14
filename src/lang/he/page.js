@@ -30,6 +30,8 @@ Wonderlattice.defineText('page', 'he', {
     listTitle: 'כל הניסויים',
   },
   home: {
+    browse: 'לפי נושא',
+    back: 'חזרה למפה',
     title: 'לכו בעקבות הסקרנות.',
     intro:
       'Wonderlattice הוא אוסף חינמי של ניסויים קטנים, שאפשר לגעת בהם, עם רעיונות מתמטיים גדולים. בחרו אחד ושחקו. אין כאן תשובה נכונה, ואין צורך להירשם.',
@@ -89,6 +91,7 @@ Wonderlattice.defineText('page', 'he', {
     send: 'שליחה לטלפונים',
   },
   display: {
+    includeLanguage: 'לכלול את השפה בקישורים שמעתיקים',
     title: 'תצוגה',
     close: 'סגירת הגדרות התצוגה',
     size: 'גודל הטקסט',

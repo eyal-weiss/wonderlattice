@@ -1,4 +1,6 @@
 Wonderlattice.defineText('ribbon', 'es', {
+  concept: 'Banda de Möbius',
+  playQuestion: '¿Cuántas caras puede tener una tira de papel?',
   eyebrow: 'TOPOLOGÍA · 3D',
   name: '¿Dónde está el otro lado?',
   tagline: 'Dale media vuelta a una cinta y uno de sus lados desaparece.',
@@ -46,6 +48,7 @@ Wonderlattice.defineText('ribbon', 'es', {
   tiltDown: 'Inclinar la vista hacia abajo',
   nameOneSided: 'La cinta de Möbius',
   nameTwoSided: 'El anillo torcido',
+  halfway: 'Una vuelta · al otro lado del eje',
   statusOneSided: 'Un lado · un borde',
   statusTwoSided: 'Dos lados · dos bordes',
   showEdges: 'Seguir el borde',

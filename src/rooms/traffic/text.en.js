@@ -1,5 +1,7 @@
 /* The tempting shortcut · visitor-facing words (English). */
 Wonderlattice.defineText('traffic', 'en', {
+  concept: 'Braess’s paradox',
+  playQuestion: 'Can a shortcut slow everyone down?',
   eyebrow: 'GAME THEORY',
   name: 'The tempting shortcut',
   tagline: 'A new road that makes every driver slower.',

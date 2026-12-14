@@ -1,5 +1,7 @@
 /* Two players, three leaderboards · visitor-facing words (ar). */
 Wonderlattice.defineText('shots', 'ar', {
+  concept: 'مفارقة سيمبسون',
+  playQuestion: 'هل يمكن أن يخسر اللاعب الأدقّ تسديدًا في المجموع؟',
   eyebrow: 'الإحصاء',
   name: 'لاعبان وثلاث لوحات صدارة',
   tagline: 'قد يفوز لاعب في التسديد من قريب، ويفوز من بعيد، ومع ذلك يخسر في المجموع.',
@@ -52,7 +54,9 @@ Wonderlattice.defineText('shots', 'ar', {
   overallLabel: 'في المجموع',
   attemptsHint: 'كم تسديدة من هذا النوع؟',
   makesOf: (makes, attempts) => `${makes} من ${attempts}`,
-  percent: (pct) => `${Math.round(pct * 100)}%`,
+  percent: (pct) => `\u2066${Math.round(pct * 100)}%\u2069`,
+  closeAttempts: 'التسديدات من قريب',
+  incomplete: 'لا يمكن المقارنة إجمالًا بعد',
   verdict: {
     tied: 'اللاعبان متعادلان في المجموع.',
     aWins: 'اللاعب أ متقدّم في المجموع.',

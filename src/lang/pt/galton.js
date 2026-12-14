@@ -1,5 +1,7 @@
 /* A forma escondida no acaso · palavras para o visitante (pt). */
 Wonderlattice.defineText('galton', 'pt', {
+  concept: 'Tabuleiro de Galton',
+  playQuestion: 'Por que os quiques ao acaso desenham um sino?',
   eyebrow: 'PROBABILIDADE',
   name: 'A forma escondida no acaso',
   tagline:

@@ -896,7 +896,7 @@
      * Saved moments keep the board as it was. The trail stores only numbers, so
      * the grid travels as one whole number, and is kept only if it fits the clues.
      */
-    extraSettings: () => ({ board: model.toNumber(board.grid) }),
+    extraSettings: () => ({ board: board ? model.toNumber(board.grid) : null }),
     restore(saved, s) {
       const grid = model.fromNumber(saved.board, SIDE);
       if (grid && PUZZLES[s.puzzle].every((v, i) => !v || grid[i] === v)) load(s.puzzle, grid);
