@@ -22,16 +22,25 @@ test('every visitor starts by day; the sun and moon button switches to night, an
 });
 
 test('the day typeface comes with the page; the night ones follow quietly once it has loaded', async ({ page }) => {
+  // The source page requests every room separately. Keep their timings from crowding out the late fonts.
+  await page.addInitScript(() => performance.setResourceTimingBufferSize(1000));
   const fonts = [];
   page.on('request', (r) => r.resourceType() === 'font' && fonts.push(r.url().split('/').pop().split('?')[0]));
   await page.goto('/');
   await expect.poll(() => fonts).toContain('rubik-latin.woff2');
-  await expect.poll(() => fonts, { timeout: 10000 }).toContain('im-fell-english-latin.woff2');
-  const { fell, loaded } = await page.evaluate(() => ({
-    fell: performance.getEntriesByType('resource').find((e) => e.name.includes('im-fell-english-latin')).startTime,
-    loaded: performance.getEntriesByType('navigation')[0].loadEventEnd,
-  }));
-  expect(fell).toBeGreaterThanOrEqual(loaded);
+  // A request can start before the browser has recorded its completed resource timing.
+  const loaded = await page.evaluate(() => performance.getEntriesByType('navigation')[0].loadEventEnd);
+  expect(loaded).toBeGreaterThan(0);
+  await expect
+    .poll(
+      () =>
+        page.evaluate(
+          () =>
+            performance.getEntriesByType('resource').find((e) => e.name.includes('im-fell-english-latin'))?.startTime,
+        ),
+      { timeout: 10000 },
+    )
+    .toBeGreaterThanOrEqual(loaded);
   // An English page doesn't download the letters of other scripts (the language menu shows them in the device's font).
   expect(fonts.filter((f) => /hebrew|arabic/.test(f))).toEqual([]);
   // At night, headings are in the engraved typeface.
