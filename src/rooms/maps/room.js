@@ -1108,7 +1108,7 @@
     id: 'maps',
     symbol: '✈',
     theme: 'shape',
-    added: '2026-10-18',
+    added: '2026-12-16',
     eyebrow: t.eyebrow,
     name: t.name,
     tagline: t.tagline,
