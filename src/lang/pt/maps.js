@@ -1,37 +1,38 @@
-/* The straight road that looks bent · visitor-facing words (pt). */
+/* O caminho reto que parece torto · palavras para o visitante (pt). */
 Wonderlattice.defineText('maps', 'pt', {
-  eyebrow: 'MAPS',
-  name: 'The straight road that looks bent',
-  tagline: 'Why a plane from New York to Tokyo flies over Alaska, and why no flat map can tell the whole truth.',
-  title: 'The straight road that looks bent.',
+  eyebrow: 'MAPAS',
+  name: 'O caminho reto que parece torto',
+  tagline:
+    'Por que um avião de Nova York a Tóquio passa sobre o Alasca, e por que nenhum mapa plano conta toda a verdade.',
+  title: 'O caminho reto que parece torto.',
   subtitle:
-    'Two planes fly from New York to Tokyo at the same speed. The one on the curve lands first. Drag the pins, or change the map.',
-  field: 'Geometry on a ball · Maps · Navigation',
-  sceneLabel: 'One Earth, four pictures of it',
-  tip: 'Drag a pin to move it, or drag the map to turn the world · Tap the map to drop a sticker, drag one to move it · Keys: 1 and 2 pick a pin, the arrows move it (or turn the world), Esc lets go, Enter races again',
-  actionLabel: 'Race again',
+    'Dois aviões voam de Nova York a Tóquio na mesma velocidade. O da curva pousa primeiro. Arraste os alfinetes, ou troque o mapa.',
+  field: 'Geometria numa bola · Mapas · Navegação',
+  sceneLabel: 'Uma Terra, quatro retratos dela',
+  tip: 'Arraste um alfinete para movê-lo, ou arraste o mapa para girar o mundo · Toque no mapa para colar um adesivo, arraste um para movê-lo · Teclas: 1 e 2 escolhem um alfinete, as setas o movem (ou giram o mundo), Esc solta, Enter repete a corrida',
+  actionLabel: 'Repetir a corrida',
   canvasLabel:
-    'A map of the world with two pins. A glowing line joins them by the shortest route over the Earth, and a dashed line keeps one compass heading. Two planes race along them at the same speed.',
-  panelEyebrow: 'Choose the map',
-  whyLabel: 'Why is the curve shorter?',
-  nudge: 'Switch to the gnomonic map. The curved route becomes a straight line, and the compass line bends instead.',
+    'Um mapa do mundo com dois alfinetes. Uma linha brilhante os liga pela rota mais curta sobre a Terra, e uma linha tracejada mantém um só rumo na bússola. Dois aviões correm por elas na mesma velocidade.',
+  panelEyebrow: 'Escolha o mapa',
+  whyLabel: 'Por que a curva é mais curta?',
+  nudge: 'Mude para o mapa gnomônico. A rota curva vira uma linha reta, e é a linha da bússola que se entorta.',
   connection: {
-    html: '<strong>Keeping angles, losing sizes.</strong> Mercator’s map keeps every small circle round, however much it grows it. So do the functions in “Bend the plane”, which bend a picture and keep its tiny angles.',
-    label: 'Bend the plane',
+    html: '<strong>Manter os ângulos, perder os tamanhos.</strong> O mapa de Mercator mantém redondo cada círculo pequeno, por mais que o aumente. As funções de “Entorte o plano” fazem o mesmo: entortam uma imagem e mantêm os ângulos minúsculos dela.',
+    label: 'Entorte o plano',
   },
 
   presets: [
-    { name: 'New York to Tokyo', note: 'The shortest way passes over Alaska.' },
-    { name: 'Madrid to Beijing', note: 'Both near 40°N, yet the shortest route climbs to 59°N.' },
-    { name: 'Greenland goes on a diet', note: 'Identical stickers, and Greenland moved to Africa.' },
+    { name: 'De Nova York a Tóquio', note: 'O caminho mais curto passa sobre o Alasca.' },
+    { name: 'De Madri a Pequim', note: 'As duas perto de 40°N, mas a rota mais curta sobe até 59°N.' },
+    { name: 'A Groenlândia faz dieta', note: 'Adesivos idênticos, e a Groenlândia levada para a África.' },
   ],
-  yourOwn: 'Your own route',
+  yourOwn: 'Sua própria rota',
   cities: {
-    newYork: 'New York',
-    tokyo: 'Tokyo',
-    madrid: 'Madrid',
-    beijing: 'Beijing',
-    london: 'London',
+    newYork: 'Nova York',
+    tokyo: 'Tóquio',
+    madrid: 'Madri',
+    beijing: 'Pequim',
+    london: 'Londres',
     losAngeles: 'Los Angeles',
   },
   pin: (n) => `${n}`,
@@ -41,87 +42,87 @@ Wonderlattice.defineText('maps', 'pt', {
   north: (x) => `${x}°N`,
   south: (x) => `${x}°S`,
   percent: (x) => `${x}%`,
-  times: (x) => `×${x}`,
+  times: (x) => `${x}×`,
 
   truths: [
-    'On Mercator’s map, one compass heading is a straight line.',
-    'On the globe, the shortest route is a string pulled tight.',
-    'On the gnomonic map, every shortest route is a straight line.',
-    'On an equal-area map, every sticker covers the same area.',
+    'No mapa de Mercator, um só rumo na bússola é uma linha reta.',
+    'No globo, a rota mais curta é um barbante bem esticado.',
+    'No mapa gnomônico, toda rota mais curta é uma linha reta.',
+    'Num mapa de áreas iguais, todo adesivo cobre a mesma área.',
   ],
   key: {
-    arc: (km) => `Shortest route: ${km}`,
-    rhumb: (km) => `One compass heading: ${km}`,
+    arc: (km) => `Rota mais curta: ${km}`,
+    rhumb: (km) => `Um só rumo na bússola: ${km}`,
   },
-  flying: 'Two planes, the same speed…',
-  first: (km) => `The curve lands first, with ${km} less to fly`,
-  saves: (km, percent) => `The shortest route saves ${km} (${percent})`,
-  same: 'Here both routes are the same line.',
-  greenlandName: 'Greenland',
-  greenlandLabel: (x) => `Greenland ${x}`,
+  flying: 'Dois aviões, a mesma velocidade…',
+  first: (km) => `O da curva pousa primeiro: ${km} a menos`,
+  saves: (km, percent) => `A rota mais curta poupa ${km} (${percent})`,
+  same: 'Aqui as duas rotas são a mesma linha.',
+  greenlandName: 'Groenlândia',
+  greenlandLabel: (x) => `Groenlândia ${x}`,
 
-  viewLabel: 'Map',
-  views: ['Mercator', 'Globe', 'Gnomonic', 'Equal area'],
+  viewLabel: 'Mapa',
+  views: ['Mercator', 'Globo', 'Gnomônico', 'Áreas iguais'],
   viewHints: [
-    'Mercator’s map of 1569: a compass heading is a straight line.',
-    'The Earth as a ball: nothing stretched, but only half of it in sight.',
-    'Every shortest route is a straight line, but less than half the world fits.',
-    'The Gall–Peters map: every place keeps its true area.',
+    'O mapa de Mercator, de 1569: um rumo na bússola é uma linha reta.',
+    'A Terra como uma bola: nada esticado, mas só metade dela à vista.',
+    'Toda rota mais curta é uma linha reta, mas cabe menos da metade do mundo.',
+    'O mapa de Gall–Peters: cada lugar mantém sua área verdadeira.',
   ],
   readout: {
-    arc: 'Shortest route (great circle)',
-    rhumb: 'One compass heading (rhumb line)',
-    greenland: 'Greenland’s copy is drawn',
+    arc: 'Rota mais curta (círculo máximo)',
+    rhumb: 'Um só rumo na bússola (linha de rumo)',
+    greenland: 'A cópia da Groenlândia é desenhada',
   },
-  rule: (percent) => `The shortest route is ${percent} shorter.`,
-  reaches: (lat) => `On the way it reaches ${lat}.`,
-  trueSize: (x) => `${x} its true size`,
-  atTrueSize: 'at its true size',
+  rule: (percent) => `A rota mais curta é ${percent} mais curta.`,
+  reaches: (lat) => `No caminho, ela chega a ${lat}.`,
+  trueSize: (x) => `com ${x} o tamanho real`,
+  atTrueSize: 'no tamanho real',
   stickerRules: [
-    'Mercator draws areas 1 ÷ cos²(latitude) times too big: ×4 at 60°, ×33 at 80°.',
-    'On the globe nothing is stretched: the stickers only tilt away towards the edge.',
-    'The farther from the middle, the bigger the gnomonic map draws things.',
-    'Equal areas, but squashed shapes: near the poles, wide and flat.',
+    'Mercator desenha as áreas 1 ÷ cos²(latitude) vezes maiores: 4× a 60°, 33× a 80°.',
+    'No globo nada é esticado: os adesivos só se inclinam perto da borda.',
+    'Quanto mais longe do meio, maior o mapa gnomônico desenha as coisas.',
+    'Áreas iguais, mas formas achatadas: perto dos polos, largas e baixas.',
   ],
-  stickers: 'Identical stickers all over the world',
-  stickersHint: 'Each covers the same area of the Earth. Tap the map to drop one; drag one to move it.',
-  status: (km) => `${km} by the shortest route`,
-  dropped: (lat, x) => `A sticker at ${lat}, drawn ${x} its true size.`,
-  droppedGlobe: 'A sticker on the globe, at its true size.',
-  picked: (n) => `Pin ${n}: the arrow keys move it. Esc lets go.`,
-  letGo: 'The arrow keys turn the world.',
+  stickers: 'Adesivos idênticos pelo mundo todo',
+  stickersHint: 'Cada um cobre a mesma área da Terra. Toque no mapa para colar um; arraste um para movê-lo.',
+  status: (km) => `${km} pela rota mais curta`,
+  dropped: (lat, x) => `Um adesivo em ${lat}, desenhado com ${x} o tamanho real.`,
+  droppedGlobe: 'Um adesivo no globo, no tamanho real.',
+  picked: (n) => `Alfinete ${n}: as setas o movem. Esc solta.`,
+  letGo: 'As setas giram o mundo.',
 
   guests: [
     {
       name: 'Gerardus Mercator',
-      note: 'In 1569 he drew a world map on which a sailor’s steady compass heading is a straight line.',
+      note: 'Em 1569, ele desenhou um mapa-múndi em que o rumo firme da bússola de um marinheiro é uma linha reta.',
     },
     {
       name: 'Pedro Nunes',
-      note: 'He showed that a ship keeping one compass heading doesn’t follow a great circle, but a curve that spirals towards the pole.',
+      note: 'Ele mostrou que um navio que mantém um só rumo na bússola não segue um círculo máximo, e sim uma curva que espirala em direção ao polo.',
     },
     {
       name: 'Nicolas Auguste Tissot',
-      note: 'In 1859 and 1871 he showed how to see a map’s stretching, by drawing on it tiny circles from the globe.',
+      note: 'Em 1859 e 1871, ele mostrou como ver o quanto um mapa estica, desenhando nele círculos minúsculos vindos do globo.',
     },
   ],
 
   insight: {
-    title: 'Why is the curve shorter?',
-    html: `<p>On a ball, the shortest path between two places runs along a <strong>great circle</strong>: where the ball meets a plane through its centre, like the equator. Stretch a string tight between New York and Tokyo on a globe and it heads north-west, over Canada and Alaska, before coming down to Japan. That is about 10,850 km. Keeping one compass heading the whole way, as the dashed line does, takes about 12,790 km.</p>
-<div class="insight-visual">shortest route: a great circle · straight on Mercator: one compass heading</div>
-<h3>Why the short route looks long</h3>
-<p>Mercator’s map stretches everything near the poles, so the northern part of the curve is drawn far longer than it is. The dashed line keeps one compass heading, crossing every meridian at the same angle; it is called a rhumb line. Gerardus Mercator built his map in 1569 so that rhumb lines come out straight, and that made it a superb chart for sailors: draw a straight line, read off its angle, and steer by the compass. But a straight line on his map is almost never the shortest way.</p>
-<h3>A map on which the shortest routes are straight</h3>
-<p>The gnomonic map projects the globe from its centre onto a flat sheet touching it. Every great circle lies in a plane through the centre, and that plane meets the sheet in a straight line, so every shortest route is drawn straight. The price is huge stretching, and less than half the world fits. Navigators used both: they drew the route as a straight line on a gnomonic chart, then copied its points onto a Mercator chart to steer by.</p>
-<h3>No flat map tells the whole truth</h3>
-<p>In 1827 Carl Friedrich Gauss proved that a ball’s curvature belongs to the surface itself (his <em>Theorema Egregium</em>, the “remarkable theorem”), so no piece of a ball can be laid flat without stretching. Every flat map of the world distorts something. A map can keep every angle, like Mercator’s, or every area, like the Gall–Peters map here (and others, such as Mollweide’s and the Equal Earth map), but never both, and none keeps every distance. In 1859 and 1871 Nicolas Auguste Tissot showed how to see this, by drawing small identical circles from the globe onto the map: on a map that keeps angles they stay round but change size; on one that keeps areas they keep their size but get squashed. The stickers in this room are his circles.</p>
-<details><summary>Greenland and Africa</summary><p>Greenland covers about 2.17 million km², and Africa about 30.4 million km², fourteen times as much. On Mercator’s map they look about the same size, because it draws areas 1 ÷ cos²(latitude) times too big: four times at 60°, about twelve times at 73°, near the middle of Greenland. Moved to the equator, its copy shrinks to its true size: about as big as the Democratic Republic of the Congo.</p></details>
-<details><summary>The mathematics, if you want it</summary><p>On a ball of radius R, the great-circle distance between latitudes φ₁, φ₂ and longitudes λ₁, λ₂ is R × Δσ, where hav(Δσ) = hav(Δφ) + cos φ₁ cos φ₂ hav(Δλ) and hav(x) = sin²(x/2). A rhumb line has length R × √(Δφ² + q²Δλ²), with q = Δφ ÷ Δψ and Δψ the change in ln tan(45° + φ/2), which is exactly Mercator’s height above the equator: that is why rhumb lines come out straight on his map. The room uses R = 6,371 km. Its tests check its distances against an independent calculation, and that the shortest route lands on the map’s straight line in the gnomonic view.</p>
-<p>Mercator didn’t publish how he built his map. Edward Wright published the first accurate tables for drawing it in 1599. Pedro Nunes had described rhumb lines earlier in the sixteenth century. The gnomonic projection is thought to be the oldest of all, perhaps used for maps of the stars in ancient Greece.</p></details>
-<h3>What the room leaves out</h3>
-<p>The Earth here is a perfect ball. The real one is slightly flattened, and distances over it differ from these by up to about 0.5%. Real flights stay close to the great circle, not on it: they follow the winds, and air-traffic and safety rules. The coastlines are simplified, and islands smaller than 5,000 km² are left out. Mercator’s map runs off to infinity at the poles, so it stops at 85° here. Mercator’s map isn’t a mistake: it was made for navigation, does that job well, and a version of it (“Web Mercator”) is still used by online maps, where zooming in on a small area matters more than comparing continents.</p>
-<p>Map data: Natural Earth (public domain).</p>
-<div class="sources"><a class="source-link" href="https://en.wikipedia.org/wiki/Great-circle_distance" target="_blank" rel="noopener">Great-circle distance (Wikipedia)</a><a class="source-link" href="https://en.wikipedia.org/wiki/Rhumb_line" target="_blank" rel="noopener">Rhumb line (Wikipedia)</a><a class="source-link" href="https://en.wikipedia.org/wiki/Mercator_projection" target="_blank" rel="noopener">Mercator projection (Wikipedia)</a><a class="source-link" href="https://en.wikipedia.org/wiki/Gnomonic_projection" target="_blank" rel="noopener">Gnomonic projection (Wikipedia)</a><a class="source-link" href="https://en.wikipedia.org/wiki/Gall%E2%80%93Peters_projection" target="_blank" rel="noopener">Gall–Peters projection (Wikipedia)</a><a class="source-link" href="https://en.wikipedia.org/wiki/Tissot%27s_indicatrix" target="_blank" rel="noopener">Tissot’s indicatrix (Wikipedia)</a><a class="source-link" href="https://en.wikipedia.org/wiki/Theorema_Egregium" target="_blank" rel="noopener">Theorema Egregium (Wikipedia)</a><a class="source-link" href="https://en.wikipedia.org/wiki/Greenland" target="_blank" rel="noopener">Greenland (Wikipedia)</a><a class="source-link" href="https://en.wikipedia.org/wiki/Africa" target="_blank" rel="noopener">Africa (Wikipedia)</a><a class="source-link" href="https://pubs.usgs.gov/pp/1395/report.pdf" target="_blank" rel="noopener">J. P. Snyder, Map Projections: A Working Manual (USGS, 1987)</a><a class="source-link" href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a><a class="source-link" href="https://mathshistory.st-andrews.ac.uk/Biographies/Mercator_Gerardus/" target="_blank" rel="noopener">Gerardus Mercator (MacTutor)</a><a class="source-link" href="https://mathshistory.st-andrews.ac.uk/Biographies/Nunes/" target="_blank" rel="noopener">Pedro Nunes (MacTutor)</a></div>`,
+    title: 'Por que a curva é mais curta?',
+    html: `<p>Numa bola, o caminho mais curto entre dois lugares segue um <strong>círculo máximo</strong>: onde a bola encontra um plano que passa pelo centro dela, como o equador. Estique bem um barbante entre Nova York e Tóquio num globo e ele segue para noroeste, sobre o Canadá e o Alasca, antes de descer até o Japão. São cerca de 10.850 km. Manter um só rumo na bússola o caminho todo, como faz a linha tracejada, leva cerca de 12.790 km.</p>
+<div class="insight-visual">rota mais curta: um círculo máximo · reta no mapa de Mercator: um só rumo na bússola</div>
+<h3>Por que a rota curta parece longa</h3>
+<p>O mapa de Mercator estica tudo perto dos polos, então a parte norte da curva é desenhada muito mais comprida do que é. A linha tracejada mantém um só rumo na bússola, cruzando todos os meridianos no mesmo ângulo; ela se chama linha de rumo, ou loxodromia. Gerardus Mercator construiu seu mapa em 1569 para que as linhas de rumo saíssem retas, e isso fez dele uma carta excelente para os marinheiros: trace uma linha reta, leia o ângulo dela e siga a bússola. Mas uma linha reta no mapa dele quase nunca é o caminho mais curto.</p>
+<h3>Um mapa em que as rotas mais curtas são retas</h3>
+<p>O mapa gnomônico projeta o globo, a partir do centro dele, numa folha plana que o toca. Todo círculo máximo fica num plano que passa pelo centro, e esse plano encontra a folha numa linha reta, então toda rota mais curta é desenhada reta. O preço é um esticamento enorme, e cabe menos da metade do mundo. Os navegadores usavam os dois: traçavam a rota como uma linha reta numa carta gnomônica e depois copiavam os pontos dela para uma carta de Mercator, para se guiar por ela.</p>
+<h3>Nenhum mapa plano conta toda a verdade</h3>
+<p>Em 1827, Carl Friedrich Gauss provou que a curvatura de uma bola pertence à própria superfície (seu <em>Theorema Egregium</em>, o “teorema notável”), então nenhum pedaço de bola pode ser aberto num plano sem esticar. Todo mapa plano do mundo distorce alguma coisa. Um mapa pode manter todos os ângulos, como o de Mercator, ou todas as áreas, como o mapa de Gall–Peters daqui (e outros, como o de Mollweide e o mapa Equal Earth), mas nunca as duas coisas, e nenhum mantém todas as distâncias. Em 1859 e 1871, Nicolas Auguste Tissot mostrou como ver isso, desenhando no mapa pequenos círculos idênticos vindos do globo: num mapa que mantém os ângulos, eles continuam redondos mas mudam de tamanho; num que mantém as áreas, eles mantêm o tamanho mas ficam achatados. Os adesivos desta sala são os círculos dele.</p>
+<details><summary>A Groenlândia e a África</summary><p>A Groenlândia cobre cerca de 2,17 milhões de km², e a África, cerca de 30,4 milhões de km², quatorze vezes mais. No mapa de Mercator, as duas parecem ter mais ou menos o mesmo tamanho, porque ele desenha as áreas 1 ÷ cos²(latitude) vezes maiores: quatro vezes a 60°, cerca de doze vezes a 73°, perto do meio da Groenlândia. Levada para o equador, a cópia dela encolhe até o tamanho real: mais ou menos o da República Democrática do Congo.</p></details>
+<details><summary>A matemática, se você quiser</summary><p>Numa bola de raio R, a distância pelo círculo máximo entre as latitudes φ₁, φ₂ e as longitudes λ₁, λ₂ é R × Δσ, em que hav(Δσ) = hav(Δφ) + cos φ₁ cos φ₂ hav(Δλ) e hav(x) = sin²(x/2). Uma linha de rumo tem comprimento R × √(Δφ² + q²Δλ²), com q = Δφ ÷ Δψ, sendo Δψ a variação de ln tan(45° + φ/2), que é exatamente a altura de Mercator acima do equador: é por isso que as linhas de rumo saem retas no mapa dele. A sala usa R = 6.371 km. Os testes dela conferem as distâncias com um cálculo independente, e também que a rota mais curta cai sobre a linha reta do mapa na vista gnomônica.</p>
+<p>Mercator não publicou como construiu seu mapa. Edward Wright publicou as primeiras tabelas precisas para desenhá-lo em 1599. Pedro Nunes já tinha descrito as linhas de rumo antes, no século XVI. Acredita-se que a projeção gnomônica seja a mais antiga de todas, talvez usada para mapas das estrelas na Grécia antiga.</p></details>
+<h3>O que a sala deixa de fora</h3>
+<p>A Terra daqui é uma bola perfeita. A de verdade é levemente achatada, e as distâncias sobre ela diferem destas em até cerca de 0,5%. Os voos de verdade ficam perto do círculo máximo, não em cima dele: seguem os ventos e as regras de tráfego aéreo e de segurança. Os litorais são simplificados, e ilhas com menos de 5.000 km² ficam de fora. O mapa de Mercator vai até o infinito nos polos, então aqui ele para em 85°. O mapa de Mercator não é um erro: foi feito para a navegação, faz bem esse trabalho, e uma versão dele (“Web Mercator”) ainda é usada pelos mapas online, em que dar zoom numa área pequena importa mais do que comparar continentes.</p>
+<p>Dados do mapa: Natural Earth (domínio público).</p>
+<div class="sources"><a class="source-link" href="https://en.wikipedia.org/wiki/Great-circle_distance" target="_blank" rel="noopener">Distância pelo círculo máximo (Wikipedia, em inglês)</a><a class="source-link" href="https://en.wikipedia.org/wiki/Rhumb_line" target="_blank" rel="noopener">Linha de rumo (Wikipedia, em inglês)</a><a class="source-link" href="https://en.wikipedia.org/wiki/Mercator_projection" target="_blank" rel="noopener">Projeção de Mercator (Wikipedia, em inglês)</a><a class="source-link" href="https://en.wikipedia.org/wiki/Gnomonic_projection" target="_blank" rel="noopener">Projeção gnomônica (Wikipedia, em inglês)</a><a class="source-link" href="https://en.wikipedia.org/wiki/Gall%E2%80%93Peters_projection" target="_blank" rel="noopener">Projeção de Gall–Peters (Wikipedia, em inglês)</a><a class="source-link" href="https://en.wikipedia.org/wiki/Tissot%27s_indicatrix" target="_blank" rel="noopener">Indicatriz de Tissot (Wikipedia, em inglês)</a><a class="source-link" href="https://en.wikipedia.org/wiki/Theorema_Egregium" target="_blank" rel="noopener">Theorema Egregium (Wikipedia, em inglês)</a><a class="source-link" href="https://en.wikipedia.org/wiki/Greenland" target="_blank" rel="noopener">Groenlândia (Wikipedia, em inglês)</a><a class="source-link" href="https://en.wikipedia.org/wiki/Africa" target="_blank" rel="noopener">África (Wikipedia, em inglês)</a><a class="source-link" href="https://pubs.usgs.gov/pp/1395/report.pdf" target="_blank" rel="noopener">J. P. Snyder, Map Projections: A Working Manual (USGS, 1987, em inglês)</a><a class="source-link" href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth (em inglês)</a><a class="source-link" href="https://mathshistory.st-andrews.ac.uk/Biographies/Mercator_Gerardus/" target="_blank" rel="noopener">Gerardus Mercator (MacTutor, em inglês)</a><a class="source-link" href="https://mathshistory.st-andrews.ac.uk/Biographies/Nunes/" target="_blank" rel="noopener">Pedro Nunes (MacTutor, em inglês)</a></div>`,
   },
 });
