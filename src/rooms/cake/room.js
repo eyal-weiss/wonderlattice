@@ -869,7 +869,7 @@
     eyebrow: t.eyebrow,
     name: t.name,
     theme: 'games',
-    added: '2026-10-19',
+    added: '2026-12-17',
     tagline: t.tagline,
     accent: { background: '#2a1d24', border: '#e27d96', color: '#fbcfe8' },
 

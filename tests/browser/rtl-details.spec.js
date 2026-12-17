@@ -52,8 +52,9 @@ test('the Julia room’s label keeps its formula’s letters as they are', async
   await expect(page.locator('#scene-label')).toHaveText('One rule · z → z² + c');
 });
 
-// The globe, stopping and voltage rooms draw their pictures left to right on every page, so a Hebrew or Arabic label
-// there needs marks to keep its punctuation and numbers in place. Each label drawn must look as it would in the page.
+// The globe, stopping and voltage rooms draw their pictures left to right on every page, and the cake room draws the
+// lengths under its cake that way, so a Hebrew or Arabic label there needs marks to keep its punctuation and numbers
+// in place. Each label drawn must look as it would in the page.
 test('on left-to-right pictures, Hebrew and Arabic labels read as they do in the page', async ({ page }) => {
   await page.addInitScript(() => {
     window.__drawn = new Set();
@@ -118,5 +119,11 @@ test('on left-to-right pictures, Hebrew and Arabic labels read as they do in the
       await expect.poll(drawn).toBeGreaterThan(5);
       expect(await misordered(), `${lang} voltage${settings}`).toEqual([]);
     }
+    // The cake with its three pieces: under each, how long it is as a share of the whole cake.
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('about:blank');
+    await page.goto(`/?lang=${lang}#room=cake`);
+    await expect.poll(drawn).toBeGreaterThan(0);
+    expect(await misordered(), `${lang} cake`).toEqual([]);
   }
 });
