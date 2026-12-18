@@ -119,6 +119,12 @@ test('on left-to-right pictures, Hebrew and Arabic labels read as they do in the
       await expect.poll(drawn).toBeGreaterThan(5);
       expect(await misordered(), `${lang} voltage${settings}`).toEqual([]);
     }
+    // The map race under way, whose labels are drawn left to right after the first frame: the cities, the
+    // route's northernmost latitude, and the copy of Greenland with how many times too big it is drawn.
+    await page.goto('about:blank');
+    await page.goto(`/?lang=${lang}#room=maps&stickers=true`);
+    await expect.poll(drawn).toBeGreaterThan(3);
+    expect(await misordered(), `${lang} maps`).toEqual([]);
     // The cake with its three pieces: under each, how long it is as a share of the whole cake.
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('about:blank');
