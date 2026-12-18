@@ -6,7 +6,7 @@
 
 ![Wonderlattice: the start of the route on the home map, with a flower drawn by turning arms, a road diagram and a flock](assets/social.jpg)
 
-Wonderlattice is a free collection of fifty-two rooms, each built around one surprise:
+Wonderlattice is a free collection of fifty-three rooms, each built around one surprise:
 
 - **Shape & space:** draw flowers with two turning arms, walk along a ribbon that has only one side, bend the plane
   until a circle becomes a wing, drag one seed to grow infinite fractal coastlines, play one shot twice on two billiard
@@ -25,8 +25,9 @@ Wonderlattice is a free collection of fifty-two rooms, each built around one sur
   come home, a floor that one glance at the colours proves no dominoes can cover, 100 cards turned one at a time,
   where just looking at the first 37, then leaping, finds the biggest more than a third of the time, a hotel with
   every room taken that still fits one more guest, then endlessly many, until a coach arrives that no rearranging can
-  seat, and six students paired with six clubs so that nobody would rather swap, where whoever asks first gets the
-  best deal.
+  seat, six students paired with six clubs so that nobody would rather swap, where whoever asks first gets the
+  best deal, and one cake cut for three people with different tastes, so that each of them gets more than half by
+  their own taste.
 - **Making:** a loom that weaves twill, stripes and houndstooth from a tiny grid of choices, an Escher-style tile
   whose edges you bend while it still covers the plane, and a strip of paper, folded in half again and again, that
   opens into a dragon.
