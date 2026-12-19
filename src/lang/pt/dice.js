@@ -1,4 +1,36 @@
 Wonderlattice.defineText('dice', 'pt', {
+  invitations: {
+    fair: [
+      'O que faria você querer escolher primeiro?',
+      'Experimente os três dados. Dê um poder a quem escolhe primeiro, talvez repetir um lançamento por partida. Jogue dez rodadas no papel. Como ajustaria a regra?',
+      'Quem escolhe primeiro pode ____.',
+    ],
+    cards: [
+      'Dá para jogar sem rolar os dados?',
+      'Copie as seis faces de cada dado em seis papéis. Sorteie um papel de cada uma de duas pilhas sem devolver. Quando você trocaria de pilha se pudesse?',
+      'Só posso trocar de pilha quando ____.',
+    ],
+    league: [
+      'Quem ganha um torneio em que todo mundo tem rival?',
+      'Monte uma chave com três dados e passe um direto para a final. Jogue duas vezes dando essa vaga a dados diferentes. Crie uma chave mais justa.',
+      'Um dado vai para a final se ____.',
+    ],
+    repair: [
+      'Uma face nova pode quebrar o círculo?',
+      'Copie os três dados. Mude um número em um dado e desenhe as novas setas. Se ficar na dúvida, desenhe os 36 pares possíveis.',
+      'Minha nova face mostra ____.',
+    ],
+    reversal: [
+      'Que mágica dá para fazer com dois dados de cada cor?',
+      'Escolha duas cores dos dados de Grime. Desenhe uma previsão e dobre o papel. Decida quando revelar o que acontece se cada lado somar dois lançamentos.',
+      'Meu público vai esperar ____.',
+    ],
+    menu: [
+      'Um cardápio também pode andar em círculos?',
+      'Escolha três pratos e peça a três amigos que os ordenem por preferência. Desenhe uma seta para cada escolha da maioria entre dois pratos. Consegue inventar preferências que fechem um círculo?',
+      'Os três pratos são ____.',
+    ],
+  },
   eyebrow: 'CONTAGEM',
   name: 'Os dados que vencem uns aos outros',
   tagline: 'Escolha qualquer dado. Sempre existe um que o vence.',

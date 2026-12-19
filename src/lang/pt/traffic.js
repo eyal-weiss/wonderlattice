@@ -1,4 +1,36 @@
 Wonderlattice.defineText('traffic', 'pt', {
+  invitations: {
+    sign: [
+      'O que diria uma placa sobre o atalho?',
+      'Compare a viagem com mil e quatro mil motoristas, com a via aberta e fechada. Escreva uma placa de seis palavras em que confiaria nos dois casos.',
+      'Minha placa precisa ter a palavra ____.',
+    ],
+    gate: [
+      'Um relógio administraria a via melhor que o prefeito?',
+      'Ache dois volumes de trânsito que levem a escolhas opostas. Desenhe o trânsito do dia e marque quando a cancela abre. E se o horário de pico chegar cedo?',
+      'A cancela abre quando ____.',
+    ],
+    neighbors: [
+      'Quem sentiria falta de uma rua que atrasava todo mundo?',
+      'Copie o mapa e acrescente uma casa no meio do atalho. Escolha um destino para os moradores. Conte num cartão-postal como foi o fechamento da rua para eles.',
+      'Toda manhã os moradores vão para ____.',
+    ],
+    evolution: [
+      'Qual caminho sobreviveria a uma semana de imitação?',
+      'Desenhe dez pontos para dez motoristas. Toda manhã um deles copia a rota mais rápida de ontem. Invente uma regra de atraso para vias cheias. A favorita continua mudando?',
+      'Cada motorista a mais acrescenta ____ minutos.',
+    ],
+    game: [
+      'Dá para criar um engarrafamento na mesa da cozinha?',
+      'Desenhe duas rotas. Cada pessoa esconde uma moeda com sua escolha, cara ou coroa. Invente um custo para dividir a via, revelem as moedas juntos e joguem de novo.',
+      'Dividir a via custa ____ pontos.',
+    ],
+    queue: [
+      'Onde mais um atalho poderia aumentar uma fila?',
+      'Desenhe duas filas num festival. Abra uma passagem entre elas. Decida como as pessoas escolhem e mova dez ingressos de papel pelo desenho.',
+      'As pessoas mudam de fila quando ____.',
+    ],
+  },
   concept: 'Paradoxo de Braess',
   playQuestion: 'Um atalho pode atrasar todo mundo?',
   eyebrow: 'TEORIA DOS JOGOS',

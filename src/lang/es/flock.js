@@ -1,4 +1,36 @@
 Wonderlattice.defineText('flock', 'es', {
+  invitations: {
+    orchestra: [
+      '¿Cómo sonaría una bandada si cada ave tocara una nota?',
+      'Sigue a un ave. Tararea más agudo cuando suba o más fuerte cuando se le acerquen otras. Inventa una segunda voz para cuando la bandada se divida.',
+      'La nota sube cuando un ave ____.',
+    ],
+    memory: [
+      '¿Y si un ave recordara el giro de ayer?',
+      'Activa las estelas. Copia una curva en papel y dibuja un ave que siga girando tres tiempos más. Decide cuándo se desvanece su recuerdo.',
+      'El ave olvida el giro cuando ____.',
+    ],
+    harbor: [
+      '¿Puedes guiar la bandada a un puerto imaginario?',
+      'Elige una zona del cielo. Reúne allí a las aves con solo tres toques. Diseña un puerto más difícil para otra persona.',
+      'El puerto tiene forma de ____.',
+    ],
+    fourth: [
+      '¿Qué cuarta regla darías a las aves?',
+      'Baja una regla a cero y observa qué falla. Dibuja una alternativa que un ave pueda seguir mirando solo a dos vecinas.',
+      'Mis aves se fijan en ____.',
+    ],
+    chorus: [
+      '¿Puede un grupo cambiar de rumbo sin director?',
+      'Siéntense en círculo. Cada persona gira despacio un dedo para apuntar como alguien de al lado. Inventen una señal secreta que mande una ola alrededor del círculo.',
+      'Nuestra señal secreta es ____.',
+    ],
+    weather: [
+      '¿Cómo encerrarías una tormenta en una bandada?',
+      'Usa las tres reglas para agitar el cielo. Guarda la escena y cambia una sola regla para crear la calma tras la tormenta. ¿Con cuál abrirías tu película?',
+      'El cielo cambia cuando ____.',
+    ],
+  },
   eyebrow: 'EMERGENCIA',
   name: 'Una mente de muchos',
   tagline: 'Sin líder, solo vecinos: guía una bandada y ponla en movimiento.',

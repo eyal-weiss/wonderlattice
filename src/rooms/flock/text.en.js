@@ -1,5 +1,37 @@
 /* A mind of many · visitor-facing words (English). */
 Wonderlattice.defineText('flock', 'en', {
+  invitations: {
+    orchestra: [
+      'What would a flock sound like if each bird played a note?',
+      'Choose a bird to follow. Hum higher as it climbs, or louder as it gains neighbors. Invent a second voice for the moment the flock splits.',
+      'The pitch rises when a bird ____.',
+    ],
+    memory: [
+      'What if a bird remembered yesterday’s turn?',
+      'Turn on trails. Trace one bend on paper, then draw a bird that keeps turning for three extra beats. Decide when its memory should let go.',
+      'A bird forgets a turn when ____.',
+    ],
+    harbor: [
+      'Can you guide a flock into an imaginary harbor?',
+      'Pick a patch of sky. Give yourself just three touches to gather birds there. Now design a trickier harbor for someone else.',
+      'The harbor is shaped like ____.',
+    ],
+    fourth: [
+      'What fourth rule would you give the birds?',
+      'Turn one rule down to zero and watch what goes wrong. Sketch a replacement rule that a bird could follow by watching just two neighbors.',
+      'My birds pay attention to ____.',
+    ],
+    chorus: [
+      'Can a group change direction without a conductor?',
+      'Sit in a circle with friends. Each person slowly turns a finger to match a neighbor. Invent a secret signal that could send a wave around the circle.',
+      'Our secret signal is ____.',
+    ],
+    weather: [
+      'How would you bottle a thunderstorm in a flock?',
+      'Use the three rules to make a restless sky. Save it, then change just one rule to make the calm after the storm. Which version would open your movie?',
+      'The sky changes when ____.',
+    ],
+  },
   eyebrow: 'EMERGENCE',
   name: 'A mind of many',
   tagline: 'No leader, just neighbours: guide a flock into motion.',

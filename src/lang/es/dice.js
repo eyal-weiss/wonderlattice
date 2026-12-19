@@ -1,4 +1,36 @@
 Wonderlattice.defineText('dice', 'es', {
+  invitations: {
+    fair: [
+      '¿Qué te animaría a elegir primero?',
+      'Prueba los tres dados. Dale un poder a quien elija primero, quizá repetir una tirada por partida. Juega diez rondas en papel. ¿Cómo ajustarías la regla?',
+      'Quien elige primero puede ____.',
+    ],
+    cards: [
+      '¿Puedes jugar sin lanzar los dados?',
+      'Copia las seis caras de cada dado en seis papelitos. Saca uno de cada uno de dos montones sin devolverlos. ¿Cuándo cambiarías de montón si pudieras?',
+      'Solo puedo cambiar de montón cuando ____.',
+    ],
+    league: [
+      '¿Quién gana un torneo en el que todos tienen rival?',
+      'Dibuja un torneo de tres dados y pasa uno directo a la final. Juega dos veces y cambia el dado que recibe ese pase. Diseña un torneo más justo.',
+      'Un dado llega a la final si ____.',
+    ],
+    repair: [
+      '¿Puede una sola cara nueva romper el círculo?',
+      'Copia los tres dados. Cambia un número de uno de ellos y dibuja las flechas nuevas. Para resolver una duda, dibuja las 36 parejas posibles.',
+      'En mi cara nueva aparece el número ____.',
+    ],
+    reversal: [
+      '¿Podrías hacer magia con dos dados de cada color?',
+      'Elige dos colores de los dados de Grime. Dibuja una predicción y dobla el papel. Decide cuándo revelar qué pasa si cada lado suma dos tiradas.',
+      'Mi público esperará ____.',
+    ],
+    menu: [
+      '¿También puede un menú dar vueltas en círculo?',
+      'Elige tres platos y pide a tres amigos que los ordenen por preferencia. Dibuja una flecha por cada mayoría entre dos platos. ¿Puedes inventar preferencias que cierren el círculo?',
+      'Los tres platos son ____.',
+    ],
+  },
   eyebrow: 'CONTAR',
   name: 'Los dados que se ganan entre sí',
   tagline: 'Elige cualquier dado. Siempre hay uno que le gana.',

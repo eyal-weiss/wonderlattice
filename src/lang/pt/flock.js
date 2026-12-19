@@ -1,4 +1,36 @@
 Wonderlattice.defineText('flock', 'pt', {
+  invitations: {
+    orchestra: [
+      'Como soaria um bando se cada ave tocasse uma nota?',
+      'Siga uma ave. Cantarole mais agudo quando ela subir ou mais forte quando ganhar vizinhas. Invente uma segunda voz para quando o bando se dividir.',
+      'A nota sobe quando uma ave ____.',
+    ],
+    memory: [
+      'E se uma ave se lembrasse da curva de ontem?',
+      'Ative os rastros. Copie uma curva no papel e desenhe uma ave que continua virando por mais três tempos. Decida quando a lembrança se apaga.',
+      'A ave esquece a curva quando ____.',
+    ],
+    harbor: [
+      'Consegue guiar o bando até um porto imaginário?',
+      'Escolha um pedaço do céu. Junte as aves ali com apenas três toques. Agora invente um porto mais difícil para outra pessoa.',
+      'O porto tem forma de ____.',
+    ],
+    fourth: [
+      'Que quarta regra você daria às aves?',
+      'Leve uma regra a zero e veja o que dá errado. Esboce outra regra que uma ave possa seguir observando só duas vizinhas.',
+      'Minhas aves prestam atenção em ____.',
+    ],
+    chorus: [
+      'Um grupo pode mudar de direção sem regente?',
+      'Sente-se em roda com amigos. Cada pessoa vira devagar um dedo para apontar na mesma direção de alguém ao lado. Inventem um sinal secreto que mande uma onda pela roda.',
+      'Nosso sinal secreto é ____.',
+    ],
+    weather: [
+      'Como guardar uma tempestade dentro de um bando?',
+      'Use as três regras para agitar o céu. Salve a cena e mude uma regra só para criar a calmaria depois da tempestade. Qual cena abriria seu filme?',
+      'O céu muda quando ____.',
+    ],
+  },
   eyebrow: 'EMERGÊNCIA',
   name: 'Uma mente de muitos',
   tagline: 'Sem líder, só vizinhos: coloque um bando em movimento.',

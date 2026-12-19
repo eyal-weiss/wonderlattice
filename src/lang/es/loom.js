@@ -1,4 +1,36 @@
 Wonderlattice.defineText('loom', 'es', {
+  invitations: {
+    signature: [
+      '¿Puedes esconder tu inicial en una tela?',
+      'Dibuja tu inicial en la cuadrícula pequeña. Busca un orden de los hilos que la disimule. Dale una sola pista a alguien para encontrarla.',
+      'Quiero esconder la letra ____.',
+    ],
+    score: [
+      '¿Puede una bufanda ser una partitura?',
+      'Lee las cuatro filas como cuatro notas. Recorre las columnas tarareando una nota marcada o dando una palmada si hay un acorde. Cambia una casilla para inventar otro final.',
+      'Una columna llena suena como ____.',
+    ],
+    pair: [
+      '¿Qué hace que dos bufandas distintas formen pareja?',
+      'Elige para quién diseñar. Guarda una tela para esa persona y cambia solo dos casillas para crear la tuya. ¿Qué detalle deben compartir?',
+      'Las dos bufandas deben tener ____.',
+    ],
+    mistake: [
+      '¿Puede un error convertirse en tu sello personal?',
+      'Empieza con la sarga. Cierra los ojos y cambia una casilla. Busca dónde se repite la nueva marca y bautiza la tela que inventaste por accidente.',
+      'La marca nueva me recuerda a ____.',
+    ],
+    paper: [
+      '¿Puedes tejer una puesta de sol de bolsillo?',
+      'Elige papeles de dos colores. Entrelaza cuatro tiras con otras cuatro siguiendo una fila de la cuadrícula por tira. Decide por dónde asomará el último rayo de sol.',
+      'Los dos colores de mi atardecer son ____.',
+    ],
+    signal: [
+      '¿Puede un estampado llevar un mensaje secreto?',
+      'Haz que cada columna de cuatro casillas represente una letra. Inventa un alfabeto para un mensaje de cuatro letras. Dale a alguien la clave y la cuadrícula.',
+      'Mi mensaje de cuatro letras es ____.',
+    ],
+  },
   eyebrow: 'TEJIDO',
   name: 'El telar matemático',
   tagline: 'Cambia una casilla en una cuadrícula diminuta de síes y noes, y toda la tela cambia.',

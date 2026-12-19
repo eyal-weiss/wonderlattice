@@ -503,6 +503,37 @@
       </footer>
     </div>
 
+    <section id="invitation" aria-labelledby="invite-label" hidden>
+      <div>
+        <span id="invite-label" class="eyebrow"></span>
+        <h2 id="invite-question" aria-live="polite" aria-atomic="true"></h2>
+      </div>
+      <div class="invite-actions">
+        <button class="button primary" id="invite-explore" aria-haspopup="dialog"></button>
+        <button class="button" id="invite-another"></button>
+        <button class="quiet" id="invite-previous"></button>
+      </div>
+    </section>
+    <dialog id="invitation-dialog" aria-labelledby="invite-title">
+      <div class="dialog-head">
+        <h2 id="invite-title"></h2>
+        <button class="button icon-button close" id="invite-close">✕</button>
+      </div>
+      <h3 id="invite-try"></h3>
+      <p id="invite-action"></p>
+      <div class="invite-actions">
+        <button class="button primary" id="invite-keep"></button>
+        <button class="button" id="invite-share"></button>
+      </div>
+      <details id="invite-details">
+        <summary id="invite-ai"></summary>
+        <p><label for="invite-prompt" id="invite-hint"></label></p>
+        <textarea id="invite-prompt" rows="9"></textarea>
+        <button class="button" id="invite-copy"></button>
+      </details>
+      <span id="invite-status" role="status"></span>
+    </dialog>
+
     <dialog id="why-dialog" aria-labelledby="why-title">
       <div class="dialog-head">
         <h2 id="why-title" data-t="why.titleHtml">A little motion,<br />a lot of possibility.</h2>
@@ -799,6 +830,7 @@
     <script src="./src/features/guests.js"></script>
     <script src="./src/features/threads.js"></script>
     <script src="./src/features/trail.js"></script>
+    <script src="./src/features/invitations.js"></script>
     <script src="./src/features/feedback.js"></script>
     <script src="./src/rooms/motion/model.js"></script>
     <script src="./src/rooms/motion/text.en.js"></script>

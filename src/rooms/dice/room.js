@@ -786,6 +786,11 @@
     // set: which dice; you: your die; rival: my die, or -1 to let the room choose; speed: rolls a second.
     defaults: { set: 0, you: 0, rival: -1, speed: 20, pairs: false },
     ranges: { set: [0, 2, 'integer'], you: [0, 3, 'integer'], rival: [-1, 3, 'integer'], speed: [2, 100, 'integer'] },
+    invitationStart: (s) => {
+      const { set, you, me, copies } = contest({ ...s });
+      const die = (i) => t.pickDie(t.names[s.set][i], set.dice[i]);
+      return [t.name, t.sets[s.set], die(you), die(me), copies === 2 ? t.pairs : ''].filter(Boolean).join(' · ');
+    },
     defaultPreset: 0,
     presets: [
       { set: 0, you: 0, rival: -1, pairs: false },

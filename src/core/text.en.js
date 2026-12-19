@@ -6,6 +6,22 @@
 Wonderlattice.defineLanguage('en', { name: 'English', dir: 'ltr', speech: 'en-US' });
 
 Wonderlattice.defineText('app', 'en', {
+  invitation: {
+    label: 'A little inspiration',
+    explore: 'Explore this idea',
+    another: 'Another idea',
+    previous: 'Previous',
+    try: 'Try it yourself',
+    ai: 'Create with AI',
+    hint: 'Fill in the blank or change anything. Copy the text into an AI tool of your choice. Nothing is sent from here.',
+    copy: 'Copy prompt',
+    keep: 'Keep in My trail',
+    share: 'Copy idea link',
+    close: 'Close idea',
+    copied: 'Copied.',
+    prompt:
+      'Ask me one question about a creative choice I still get to make, then wait. Use my answer to help me make a small first version with materials or tools I have. Explain one bit of math I can use to change it again.',
+  },
   threads: {
     motion_waves: 'Watch rotations turn into waves.',
     phases_voltage: 'How does power travel?',

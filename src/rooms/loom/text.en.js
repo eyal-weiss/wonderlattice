@@ -1,5 +1,37 @@
 /* The mathematical loom · visitor-facing words (English). */
 Wonderlattice.defineText('loom', 'en', {
+  invitations: {
+    signature: [
+      'Can you hide your initial in a piece of cloth?',
+      'Draw the first letter of your name in the little grid. Find a thread order that disguises it. Give a friend one clue to find it again.',
+      'I want to hide the letter ____.',
+    ],
+    score: [
+      'Could a scarf be sheet music?',
+      'Read the four rows of the little grid as four notes. Play the columns in order, humming one marked note or clapping a chord. Flip one square to change the ending.',
+      'A full column sounds like ____.',
+    ],
+    pair: [
+      'What makes two different scarves belong together?',
+      'Choose someone to design for. Save a cloth for them, then make yours by changing just two squares. Decide which detail the pair must share.',
+      'Both scarves must have ____.',
+    ],
+    mistake: [
+      'Could a mistake become your trademark?',
+      'Begin with twill. Close your eyes and change one square. Find the new mark where it repeats and give your accidental fabric a name.',
+      'The new mark reminds me of ____.',
+    ],
+    paper: [
+      'Can you weave a pocket-sized sunset?',
+      'Pick two colors of paper. Weave four strips across four more, using one row of the grid per strip. Choose where the last sliver of sunlight appears.',
+      'My two sunset colors are ____.',
+    ],
+    signal: [
+      'Can a pattern carry a secret message?',
+      'Let each column of four squares stand for a letter. Invent an alphabet for a four-letter message. Give someone the key and the grid.',
+      'My four-letter message is ____.',
+    ],
+  },
   eyebrow: 'WEAVING',
   name: 'The mathematical loom',
   tagline: 'Flip one square in a tiny grid of yes and no, and the whole cloth changes.',

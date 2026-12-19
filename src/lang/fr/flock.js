@@ -1,4 +1,36 @@
 Wonderlattice.defineText('flock', 'fr', {
+  invitations: {
+    orchestra: [
+      'Quelle musique ferait un vol d’oiseaux si chacun jouait une note ?',
+      'Suivez un oiseau. Fredonnez plus aigu quand il monte ou plus fort quand ses voisins se rapprochent. Inventez une seconde voix pour le moment où le groupe se sépare.',
+      'La note monte quand un oiseau ____.',
+    ],
+    memory: [
+      'Et si un oiseau se souvenait du virage d’hier ?',
+      'Activez les traînées. Copiez un virage sur papier puis dessinez un oiseau qui tourne encore trois temps. Décidez quand son souvenir s’efface.',
+      'L’oiseau oublie le virage quand ____.',
+    ],
+    harbor: [
+      'Pouvez-vous guider les oiseaux vers un port imaginaire ?',
+      'Choisissez un coin de ciel. Rassemblez-y les oiseaux en trois touches seulement. Dessinez ensuite un port plus difficile à atteindre pour quelqu’un d’autre.',
+      'Le port a la forme de ____.',
+    ],
+    fourth: [
+      'Quelle quatrième règle donneriez-vous aux oiseaux ?',
+      'Réduisez une règle à zéro et regardez ce qui se dérègle. Dessinez une règle de remplacement qu’un oiseau pourrait suivre en observant seulement deux voisins.',
+      'Mes oiseaux prêtent attention à ____.',
+    ],
+    chorus: [
+      'Un groupe peut-il changer de direction sans chef d’orchestre ?',
+      'Asseyez-vous en cercle. Chacun tourne lentement un doigt pour indiquer la même direction qu’un voisin. Inventez un signal secret qui ferait courir une vague autour du cercle.',
+      'Notre signal secret est ____.',
+    ],
+    weather: [
+      'Comment enfermer un orage dans un vol d’oiseaux ?',
+      'Avec les trois règles, créez un ciel agité. Enregistrez-le et changez une seule règle pour faire revenir le calme. Quelle scène ouvrirait votre film ?',
+      'Le ciel change quand ____.',
+    ],
+  },
   eyebrow: 'ÉMERGENCE',
   name: 'Un esprit collectif',
   tagline: 'Pas de chef, juste des voisins : mettez une nuée en mouvement.',

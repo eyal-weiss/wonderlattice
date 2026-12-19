@@ -1,4 +1,36 @@
 Wonderlattice.defineText('motion', 'es', {
+  invitations: {
+    emblem: [
+      '¿Cómo sería tu nombre si fuera una flor?',
+      'Cuenta las letras de un nombre. Intenta dibujar tantos pétalos con los dos brazos. Elige un alcance del lápiz que le vaya a esa persona y envíale la flor sin el nombre.',
+      'Quiero ____ pétalos.',
+    ],
+    wallpaper: [
+      '¿Puedes decorar una habitación con una sola línea?',
+      'Guarda un dibujo. Forma un cuadrado con cuatro copias y gira dos de ellas. ¿Qué parte recortarías para empapelar un lugar con el que has soñado?',
+      'El papel es para ____.',
+    ],
+    twins: [
+      '¿Puedes dibujar gemelos con caracteres distintos?',
+      'Mantén fijo el giro. Acorta el alcance del lápiz para un gemelo y alárgalo para el otro. Ponles nombre antes de presentárselos a alguien.',
+      'Uno de los gemelos es muy ____.',
+    ],
+    minute: [
+      '¿Qué se esconde a una décima de vuelta?',
+      'Termina un dibujo con un número entero de vueltas del brazo interior. Cambia ese número en 0,1 y detén el nuevo dibujo a medias. Copia un detalle antes de que se pierda entre las líneas.',
+      'Quiero atrapar una forma que parezca ____.',
+    ],
+    dance: [
+      '¿Cómo bailarías esta línea?',
+      'Muestra los brazos y baja la velocidad. Traza un giro con el codo y el otro con la muñeca. Inventa un final espectacular para el lápiz.',
+      'El último gesto debe recordar a ____.',
+    ],
+    sky: [
+      '¿Dónde se esconde una constelación en tu dibujo?',
+      'Detén una curva que se cruce consigo misma. Marca cinco cruces en papel, oculta la curva y une los puntos a tu manera. ¿Qué historia le dio nombre a la constelación?',
+      'Mi constelación lleva el nombre de ____.',
+    ],
+  },
   eyebrow: 'GEOMETRÍA',
   name: 'Pinta con movimiento',
   tagline: 'Dos brazos que giran y un lápiz dibujan flores, estrellas y tramas.',

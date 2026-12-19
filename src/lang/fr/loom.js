@@ -1,4 +1,36 @@
 Wonderlattice.defineText('loom', 'fr', {
+  invitations: {
+    signature: [
+      'Pouvez-vous cacher votre initiale dans un tissu ?',
+      'Tracez-la dans la petite grille. Trouvez un ordre des fils qui la camoufle. Donnez un seul indice à quelqu’un pour la retrouver.',
+      'Je veux cacher la lettre ____.',
+    ],
+    score: [
+      'Une écharpe peut-elle servir de partition ?',
+      'Les quatre rangées de la grille sont quatre notes. Parcourez les colonnes en fredonnant une note marquée ou en frappant des mains pour un accord. Changez une case pour modifier la fin.',
+      'Une colonne pleine sonne comme ____.',
+    ],
+    pair: [
+      'Qu’est-ce qui fait de deux écharpes différentes une paire ?',
+      'Pensez à quelqu’un et gardez un tissu pour cette personne. Changez deux cases seulement pour créer le vôtre. Quel détail les deux écharpes doivent-elles partager ?',
+      'Les deux écharpes doivent avoir ____.',
+    ],
+    mistake: [
+      'Une erreur peut-elle devenir votre signature ?',
+      'Partez du sergé. Fermez les yeux et changez une case. Repérez les répétitions de la nouvelle marque et baptisez ce tissu né du hasard.',
+      'La nouvelle marque me rappelle ____.',
+    ],
+    paper: [
+      'Pouvez-vous tisser un coucher de soleil de poche ?',
+      'Prenez du papier de deux couleurs. Tissez quatre bandes à travers quatre autres, en suivant une rangée de la grille par bande. Où apparaîtra le dernier rayon de soleil ?',
+      'Mes deux couleurs du couchant sont ____.',
+    ],
+    signal: [
+      'Un motif peut-il porter un message secret ?',
+      'Chaque colonne de quatre cases représente une lettre. Inventez un alphabet pour un message de quatre lettres. Confiez la clé et la grille à quelqu’un.',
+      'Mon message de quatre lettres est ____.',
+    ],
+  },
   eyebrow: 'TISSAGE',
   name: 'Le métier à tisser mathématique',
   tagline: 'Changez une case d’une minuscule grille de oui et de non, et tout le tissu change.',

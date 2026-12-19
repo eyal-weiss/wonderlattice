@@ -1,5 +1,37 @@
 /* Les rythmes d’Euclide · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('rhythm', 'fr', {
+  invitations: {
+    knock: [
+      'Quel signe secret votre porte reconnaîtrait-elle ?',
+      'Commencez par trois coups en huit pas. Tapez en rythme puis changez le son d’un seul coup. Apprenez ce code à quelqu’un et demandez une réponse.',
+      'Le coup spécial ressemble au bruit de ____.',
+    ],
+    duet: [
+      'Vos mains peuvent-elles être en désaccord et jouer ensemble ?',
+      'Créez deux anneaux de huit pas avec trois et cinq coups. Donnez un son à chaque main. Décidez de ce qui arrive quand elles tombent ensemble.',
+      'Quand mes mains se rejoignent, je ____.',
+    ],
+    verse: [
+      'Les silences peuvent-ils écrire un poème ?',
+      'Choisissez un rythme aux pauses longues et courtes. Dites une syllabe par coup. Écrivez un vers dont le plus beau mot reste en suspens pendant le plus long silence.',
+      'Le mot avant le silence est ____.',
+    ],
+    walk: [
+      'Quelle créature marche comme ça ?',
+      'Répartissez cinq coups sur douze pas. Faites marcher deux doigts sur la table à chaque coup. Changez le pas de départ et inventez une raison à l’hésitation de votre créature.',
+      'Ma créature cherche ____.',
+    ],
+    fabric: [
+      'À quoi ressemblerait un rythme de tambour tissé dans une écharpe ?',
+      'Dessinez une rangée de huit cases et coloriez les coups. Recommencez en dessous en décalant chaque rangée d’une case. Où la diagonale doit-elle rebrousser chemin ?',
+      'La diagonale change de sens toutes les ____ rangées.',
+    ],
+    echo: [
+      'Un rythme peut-il répondre à sa propre question ?',
+      'Donnez les mêmes pas et les mêmes coups à deux anneaux. Décalez le départ du second jusqu’à entendre une réponse. Chantez un mot différent pour chaque voix.',
+      'La voix qui répond chante ____.',
+    ],
+  },
   eyebrow: 'RYTHMES EUCLIDIENS',
   name: 'Les rythmes d’Euclide',
   tagline:

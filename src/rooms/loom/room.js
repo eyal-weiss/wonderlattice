@@ -294,6 +294,16 @@
       weftColours: [0, L.colourOrders.length - 1, 'integer'],
       palette: [0, PALETTES.length - 1, 'integer'],
     },
+    invitationStart: (s) => {
+      const rows = [0, 1, 2, 3].map((p) => [0, 1, 2, 3].map((h) => Number(L.lifts(s.tieup, p, h))).join(''));
+      return [
+        t.name,
+        t.palettes[s.palette],
+        t.threading + ' ' + t.orders[s.threading],
+        t.treadling + ' ' + t.orders[s.treadling],
+        t.tieup + ' ' + rows.join(' / '),
+      ].join(' · ');
+    },
     defaultPreset: 1,
     presets,
 

@@ -1,4 +1,36 @@
 Wonderlattice.defineText('dice', 'fr', {
+  invitations: {
+    fair: [
+      'Qu’est-ce qui vous donnerait envie de choisir en premier ?',
+      'Essayez les trois dés. Donnez un pouvoir à la personne qui choisit en premier, par exemple un second lancer par partie. Jouez dix manches sur papier. Comment ajuster la règle ?',
+      'Qui choisit en premier peut ____.',
+    ],
+    cards: [
+      'Pouvez-vous jouer sans lancer les dés ?',
+      'Copiez les six faces de chaque dé sur six petits papiers. Piochez dans deux tas sans remettre les papiers. Quand changeriez-vous de tas si vous le pouviez ?',
+      'Je ne peux changer de tas que si ____.',
+    ],
+    league: [
+      'Qui gagne un tournoi où chacun a un rival ?',
+      'Dessinez un tournoi à trois dés dont un passe directement en finale. Jouez deux fois en accordant ce privilège à des dés différents. Imaginez un tournoi plus équitable.',
+      'Un dé va en finale si ____.',
+    ],
+    repair: [
+      'Une seule nouvelle face peut-elle briser le cercle ?',
+      'Recopiez les trois dés. Changez un nombre sur un dé et tracez les nouvelles flèches. En cas de doute, dessinez les 36 paires possibles.',
+      'Ma nouvelle face indique ____.',
+    ],
+    reversal: [
+      'Quel tour de magie feriez-vous avec deux dés de chaque couleur ?',
+      'Choisissez deux couleurs parmi les dés de Grime. Dessinez une prédiction et pliez la feuille. Décidez quand révéler ce qui arrive si chaque camp additionne deux lancers.',
+      'Mon public s’attendra à ____.',
+    ],
+    menu: [
+      'Un menu peut-il aussi tourner en rond ?',
+      'Choisissez trois plats et demandez à trois amis de les classer. Tracez une flèche pour chaque choix majoritaire entre deux plats. Pouvez-vous inventer des classements qui bouclent la boucle ?',
+      'Les trois plats sont ____.',
+    ],
+  },
   eyebrow: 'DÉNOMBREMENT',
   name: 'Les dés qui se battent entre eux',
   tagline: 'Choisissez n’importe quel dé. Il y en a toujours un qui le bat.',

@@ -171,6 +171,8 @@
     defaults: { demand: 4000, shortcut: false },
     previewSettings: { shortcut: true },
     ranges: { demand: [1000, 10000] },
+    invitationStart: (s) =>
+      [t.name, t.demand + ' ' + t.drivers(s.demand), t.status(s.shortcut, outcome(s).time)].join(' · '),
     defaultPreset: 1,
     presets: [
       { badge: '1k', settings: { demand: 1000, shortcut: false } },

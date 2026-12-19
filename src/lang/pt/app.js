@@ -1,4 +1,20 @@
 Wonderlattice.defineText('app', 'pt', {
+  invitation: {
+    label: 'Um pouco de inspiração',
+    explore: 'Explorar esta ideia',
+    another: 'Outra ideia',
+    previous: 'Anterior',
+    try: 'Experimente você',
+    ai: 'Criar com IA',
+    hint: 'Preencha a lacuna ou mude o que quiser. Copie o texto para a ferramenta de IA de sua escolha. Nada é enviado daqui.',
+    copy: 'Copiar pedido',
+    keep: 'Guardar na Minha trilha',
+    share: 'Copiar link da ideia',
+    close: 'Fechar ideia',
+    copied: 'Copiado.',
+    prompt:
+      'Faça uma pergunta sobre uma escolha criativa que ainda cabe a mim e espere a resposta. Com base nela, me ajude a criar uma primeira versão pequena com os materiais ou as ferramentas que tenho à mão. Explique uma ideia matemática que eu possa usar para mudar a criação de novo.',
+  },
   threads: {
     motion_waves: 'Veja rotações virarem ondas.',
     phases_voltage: 'Como a eletricidade é transportada?',

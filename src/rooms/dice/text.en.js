@@ -1,5 +1,37 @@
 /* Words · The dice that beat each other (English). Every visitor-facing string for the dice room. */
 Wonderlattice.defineText('dice', 'en', {
+  invitations: {
+    fair: [
+      'What would make you volunteer to pick first?',
+      'Try the three dice. Give the first player a special power, perhaps one reroll per match. Play ten rounds on paper. How would you adjust the rule?',
+      'The first player gets to ____.',
+    ],
+    cards: [
+      'Can you play these dice without rolling anything?',
+      'Copy each die’s six faces onto six slips. Draw from two piles and leave the slips out. Decide when you’d switch piles if you could.',
+      'I can switch piles only when ____.',
+    ],
+    league: [
+      'Who wins a tournament where everyone has a rival?',
+      'Use the three dice and draw a bracket with one die going straight to the final. Play it twice with different finalists getting that pass. Design a fairer bracket.',
+      'A die earns a place in the final by ____.',
+    ],
+    repair: [
+      'Can one new face break the circle?',
+      'Copy the three dice. Change a single number on one die and sketch the new arrows. Check a close call by drawing all 36 possible pairs.',
+      'My new face shows ____.',
+    ],
+    reversal: [
+      'Could you stage a magic trick with two of each die?',
+      'Pick Grime’s dice and choose two colors. Draw a prediction and fold it shut. Decide when to reveal what happens if each side adds two rolls.',
+      'My audience will expect ____.',
+    ],
+    menu: [
+      'Can a menu go in circles too?',
+      'Name three dishes. Ask three friends to rank them. Draw an arrow for each majority choice between two dishes. Can you invent rankings that make a loop?',
+      'The three dishes are ____.',
+    ],
+  },
   eyebrow: 'COUNTING',
   name: 'The dice that beat each other',
   tagline: 'Pick any die. There is always one that beats it.',

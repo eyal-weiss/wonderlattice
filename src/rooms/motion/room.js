@@ -479,6 +479,7 @@
     },
 
     /** Shared links: #room=motion&k=…&r=…&p=…&ink=… */
+    invitationStart: () => words.shareText(state.k, state.r, state.p, words.paletteNames[state.palette]),
     params,
     applyParams(q) {
       if (!q.has('k')) return false;

@@ -1,5 +1,37 @@
 /* Ritmos de Euclides · palabras para el visitante (es). */
 Wonderlattice.defineText('rhythm', 'es', {
+  invitations: {
+    knock: [
+      '¿Qué toque secreto reconocería tu puerta?',
+      'Empieza con tres golpes en ocho pasos. Sigue el ritmo y haz que un golpe suene distinto. Enséñale la llamada a alguien y pídele una respuesta.',
+      'El golpe especial suena como ____.',
+    ],
+    duet: [
+      '¿Pueden tus manos discrepar y aun así tocar juntas?',
+      'Crea dos anillos de ocho pasos con tres y cinco golpes. Dale un sonido a cada mano. Decide qué pasará cuando coincidan.',
+      'Cuando coinciden mis manos, yo ____.',
+    ],
+    verse: [
+      '¿Pueden los silencios escribir un poema?',
+      'Elige un ritmo con pausas largas y cortas. Di una sílaba en cada golpe. Escribe un verso que deje la mejor palabra en el aire durante el silencio más largo.',
+      'La palabra antes del silencio es ____.',
+    ],
+    walk: [
+      '¿Qué criatura camina así?',
+      'Reparte cinco golpes en doce pasos. Haz caminar dos dedos por la mesa al ritmo de los golpes. Cambia el paso inicial e inventa por qué duda tu criatura.',
+      'Mi criatura busca ____.',
+    ],
+    fabric: [
+      '¿Cómo se vería un ritmo de tambor tejido en una bufanda?',
+      'Dibuja ocho casillas en fila y sombrea los golpes. Repite debajo desplazando cada fila una casilla. Decide dónde cambiará de sentido la diagonal.',
+      'La diagonal gira cada ____ filas.',
+    ],
+    echo: [
+      '¿Puede un ritmo contestar su propia pregunta?',
+      'Pon los mismos pasos y golpes en dos anillos. Mueve el inicio del segundo hasta oír una respuesta. Canta una palabra distinta con cada voz.',
+      'La voz que responde canta ____.',
+    ],
+  },
   eyebrow: 'RITMOS EUCLIDIANOS',
   name: 'Ritmos de Euclides',
   tagline:

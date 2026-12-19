@@ -1,4 +1,36 @@
 Wonderlattice.defineText('traffic', 'fr', {
+  invitations: {
+    sign: [
+      'Que dirait un panneau au-dessus du raccourci ?',
+      'Comparez les trajets avec mille puis quatre mille conducteurs, route ouverte puis fermée. Rédigez un panneau de six mots auquel vous vous fieriez dans les deux cas.',
+      'Mon panneau doit contenir le mot ____.',
+    ],
+    gate: [
+      'Une horloge gérerait-elle mieux cette route que le maire ?',
+      'Trouvez deux niveaux de circulation qui vous feraient prendre des décisions opposées. Dessinez le trafic d’une journée et indiquez quand ouvrir la barrière. Et si la pointe arrive plus tôt ?',
+      'La barrière s’ouvre quand ____.',
+    ],
+    neighbors: [
+      'À qui manquerait une route qui ralentissait tout le monde ?',
+      'Recopiez le plan et ajoutez une maison à mi-chemin du raccourci. Choisissez une destination pour ses habitants. Racontez la fermeture de leur point de vue sur une carte postale.',
+      'Chaque matin, les habitants vont à ____.',
+    ],
+    evolution: [
+      'Quel itinéraire survivrait à une semaine d’imitation ?',
+      'Dessinez dix points pour dix conducteurs. Chaque matin, l’un copie le trajet le plus rapide de la veille. Inventez une règle de retard en cas de foule. Le favori change-t-il encore ?',
+      'Chaque conducteur en plus ajoute ____ minutes.',
+    ],
+    game: [
+      'Pouvez-vous créer un bouchon sur la table de cuisine ?',
+      'Dessinez deux trajets. Chaque joueur cache son choix sous la main, pile ou face. Inventez un coût pour le partage de la route, révélez les pièces ensemble et rejouez.',
+      'Partager une route coûte ____ points.',
+    ],
+    queue: [
+      'Où un raccourci pourrait-il encore allonger une file ?',
+      'Dessinez deux files à un festival. Ouvrez un passage entre elles. Décidez comment les gens choisissent leur file puis faites avancer dix billets de papier sur votre plan.',
+      'On change de file quand ____.',
+    ],
+  },
   concept: 'Paradoxe de Braess',
   playQuestion: 'Un raccourci peut-il ralentir tout le monde ?',
   eyebrow: 'THÉORIE DES JEUX',

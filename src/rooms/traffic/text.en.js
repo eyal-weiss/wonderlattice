@@ -1,5 +1,37 @@
 /* The tempting shortcut · visitor-facing words (English). */
 Wonderlattice.defineText('traffic', 'en', {
+  invitations: {
+    sign: [
+      'What should a sign above the shortcut say?',
+      'Compare the trip at 1,000 and 4,000 drivers with the road open and closed. Write a sign in six words that you’d trust at both times.',
+      'My sign has to include the word ____.',
+    ],
+    gate: [
+      'Could a clock run this road better than a mayor?',
+      'Find two traffic levels where you’d make opposite choices. Draw a day’s traffic and mark when your gate opens. What if the rush comes early?',
+      'The gate opens when ____.',
+    ],
+    neighbors: [
+      'Who might miss a road that slowed everyone down?',
+      'Copy the map and add a house halfway along the shortcut. Pick a destination for its residents. Tell their side of the road closure in a postcard.',
+      'Every morning the residents go to ____.',
+    ],
+    evolution: [
+      'Which route would survive a week of imitation?',
+      'Draw ten drivers as dots on paper. Each morning let one copy yesterday’s fastest route. Invent a delay rule for crowded roads. Does the favorite keep changing?',
+      'An extra driver adds ____ minutes.',
+    ],
+    game: [
+      'Can you make a traffic jam at the kitchen table?',
+      'Draw two routes. Give each player a coin to hide their choice, heads or tails. Invent a cost for sharing a road, reveal together and play again.',
+      'Sharing a road costs ____ points.',
+    ],
+    queue: [
+      'Where else could a shortcut make a line longer?',
+      'Sketch two lines at a festival. Add a gap where people can switch lines. Decide how they choose, then move ten paper tickets through your design.',
+      'People switch lines when ____.',
+    ],
+  },
   concept: 'Braess’s paradox',
   playQuestion: 'Can a shortcut slow everyone down?',
   eyebrow: 'GAME THEORY',

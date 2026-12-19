@@ -20,7 +20,7 @@
     current = null;
 
   /** Keep only the fields an entry has, so an imported file can't smuggle in anything else. */
-  const FIELDS = ['id', 'room', 'title', 'settings', 'image', 'note', 'returnNote', 'created'];
+  const FIELDS = ['id', 'room', 'title', 'settings', 'image', 'note', 'returnNote', 'created', 'idea'];
   const tidy = (item) => Object.fromEntries(FIELDS.map((k) => [k, item[k]]));
 
   /** Validate a stored or imported entry; anything unexpected is rejected. */
@@ -29,6 +29,7 @@
       !item ||
       typeof item !== 'object' ||
       !W.room(item.room) ||
+      (item.idea !== undefined && (typeof item.idea !== 'string' || !/^[a-z-]{1,40}$/.test(item.idea))) ||
       typeof item.id !== 'string' ||
       item.id.length > 90 ||
       typeof item.created !== 'number' ||
@@ -122,12 +123,13 @@
     return node;
   }
 
-  function capture() {
+  function capture(idea) {
     const scene = adapter.capture();
     current = {
       id: globalThis.crypto?.randomUUID?.() || Date.now() + '-' + Math.random(),
       room: scene.room,
-      title: String(scene.title || name(scene.room)).slice(0, 90),
+      idea: idea?.key,
+      title: String(idea?.question || scene.title || name(scene.room)).slice(0, 90),
       settings: scene.settings,
       image: thumbnail(scene.canvas),
       note: '',
@@ -312,5 +314,5 @@
     render();
   }
 
-  window.WonderlatticeTrail = { init, valid };
+  window.WonderlatticeTrail = { init, valid, capture };
 })();
