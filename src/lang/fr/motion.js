@@ -2,12 +2,12 @@ Wonderlattice.defineText('motion', 'fr', {
   invitations: {
     emblem: [
       'À quoi ressemblerait votre prénom en fleur ?',
-      'Comptez les lettres d’un prénom. Essayez de tracer autant de pétales avec les deux bras. Réglez la portée du stylo en pensant à cette personne et envoyez-lui la fleur sans le prénom.',
-      'Je voudrais ____ pétales.',
+      'Partez de « Fleur des champs ». Réglez la rotation intérieure sur −3, puis −4. Comptez les pétales. Essayez d’en obtenir un par lettre d’un surnom. Ajustez la portée du stylo pour donner du caractère à votre fleur.',
+      'Je voudrais que ma fleur évoque ____.',
     ],
     wallpaper: [
-      'Un seul trait peut-il décorer une pièce ?',
-      'Enregistrez un dessin. Disposez quatre copies en carré et faites-en pivoter deux. Quel fragment choisiriez-vous pour tapisser un lieu dont vous avez rêvé ?',
+      'Du papier peint pour un lieu dont vous avez rêvé',
+      'Encadrez du bout des doigts un fragment de votre dessin. Imaginez ce motif répété sur tout un mur. Où aimeriez-vous vous réveiller devant ce décor ?',
       'Le papier peint est destiné à ____.',
     ],
     twins: [
@@ -16,9 +16,9 @@ Wonderlattice.defineText('motion', 'fr', {
       'L’un des jumeaux est très ____.',
     ],
     minute: [
-      'Que cache un dixième de tour ?',
-      'Terminez un motif avec un nombre entier de tours du bras intérieur. Modifiez ce nombre de 0,1 et arrêtez le nouveau dessin à mi-chemin. Croquez un détail avant qu’il se perde dans les entrelacs.',
-      'Je cherche une forme qui évoque ____.',
+      'Attrapez une forme avant qu’elle disparaisse.',
+      'Réglez la rotation intérieure sur −3 et terminez le dessin. Essayez −3,1 et faites une pause dès qu’une forme vous plaît. Tracez son contour en l’air.',
+      'J’ai attrapé une forme qui évoque ____.',
     ],
     dance: [
       'Comment danser cette ligne ?',

@@ -7,20 +7,24 @@ Wonderlattice.defineLanguage('en', { name: 'English', dir: 'ltr', speech: 'en-US
 
 Wonderlattice.defineText('app', 'en', {
   invitation: {
-    label: 'A little inspiration',
-    explore: 'Explore this idea',
+    label: 'Something to make',
+    explore: 'Show me how',
     another: 'Another idea',
     previous: 'Previous',
-    try: 'Try it yourself',
-    ai: 'Create with AI',
-    hint: 'Fill in the blank or change anything. Copy the text into an AI tool of your choice. Nothing is sent from here.',
+    try: 'Try it in the room ↑',
+    ai: 'Make a prompt',
+    hint: 'Edit the text and copy it to your own AI tool. Your edits last for this visit. Saved ideas and links leave them out.',
     copy: 'Copy prompt',
-    keep: 'Keep in My trail',
+    keep: 'Keep this idea',
     share: 'Copy idea link',
-    close: 'Close idea',
+    close: 'Hide steps',
     copied: 'Copied.',
     prompt:
-      'Ask me one question about a creative choice I still get to make, then wait. Use my answer to help me make a small first version with materials or tools I have. Explain one bit of math I can use to change it again.',
+      'If I left the line blank, ask me about that choice and wait. Otherwise, help me try my idea using what I have. Suggest one change to test and let me choose between the two versions. The settings below, if included, describe my starting point.',
+    hide: 'Hide instructions',
+    include: 'Include current settings',
+    settings: 'My current settings in {room}',
+    intro: 'I’m exploring {room} in Wonderlattice. Here’s what I want to try.',
   },
   threads: {
     motion_waves: 'Watch rotations turn into waves.',

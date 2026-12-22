@@ -33,33 +33,79 @@
     return next;
   }
 
-  let current;
+  let current, active;
+
+  // Only the visitor's words belong in the editor. Recompute the separate settings
+  // preview at copy time too, even if it was offscreen while the scene changed.
+  function refresh(id) {
+    if (id !== active?.id || !$('invite-details').open) return '';
+    const settings = $('invite-settings');
+    settings.hidden = !$('invite-include').checked;
+    if (settings.hidden) return '';
+    const heading = W.text('app').invitation.settings.replace('{room}', active.name);
+    settings.textContent = [heading, active.invitationStart(W.stage.settingsFor(id))].join('\n');
+    return settings.textContent;
+  }
+
+  function leave() {
+    active = current = null;
+    $('invitation').hidden = true;
+    $('invite-guide').hidden = true;
+    $('invite-prompt').value = '';
+  }
 
   function show(room, host, requested) {
-    const card = $('invitation');
-    const dialog = $('invitation-dialog');
-    current = null;
-    card.hidden = true;
     const t = W.text(room.id);
     const ideas = t.invitations;
     if (!ideas) return;
+    active = room;
+    const card = $('invitation');
+    const guide = $('invite-guide');
+    const drawing = host.closest('main').querySelector('.drawing');
+    const explore = $('invite-explore');
+    const jump = $('invite-try');
+    const details = $('invite-details');
+    const input = $('invite-prompt');
     const keys = Object.keys(ideas);
     const ui = W.text('app').invitation;
     const pinned = keys.includes(requested);
     const past = [];
     const drafts = new Map();
     host.before(card);
+    drawing.append(guide);
     card.hidden = false;
-    for (const key of ['label', 'explore', 'another', 'previous', 'try', 'ai', 'hint', 'copy', 'keep', 'share'])
+    for (const key of ['label', 'another', 'previous', 'ai', 'hint', 'copy', 'keep', 'share'])
       $('invite-' + key).textContent = ui[key];
-    $('invite-close').setAttribute('aria-label', ui.close);
+    $('invite-settings-label').textContent = ui.include;
+    $('invite-include').checked = true;
+    $('invite-close').setAttribute('aria-label', ui.hide);
     $('invite-share').hidden = !W.isWeb();
     $('invite-another').hidden = keys.length < 2;
+    jump.textContent = t.tryHere ?? ui.try;
+
+    function expand(open) {
+      $('invite-activity').hidden = $('invite-tools').hidden = !open;
+      explore.setAttribute('aria-expanded', String(open));
+      explore.textContent = open ? ui.close : ui.explore;
+      jump.hidden = !open || !!room.awayIdeas?.includes(current);
+      explore.classList.toggle('primary', !open);
+      if (!open) {
+        guide.hidden = true;
+        details.open = false;
+      }
+    }
 
     function display(key) {
       current = key;
-      $('invite-question').textContent = ideas[key][0];
+      const [question, action, choice] = ideas[key];
+      $('invite-question').textContent = question;
+      $('invite-action').textContent = $('invite-reminder').textContent = action;
+      $('invite-choice').textContent = choice;
       $('invite-previous').disabled = !past.length;
+      const custom = t.invitationPrompts?.[key];
+      const intro = custom?.[0] ?? [ui.intro.replace('{room}', t.name), question, action].join('\n');
+      input.value = drafts.get(key) ?? [intro, choice, custom?.[1] ?? ui.prompt].join('\n\n');
+      expand(false);
     }
 
     display(draw(room.id, keys, null, pinned ? requested : null));
@@ -71,40 +117,45 @@
       past.push(current);
       display(draw(room.id, keys, current));
     };
-    $('invite-previous').onclick = () => display(past.pop());
-
-    const input = $('invite-prompt');
-    $('invite-explore').onclick = () => {
-      const [question, action, choice] = ideas[current];
-      $('invite-title').textContent = question;
-      $('invite-action').textContent = action;
-      $('invite-details').open = false;
-      $('invite-status').textContent = '';
-      const start = room.invitationStart(W.stage.settingsFor(room.id));
-      input.value = drafts.get(current) ?? [question, choice, action, start, ui.prompt].join('\n\n');
-      dialog.showModal();
-      dialog.scrollTop = 0;
+    $('invite-previous').onclick = () => {
+      display(past.pop());
+      if (!past.length) $('invite-another').focus({ preventScroll: true });
     };
-    // Edits stay in this visit only. Neither the shared link nor My trail includes them.
+    explore.onclick = () => {
+      const opening = $('invite-activity').hidden;
+      expand(opening);
+      if (opening) card.scrollIntoView({ block: 'nearest' });
+    };
+    jump.onclick = () => {
+      guide.hidden = false;
+      $('invite-reminder').focus({ preventScroll: true });
+      drawing.closest('.workspace').scrollIntoView({ block: 'start' });
+    };
+    $('invite-close').onclick = () => {
+      guide.hidden = true;
+      const target = drawing.querySelector('canvas[tabindex], .transport button');
+      target?.focus({ preventScroll: true });
+    };
+    // Nothing in drafts is persisted or included in a trail entry or shared link.
     input.oninput = () => drafts.set(current, input.value);
-    async function copy(text, description) {
-      await W.copyText(text, { copied: ui.copied, description });
-      if (!$('copy-dialog').open) $('invite-status').textContent = ui.copied;
-    }
-    $('invite-copy').onclick = () => copy(input.value, ui.copy);
+    details.ontoggle = $('invite-include').onchange = () => refresh(room.id);
+    const copy = (text, description) => W.copyText(text, { copied: ui.copied, description });
+    $('invite-copy').onclick = () => copy([input.value, refresh(room.id)].filter(Boolean).join('\n\n'), ui.copy);
     $('invite-share').onclick = () => {
       const q = W.app.params();
       q.set('idea', current);
       copy(W.shareLink(q, W.includeLanguage()), ui.share);
     };
     $('invite-keep').onclick = () => {
-      dialog.close();
-      WonderlatticeTrail.capture({ key: current, question: ideas[current][0] });
+      const [question, , choice] = ideas[current];
+      WonderlatticeTrail.capture({ key: current, question, choice });
     };
   }
 
   W.invitations = {
     show,
+    leave,
+    refresh,
     get key() {
       return current;
     },

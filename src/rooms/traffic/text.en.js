@@ -13,8 +13,8 @@ Wonderlattice.defineText('traffic', 'en', {
     ],
     neighbors: [
       'Who might miss a road that slowed everyone down?',
-      'Copy the map and add a house halfway along the shortcut. Pick a destination for its residents. Tell their side of the road closure in a postcard.',
-      'Every morning the residents go to ____.',
+      'At 4,000 drivers, compare the trip with and without the shortcut. Imagine a house halfway along that road. Write the first line of a postcard from someone who lives there.',
+      'Dear Mayor, ____.',
     ],
     evolution: [
       'Which route would survive a week of imitation?',
@@ -22,9 +22,9 @@ Wonderlattice.defineText('traffic', 'en', {
       'An extra driver adds ____ minutes.',
     ],
     game: [
-      'Can you make a traffic jam at the kitchen table?',
-      'Draw two routes. Give each player a coin to hide their choice, heads or tails. Invent a cost for sharing a road, reveal together and play again.',
-      'Sharing a road costs ____ points.',
+      'Rush hour at the kitchen table',
+      'Look for the roads that get slower as more drivers use them. Draw two roads on a napkin with a coin on each. Move one coin across. What should sharing the road cost them?',
+      'My rule for a crowded road is ____.',
     ],
     queue: [
       'Where else could a shortcut make a line longer?',

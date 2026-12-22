@@ -144,7 +144,10 @@
       $('trail-preview').append(image);
     }
     $('trail-capture-name').textContent = current.title;
-    $('trail-note').value = '';
+    const note = $('trail-note');
+    note.dataset.originalPlaceholder ??= note.placeholder;
+    note.placeholder = idea?.choice ?? note.dataset.originalPlaceholder;
+    note.value = '';
     status('');
     $('trail-capture-dialog').showModal();
   }

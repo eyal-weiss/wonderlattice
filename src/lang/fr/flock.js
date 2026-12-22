@@ -2,13 +2,13 @@ Wonderlattice.defineText('flock', 'fr', {
   invitations: {
     orchestra: [
       'Quelle musique ferait un vol d’oiseaux si chacun jouait une note ?',
-      'Suivez un oiseau. Fredonnez plus aigu quand il monte ou plus fort quand ses voisins se rapprochent. Inventez une seconde voix pour le moment où le groupe se sépare.',
-      'La note monte quand un oiseau ____.',
+      'Montrez un voisinage et suivez l’oiseau dans le cercle. Fredonnez une note pour lui. Qu’est-ce qui fait changer votre note ?',
+      'Ma note change quand ____.',
     ],
     memory: [
-      'Et si un oiseau se souvenait du virage d’hier ?',
-      'Activez les traînées. Copiez un virage sur papier puis dessinez un oiseau qui tourne encore trois temps. Décidez quand son souvenir s’efface.',
-      'L’oiseau oublie le virage quand ____.',
+      'Combien de temps dure un virage ?',
+      'Avec les traînées lumineuses, repérez une courbe. Tracez-la en l’air et continuez à tourner quand l’oiseau reprend une trajectoire droite.',
+      'Je termine mon virage quand ____.',
     ],
     harbor: [
       'Pouvez-vous guider les oiseaux vers un port imaginaire ?',
@@ -16,9 +16,9 @@ Wonderlattice.defineText('flock', 'fr', {
       'Le port a la forme de ____.',
     ],
     fourth: [
-      'Quelle quatrième règle donneriez-vous aux oiseaux ?',
-      'Réduisez une règle à zéro et regardez ce qui se dérègle. Dessinez une règle de remplacement qu’un oiseau pourrait suivre en observant seulement deux voisins.',
-      'Mes oiseaux prêtent attention à ____.',
+      'Donnez une nouvelle règle aux oiseaux.',
+      'Choisissez « Repousser » et faites glisser le doigt parmi les oiseaux. Imaginez une règle qui aiderait deux oiseaux séparés à se retrouver. Quel signal l’un pourrait-il envoyer à l’autre ?',
+      'Quand je te perds de vue, ____.',
     ],
     chorus: [
       'Un groupe peut-il changer de direction sans chef d’orchestre ?',
@@ -27,8 +27,16 @@ Wonderlattice.defineText('flock', 'fr', {
     ],
     weather: [
       'Comment enfermer un orage dans un vol d’oiseaux ?',
-      'Avec les trois règles, créez un ciel agité. Enregistrez-le et changez une seule règle pour faire revenir le calme. Quelle scène ouvrirait votre film ?',
+      'Agitez le ciel avec les trois curseurs. Choisissez « Garder ce moment », puis déplacez un seul curseur pour ramener le calme. Quel ciel accrocheriez-vous au mur ?',
       'Le ciel change quand ____.',
+    ],
+  },
+  tryHere: 'Essayer avec les oiseaux ↑',
+  birdCount: '{n} oiseaux',
+  invitationPrompts: {
+    orchestra: [
+      'Je crée de la musique à partir d’un vol d’oiseaux dans Wonderlattice. Chaque oiseau suit ses voisins. Je voudrais inventer un son pour l’oiseau dans le cercle.',
+      'Si j’ai laissé un blanc, demande-moi ce que l’oiseau pourrait faire pour changer le son et attends. Sinon, aide-moi à essayer ma règle avec ma voix ou en tapotant. Propose un changement à tester et laisse-moi choisir la version qui me plaît.',
     ],
   },
   eyebrow: 'ÉMERGENCE',

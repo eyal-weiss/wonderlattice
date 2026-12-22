@@ -2,7 +2,7 @@ Wonderlattice.defineText('dice', 'es', {
   invitations: {
     fair: [
       '¿Qué te animaría a elegir primero?',
-      'Prueba los tres dados. Dale un poder a quien elija primero, quizá repetir una tirada por partida. Juega diez rondas en papel. ¿Cómo ajustarías la regla?',
+      'Elige un dado del grupo de tres y mira qué rival elige la sala. Dale una ventaja a quien elige primero e inventa una forma de que la otra persona la esquive.',
       'Quien elige primero puede ____.',
     ],
     cards: [
@@ -21,13 +21,13 @@ Wonderlattice.defineText('dice', 'es', {
       'En mi cara nueva aparece el número ____.',
     ],
     reversal: [
-      '¿Podrías hacer magia con dos dados de cada color?',
-      'Elige dos colores de los dados de Grime. Dibuja una predicción y dobla el papel. Decide cuándo revelar qué pasa si cada lado suma dos tiradas.',
-      'Mi público esperará ____.',
+      'Un truco de magia con dos colores',
+      'Elige los dados de Grime y dos colores distintos. Desactiva «Tirar dos de cada uno y sumarlos» si está activado. Sigue la flecha. ¿Qué le pasará cuando actives la opción? Prepara la gran revelación.',
+      'Revelaré el secreto cuando ____.',
     ],
     menu: [
-      '¿También puede un menú dar vueltas en círculo?',
-      'Elige tres platos y pide a tres amigos que los ordenen por preferencia. Dibuja una flecha por cada mayoría entre dos platos. ¿Puedes inventar preferencias que cierren el círculo?',
+      'Tres comensales y ningún plato ganador',
+      'Mira las flechas del grupo de tres dados. Sustituye los dados por platos. Inventa tres comensales que pongan platos distintos en primer lugar. ¿Cómo ordenarían los demás para que cada plato gane a otro por dos votos a uno?',
       'Los tres platos son ____.',
     ],
   },

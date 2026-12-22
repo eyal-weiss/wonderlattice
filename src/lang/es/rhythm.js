@@ -3,12 +3,12 @@ Wonderlattice.defineText('rhythm', 'es', {
   invitations: {
     knock: [
       '¿Qué toque secreto reconocería tu puerta?',
-      'Empieza con tres golpes en ocho pasos. Sigue el ritmo y haz que un golpe suene distinto. Enséñale la llamada a alguien y pídele una respuesta.',
-      'El golpe especial suena como ____.',
+      'Sigue el ritmo de tres golpes en ocho pasos. Haz que un golpe suene distinto. Ahora responde como si fueras la puerta.',
+      'La puerta responde con ____.',
     ],
     duet: [
-      '¿Pueden tus manos discrepar y aun así tocar juntas?',
-      'Crea dos anillos de ocho pasos con tres y cinco golpes. Dale un sonido a cada mano. Decide qué pasará cuando coincidan.',
+      'Dos manos y una oportunidad para coincidir.',
+      'Crea dos anillos de ocho pasos con tres y cinco golpes. Haz que ambos empiecen en 0. Mueve el inicio del anillo de cinco golpes al 4. Dale un sonido propio al único golpe que comparten.',
       'Cuando coinciden mis manos, yo ____.',
     ],
     verse: [
@@ -22,9 +22,9 @@ Wonderlattice.defineText('rhythm', 'es', {
       'Mi criatura busca ____.',
     ],
     fabric: [
-      '¿Cómo se vería un ritmo de tambor tejido en una bufanda?',
-      'Dibuja ocho casillas en fila y sombrea los golpes. Repite debajo desplazando cada fila una casilla. Decide dónde cambiará de sentido la diagonal.',
-      'La diagonal gira cada ____ filas.',
+      'Teje un ritmo en una bufanda.',
+      'Crea un ritmo de cuatro pasos. Dibuja cuatro casillas y sombrea los golpes. Repite la fila debajo desplazándola una casilla hacia un lado y pasando la que sale al otro extremo. ¿Cuándo cambiarás de sentido?',
+      'El dibujo da la vuelta cuando ____.',
     ],
     echo: [
       '¿Puede un ritmo contestar su propia pregunta?',

@@ -187,6 +187,7 @@
     document.querySelectorAll('.preset').forEach((b, i) => b.setAttribute('aria-pressed', i === selected));
     updateStatus();
     updatePlay();
+    W.invitations.refresh('motion');
   }
 
   function updateStatus() {
@@ -479,7 +480,8 @@
     },
 
     /** Shared links: #room=motion&k=…&r=…&p=…&ink=… */
-    invitationStart: () => words.shareText(state.k, state.r, state.p, words.paletteNames[state.palette]),
+    invitationStart: () =>
+      words.shareText(state.k, state.r, state.p, words.paletteNames[state.palette]).split('\n').slice(1).join('\n'),
     params,
     applyParams(q) {
       if (!q.has('k')) return false;

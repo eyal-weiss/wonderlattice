@@ -2,13 +2,13 @@ Wonderlattice.defineText('flock', 'pt', {
   invitations: {
     orchestra: [
       'Como soaria um bando se cada ave tocasse uma nota?',
-      'Siga uma ave. Cantarole mais agudo quando ela subir ou mais forte quando ganhar vizinhas. Invente uma segunda voz para quando o bando se dividir.',
-      'A nota sobe quando uma ave ____.',
+      'Mostre uma vizinhança e siga a ave dentro do círculo. Cantarole uma nota para ela. O que faz sua nota mudar?',
+      'Minha nota muda quando ____.',
     ],
     memory: [
-      'E se uma ave se lembrasse da curva de ontem?',
-      'Ative os rastros. Copie uma curva no papel e desenhe uma ave que continua virando por mais três tempos. Decida quando a lembrança se apaga.',
-      'A ave esquece a curva quando ____.',
+      'Quanto tempo dura uma curva?',
+      'Com os rastros de luz ligados, observe um deles fazer uma curva. Desenhe a curva no ar e continue virando depois que a ave voltar a voar em linha reta.',
+      'Termino minha curva quando ____.',
     ],
     harbor: [
       'Consegue guiar o bando até um porto imaginário?',
@@ -16,9 +16,9 @@ Wonderlattice.defineText('flock', 'pt', {
       'O porto tem forma de ____.',
     ],
     fourth: [
-      'Que quarta regra você daria às aves?',
-      'Leve uma regra a zero e veja o que dá errado. Esboce outra regra que uma ave possa seguir observando só duas vizinhas.',
-      'Minhas aves prestam atenção em ____.',
+      'Dê uma regra nova às aves.',
+      'Escolha “Repelir” e arraste o dedo pelo bando. Imagine uma regra que ajude duas aves separadas a se reencontrar. Que sinal uma poderia mandar à outra?',
+      'Quando perco você de vista, ____.',
     ],
     chorus: [
       'Um grupo pode mudar de direção sem regente?',
@@ -27,8 +27,16 @@ Wonderlattice.defineText('flock', 'pt', {
     ],
     weather: [
       'Como guardar uma tempestade dentro de um bando?',
-      'Use as três regras para agitar o céu. Salve a cena e mude uma regra só para criar a calmaria depois da tempestade. Qual cena abriria seu filme?',
+      'Agite o céu com os três controles deslizantes. Escolha “Guardar este momento” e mova um só controle para trazer a calmaria de volta. Qual céu você penduraria na parede?',
       'O céu muda quando ____.',
+    ],
+  },
+  tryHere: 'Experimentar com o bando ↑',
+  birdCount: '{n} aves',
+  invitationPrompts: {
+    orchestra: [
+      'Estou fazendo música com um bando de aves em movimento no Wonderlattice. Cada ave segue as aves próximas. Quero inventar um som para a ave dentro do círculo.',
+      'Se deixei a lacuna em branco, pergunte o que a ave poderia fazer para mudar o som e espere minha resposta. Se já respondi, me ajude a testar a regra com minha voz ou com batidas. Sugira uma mudança para testar e deixe que eu decida de qual versão gosto mais.',
     ],
   },
   eyebrow: 'EMERGÊNCIA',

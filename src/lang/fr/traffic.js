@@ -12,8 +12,8 @@ Wonderlattice.defineText('traffic', 'fr', {
     ],
     neighbors: [
       'À qui manquerait une route qui ralentissait tout le monde ?',
-      'Recopiez le plan et ajoutez une maison à mi-chemin du raccourci. Choisissez une destination pour ses habitants. Racontez la fermeture de leur point de vue sur une carte postale.',
-      'Chaque matin, les habitants vont à ____.',
+      'Avec 4 000 conducteurs, comparez le trajet avec et sans le raccourci. Imaginez une maison à mi-chemin du raccourci. Écrivez la première ligne d’une carte postale de l’un de ses habitants.',
+      'Madame la maire, ____.',
     ],
     evolution: [
       'Quel itinéraire survivrait à une semaine d’imitation ?',
@@ -21,9 +21,9 @@ Wonderlattice.defineText('traffic', 'fr', {
       'Chaque conducteur en plus ajoute ____ minutes.',
     ],
     game: [
-      'Pouvez-vous créer un bouchon sur la table de cuisine ?',
-      'Dessinez deux trajets. Chaque joueur cache son choix sous la main, pile ou face. Inventez un coût pour le partage de la route, révélez les pièces ensemble et rejouez.',
-      'Partager une route coûte ____ points.',
+      'Heure de pointe sur la table de cuisine',
+      'Cherchez les routes où le trajet s’allonge quand les conducteurs sont plus nombreux. Dessinez deux routes sur une serviette et posez une pièce sur chacune. Faites passer une pièce sur l’autre route. Combien devraient-elles payer pour la partager ?',
+      'Ma règle pour une route encombrée est ____.',
     ],
     queue: [
       'Où un raccourci pourrait-il encore allonger une file ?',

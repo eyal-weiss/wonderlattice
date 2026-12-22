@@ -3,12 +3,12 @@ Wonderlattice.defineText('rhythm', 'en', {
   invitations: {
     knock: [
       'What secret knock would your door recognize?',
-      'Start with three beats in eight steps. Tap along, then make one beat sound different. Teach someone the knock and ask for a reply.',
-      'The special knock sounds like ____.',
+      'Tap along to three beats in eight steps. Give one tap a different sound. Now knock back as if you were the door.',
+      'The door answers with ____.',
     ],
     duet: [
-      'Can your hands disagree and still play together?',
-      'Make two rings of eight steps with three and five beats. Give each hand a different sound. Decide what happens when they land together.',
+      'Two hands, one chance to meet.',
+      'Make two eight-step rings with three and five beats. Start both at 0. Move the five-beat ring’s start to 4. Give the one beat they share a sound of its own.',
       'When my hands meet, I ____.',
     ],
     verse: [
@@ -22,9 +22,9 @@ Wonderlattice.defineText('rhythm', 'en', {
       'My creature is looking for ____.',
     ],
     fabric: [
-      'What would a drumbeat look like woven into a scarf?',
-      'Draw a row of eight squares and shade the beats. Repeat below, shifting each row by one square. Decide where the diagonal should turn back.',
-      'The diagonal changes direction every ____ rows.',
+      'Weave a beat into a scarf.',
+      'Make a rhythm with four steps. Draw four squares and shade the beats. Repeat the row below, shifting it one square sideways and wrapping the end around. When will you reverse direction?',
+      'The pattern turns back when ____.',
     ],
     echo: [
       'Can a rhythm answer its own question?',

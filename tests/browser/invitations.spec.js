@@ -25,11 +25,13 @@ test('draw a full round before repeating, look back, and leave other rooms alone
 test('idea links and trail entries preserve the choice and settings, never private prompt edits', async ({ page }) => {
   await page.goto('/?lang=en#room=traffic&idea=gate&demand=3700');
   await page.locator('#invite-explore').click();
-  await expect(page.locator('#invite-title')).toContainText('clock');
+  await expect(page.locator('#invite-question')).toContainText('clock');
   await page.locator('#invite-ai').click();
   const box = page.locator('#invite-prompt');
-  await expect(box).toHaveValue(/3,700/);
+  await expect(page.locator('#invite-settings')).toContainText('3,700');
   await box.fill('my private edit');
+  await page.locator('#invite-include').uncheck();
+  await expect(page.locator('#invite-settings')).toBeHidden();
   await page.locator('#invite-copy').click();
   await expect.poll(() => page.evaluate(() => window.__clipboard.at(-1))).toBe('my private edit');
   await page.locator('#invite-share').click();
@@ -38,6 +40,11 @@ test('idea links and trail entries preserve the choice and settings, never priva
   expect(link).toContain('demand=3700');
   expect(link).not.toContain('private');
   await page.locator('#invite-keep').click();
+  await expect(page.locator('#trail-note')).toHaveValue('');
+  await expect(page.locator('#trail-note')).toHaveAttribute(
+    'placeholder',
+    await page.locator('#invite-choice').innerText(),
+  );
   await page.locator('#trail-save').click();
   await expect(page.locator('.trail-card h3')).toContainText('clock');
   expect(await page.evaluate(() => JSON.stringify(localStorage))).not.toContain('private');
@@ -51,34 +58,108 @@ test('idea links and trail entries preserve the choice and settings, never priva
   await expect(page.locator('#invite-question')).toContainText('clock');
 });
 
-for (const lang of ['en', 'he', 'ar', 'es', 'fr', 'pt'])
+for (const lang of ['en', 'he', 'ar', 'es', 'fr', 'pt']) {
   test('six creative choices per room at phone width in ' + lang, async ({ page }) => {
     await page.setViewportSize({ width: 360, height: 760 });
-    await page.goto('/?lang=' + lang + '#room=motion');
     for (const room of rooms) {
       await page.goto('/?lang=' + lang + '#room=' + room);
       await expect(page.locator('body')).toHaveAttribute('data-room', room);
-      const questions = new Set();
-      for (let i = 0; i < 6; i++) {
-        if (i) await page.locator('#invite-another').click();
-        const question = await page.locator('#invite-question').innerText();
-        questions.add(question);
-        await page.locator('#invite-explore').click();
-        await expect(page.locator('#invite-title')).toHaveText(question);
-        await expect(page.locator('#invite-prompt')).toHaveValue(/____/);
-        expect(await page.locator('#invite-prompt').inputValue()).not.toMatch(/undefined|NaN/);
-        expect(
-          await page.evaluate(() =>
-            [document.documentElement, document.getElementById('invitation-dialog')].every(
-              (el) => el.scrollWidth <= el.clientWidth + 1,
-            ),
-          ),
-        ).toBeTruthy();
-        await page.keyboard.press('Escape');
-      }
-      expect(questions.size).toBe(6);
+      const questions = await page.evaluate(() => {
+        const cards = [];
+        for (let i = 0; i < 6; i++) {
+          if (i) document.getElementById('invite-another').click();
+          document.getElementById('invite-explore').click();
+          const text = (id) => document.getElementById(id).innerText;
+          const choice = text('invite-choice');
+          const card = document.getElementById('invitation');
+          if (
+            !choice.includes('____') ||
+            !document.getElementById('invite-prompt').value.includes(choice) ||
+            !text('invite-action') ||
+            card.scrollWidth > card.clientWidth + 1 ||
+            document.documentElement.scrollWidth > innerWidth + 1
+          )
+            throw new Error('Broken invitation in ' + document.body.dataset.room);
+          cards.push(text('invite-question'));
+        }
+        return cards;
+      });
+      expect(new Set(questions).size).toBe(6);
     }
   });
+  test('the prompt keeps edits and copies live settings in ' + lang, async ({ page }) => {
+    await page.goto('/?lang=' + lang + '#room=traffic&idea=sign&demand=4000');
+    await page.locator('#invite-explore').click();
+    await page.locator('#invite-ai').click();
+    const box = page.locator('#invite-prompt');
+    const preview = page.locator('#invite-settings');
+    await expect(preview).toContainText('65');
+    await box.fill('my street');
+    await page.locator('#c-demand').press('Home');
+    await expect(preview).toContainText('50');
+    await page.locator('#invite-explore').click();
+    await page.locator('#invite-explore').click();
+    await page.locator('#invite-ai').click();
+    await expect(box).toHaveValue('my street');
+    await page.locator('#invite-copy').click();
+    const text = await preview.textContent();
+    expect(text).not.toContain('65');
+    expect(await page.evaluate(() => window.__clipboard.at(-1))).toBe('my street\n\n' + text);
+  });
+}
+
+test('instructions stay with the experiment on a phone and can be dismissed', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 785 });
+  for (const [id, key] of Object.entries({
+    flock: 'orchestra',
+    motion: 'emblem',
+    loom: 'signature',
+    rhythm: 'duet',
+    traffic: 'neighbors',
+    dice: 'reversal',
+  })) {
+    await page.goto('/#room=' + id + '&idea=' + key);
+    await expect(page.locator('body')).toHaveAttribute('data-room', id);
+    await page.locator('#invite-explore').press('Enter');
+    await expect(page.locator('dialog[open]')).toHaveCount(0);
+    await expect(page.locator('#invite-choice')).toBeVisible();
+    await expect(page.locator('#invite-prompt')).toBeHidden();
+    await page.locator('#invite-try').press('Enter');
+    await expect(page.locator('#invite-reminder')).toBeFocused();
+    await expect(page.locator('#invite-reminder')).toBeInViewport();
+    await expect(page.locator('main:visible .drawing canvas')).toBeInViewport();
+    await page.locator('#invite-close').click();
+    await expect(page.locator('#invite-guide')).toBeHidden();
+    await expect(page.locator('#invite-activity')).toBeVisible();
+  }
+});
+
+test('paper activities stay in place and a draft lasts through a second draw', async ({ page }) => {
+  await page.goto('/#room=flock&idea=chorus');
+  await page.locator('#invite-explore').click();
+  await expect(page.locator('#invite-try')).toBeHidden();
+  await page.locator('#invite-ai').click();
+  await page.locator('#invite-prompt').fill('my signal');
+  await page.locator('#invite-another').click();
+  await page.locator('#invite-previous').click();
+  await page.locator('#invite-explore').click();
+  await page.locator('#invite-ai').click();
+  await expect(page.locator('#invite-prompt')).toHaveValue('my signal');
+});
+
+test('a suggested setup does not replace the actual settings', async ({ page }) => {
+  await page.goto('/#room=dice&idea=reversal&set=1');
+  await page.locator('#invite-explore').click();
+  await page.locator('#invite-ai').click();
+  await expect(page.locator('#invite-prompt')).toHaveValue(/Grime/);
+  await expect(page.locator('#invite-settings')).toContainText('Efron');
+  await page.goto('/#room=rhythm&idea=knock&beats=0');
+  await expect(page.locator('body')).toHaveAttribute('data-room', 'rhythm');
+  await page.locator('#invite-explore').click();
+  await page.locator('#invite-ai').click();
+  await expect(page.locator('#invite-prompt')).toHaveValue(/three beats/);
+  await expect(page.locator('#invite-settings')).toContainText('0 beats');
+});
 
 test('a shared invitation survives a language change and gives way to a new idea', async ({ page }) => {
   await page.goto('/?lang=en#room=motion&idea=sky&k=-3&r=30&p=0&ink=1');
@@ -87,8 +168,8 @@ test('a shared invitation survives a language change and gives way to a new idea
   await expect(page.locator('html')).toHaveAttribute('lang', 'he');
   await expect(page.locator('#invite-question')).toContainText('כוכבים');
   await page.locator('#invite-explore').click();
-  await expect(page.locator('#invite-prompt')).toHaveValue(/30/);
-  await page.keyboard.press('Escape');
+  await page.locator('#invite-ai').click();
+  await expect(page.locator('#invite-settings')).toContainText('30');
   await page.locator('#invite-another').click();
   await expect(page.locator('#invite-question')).not.toContainText('כוכבים');
 });

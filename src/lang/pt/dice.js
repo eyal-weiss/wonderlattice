@@ -2,7 +2,7 @@ Wonderlattice.defineText('dice', 'pt', {
   invitations: {
     fair: [
       'O que faria você querer escolher primeiro?',
-      'Experimente os três dados. Dê um poder a quem escolhe primeiro, talvez repetir um lançamento por partida. Jogue dez rodadas no papel. Como ajustaria a regra?',
+      'Escolha um dado do conjunto de três e veja qual rival a sala escolhe. Dê uma vantagem a quem escolhe primeiro e invente um jeito de a outra pessoa contornar essa vantagem.',
       'Quem escolhe primeiro pode ____.',
     ],
     cards: [
@@ -21,13 +21,13 @@ Wonderlattice.defineText('dice', 'pt', {
       'Minha nova face mostra ____.',
     ],
     reversal: [
-      'Que mágica dá para fazer com dois dados de cada cor?',
-      'Escolha duas cores dos dados de Grime. Desenhe uma previsão e dobre o papel. Decida quando revelar o que acontece se cada lado somar dois lançamentos.',
-      'Meu público vai esperar ____.',
+      'Um truque de mágica com duas cores',
+      'Escolha os dados de Grime e duas cores diferentes. Desmarque “Lançar dois de cada e somar” se estiver marcado. Siga a seta. O que vai acontecer com ela quando você marcar a opção? Planeje a revelação.',
+      'Vou revelar o segredo quando ____.',
     ],
     menu: [
-      'Um cardápio também pode andar em círculos?',
-      'Escolha três pratos e peça a três amigos que os ordenem por preferência. Desenhe uma seta para cada escolha da maioria entre dois pratos. Consegue inventar preferências que fechem um círculo?',
+      'Três pessoas à mesa, nenhum prato vencedor',
+      'Veja as setas do conjunto de três dados. Troque os dados por pratos. Invente três pessoas que ponham pratos diferentes em primeiro lugar. Como elas ordenariam os outros para que cada prato ganhe de outro por dois votos a um?',
       'Os três pratos são ____.',
     ],
   },

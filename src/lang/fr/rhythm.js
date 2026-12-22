@@ -3,12 +3,12 @@ Wonderlattice.defineText('rhythm', 'fr', {
   invitations: {
     knock: [
       'Quel signe secret votre porte reconnaîtrait-elle ?',
-      'Commencez par trois coups en huit pas. Tapez en rythme puis changez le son d’un seul coup. Apprenez ce code à quelqu’un et demandez une réponse.',
-      'Le coup spécial ressemble au bruit de ____.',
+      'Tapez au rythme de trois coups en huit pas. Changez le son d’un coup. Répondez maintenant en frappant comme si vous étiez la porte.',
+      'La porte répond par ____.',
     ],
     duet: [
-      'Vos mains peuvent-elles être en désaccord et jouer ensemble ?',
-      'Créez deux anneaux de huit pas avec trois et cinq coups. Donnez un son à chaque main. Décidez de ce qui arrive quand elles tombent ensemble.',
+      'Deux mains, une seule rencontre.',
+      'Créez deux anneaux de huit pas avec trois et cinq coups. Faites démarrer les deux à 0. Décalez le départ de l’anneau à cinq coups au pas 4. Inventez un son pour leur unique coup commun.',
       'Quand mes mains se rejoignent, je ____.',
     ],
     verse: [
@@ -22,9 +22,9 @@ Wonderlattice.defineText('rhythm', 'fr', {
       'Ma créature cherche ____.',
     ],
     fabric: [
-      'À quoi ressemblerait un rythme de tambour tissé dans une écharpe ?',
-      'Dessinez une rangée de huit cases et coloriez les coups. Recommencez en dessous en décalant chaque rangée d’une case. Où la diagonale doit-elle rebrousser chemin ?',
-      'La diagonale change de sens toutes les ____ rangées.',
+      'Tissez un rythme dans une écharpe.',
+      'Créez un rythme de quatre pas. Dessinez quatre cases et coloriez les coups. Répétez la rangée en dessous en la décalant d’une case et en ramenant à l’autre bout la case qui dépasse. Quand changerez-vous de sens ?',
+      'Le motif repart en sens inverse quand ____.',
     ],
     echo: [
       'Un rythme peut-il répondre à sa propre question ?',

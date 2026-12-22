@@ -503,36 +503,49 @@
       </footer>
     </div>
 
-    <section id="invitation" aria-labelledby="invite-label" hidden>
-      <div>
+    <section id="invitation" aria-labelledby="invite-question" hidden>
+      <div class="invite-body">
         <span id="invite-label" class="eyebrow"></span>
         <h2 id="invite-question" aria-live="polite" aria-atomic="true"></h2>
+        <div id="invite-activity" hidden>
+          <p id="invite-action"></p>
+          <p id="invite-choice"></p>
+        </div>
       </div>
       <div class="invite-actions">
-        <button class="button primary" id="invite-explore" aria-haspopup="dialog"></button>
+        <button
+          class="button primary"
+          id="invite-explore"
+          aria-expanded="false"
+          aria-controls="invite-activity invite-tools"
+        ></button>
+        <button class="button primary" id="invite-try" hidden></button>
         <button class="button" id="invite-another"></button>
         <button class="quiet" id="invite-previous"></button>
       </div>
+      <div id="invite-tools" hidden>
+        <div class="invite-actions">
+          <button class="quiet" id="invite-keep" aria-haspopup="dialog"></button>
+          <button class="quiet" id="invite-share"></button>
+        </div>
+        <details id="invite-details">
+          <summary id="invite-ai"></summary>
+          <p><label for="invite-prompt" id="invite-hint"></label></p>
+          <textarea id="invite-prompt" rows="6" autocomplete="off"></textarea>
+          <div class="invite-actions">
+            <button class="button" id="invite-copy"></button>
+            <label
+              ><input type="checkbox" id="invite-include" checked /> <span id="invite-settings-label"></span
+            ></label>
+          </div>
+          <p id="invite-settings"></p>
+        </details>
+      </div>
     </section>
-    <dialog id="invitation-dialog" aria-labelledby="invite-title">
-      <div class="dialog-head">
-        <h2 id="invite-title"></h2>
-        <button class="button icon-button close" id="invite-close">✕</button>
-      </div>
-      <h3 id="invite-try"></h3>
-      <p id="invite-action"></p>
-      <div class="invite-actions">
-        <button class="button primary" id="invite-keep"></button>
-        <button class="button" id="invite-share"></button>
-      </div>
-      <details id="invite-details">
-        <summary id="invite-ai"></summary>
-        <p><label for="invite-prompt" id="invite-hint"></label></p>
-        <textarea id="invite-prompt" rows="9"></textarea>
-        <button class="button" id="invite-copy"></button>
-      </details>
-      <span id="invite-status" role="status"></span>
-    </dialog>
+    <div id="invite-guide" hidden>
+      <span id="invite-reminder" tabindex="-1"></span>
+      <button id="invite-close" class="quiet">✕</button>
+    </div>
 
     <dialog id="why-dialog" aria-labelledby="why-title">
       <div class="dialog-head">

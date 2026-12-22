@@ -3,13 +3,13 @@ Wonderlattice.defineText('flock', 'en', {
   invitations: {
     orchestra: [
       'What would a flock sound like if each bird played a note?',
-      'Choose a bird to follow. Hum higher as it climbs, or louder as it gains neighbors. Invent a second voice for the moment the flock splits.',
-      'The pitch rises when a bird ____.',
+      'Show one neighborhood and follow the bird inside the circle. Hum a note for it. What makes your note change?',
+      'My note changes when ____.',
     ],
     memory: [
-      'What if a bird remembered yesterday’s turn?',
-      'Turn on trails. Trace one bend on paper, then draw a bird that keeps turning for three extra beats. Decide when its memory should let go.',
-      'A bird forgets a turn when ____.',
+      'How long does a turn last?',
+      'With light trails on, watch one bend. Trace the bend in the air, then keep turning after the bird straightens out.',
+      'I let go of the turn when ____.',
     ],
     harbor: [
       'Can you guide a flock into an imaginary harbor?',
@@ -17,9 +17,9 @@ Wonderlattice.defineText('flock', 'en', {
       'The harbor is shaped like ____.',
     ],
     fourth: [
-      'What fourth rule would you give the birds?',
-      'Turn one rule down to zero and watch what goes wrong. Sketch a replacement rule that a bird could follow by watching just two neighbors.',
-      'My birds pay attention to ____.',
+      'Give the birds one new rule.',
+      'Choose Repel and drag through the flock. Imagine a rule that helps two separated birds find each other again. What signal could one bird send to the other?',
+      'When I lose sight of you, I ____.',
     ],
     chorus: [
       'Can a group change direction without a conductor?',
@@ -28,8 +28,16 @@ Wonderlattice.defineText('flock', 'en', {
     ],
     weather: [
       'How would you bottle a thunderstorm in a flock?',
-      'Use the three rules to make a restless sky. Save it, then change just one rule to make the calm after the storm. Which version would open your movie?',
+      'Make a restless sky with the three sliders. Choose “Keep this moment,” then change one slider to bring back the calm. Which sky would you keep on your wall?',
       'The sky changes when ____.',
+    ],
+  },
+  tryHere: 'Try it with the flock ↑',
+  birdCount: '{n} birds',
+  invitationPrompts: {
+    orchestra: [
+      'I’m making music from a moving flock in Wonderlattice. Each bird follows nearby birds. I want to invent a sound for the bird inside the circle.',
+      'If I left the line blank, ask me what the bird could do to change the sound and wait. Otherwise, help me try my rule with my voice or by tapping. Give me one change to test and let me decide which version I like.',
     ],
   },
   eyebrow: 'EMERGENCE',

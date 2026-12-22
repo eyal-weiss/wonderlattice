@@ -101,8 +101,11 @@
 
     defaults: { align: 1.2, cohesion: 0.6, separate: 1.5, count: 130, attract: true, trails: true, neighbors: false },
     ranges: { count: [30, 250, 'integer'], align: [0, 2], cohesion: [0, 2], separate: [0, 2] },
+    awayIdeas: ['chorus'],
     invitationStart: (s) =>
-      [t.name, t.status(s.count), ...['align', 'cohesion', 'separate'].map((k) => t[k] + ' ' + s[k])].join(' · '),
+      [t.birdCount.replace('{n}', s.count), ...['align', 'cohesion', 'separate'].map((k) => t[k] + ' ' + s[k])].join(
+        '\n',
+      ),
     defaultPreset: 0,
     presets: [
       { badge: '↗', settings: { align: 1.2, cohesion: 0.6, separate: 1.5 } },

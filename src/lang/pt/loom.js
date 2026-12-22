@@ -1,14 +1,14 @@
 Wonderlattice.defineText('loom', 'pt', {
   invitations: {
     signature: [
-      'Dá para esconder sua inicial num tecido?',
-      'Desenhe a letra na grade pequena. Ache uma ordem dos fios que a disfarce. Dê uma única pista para alguém encontrá-la.',
-      'Quero esconder a letra ____.',
+      'Esconda sua marca no tecido.',
+      'Faça uma marquinha na grade de quatro por quatro. Pode ser um canto, um zigue-zague ou até um ponto. Mude a ordem dos fios até precisar de uma pista para encontrar a marca.',
+      'Minha pista é ____.',
     ],
     score: [
-      'Um cachecol pode virar partitura?',
-      'Leia as quatro linhas da grade como quatro notas. Percorra as colunas cantarolando uma nota marcada ou batendo palmas para um acorde. Mude um quadrado para criar outro final.',
-      'Uma coluna cheia tem som de ____.',
+      'Toque uma coluna do seu cachecol.',
+      'Leia a primeira coluna de cima para baixo. Dê uma batida para cada quadrado aceso e faça uma pausa para cada quadrado escuro. Mude um quadrado por vez até o ritmo soar como uma pergunta.',
+      'Minha resposta tem som de ____.',
     ],
     pair: [
       'O que faz de dois cachecóis diferentes um par?',
@@ -16,9 +16,9 @@ Wonderlattice.defineText('loom', 'pt', {
       'Os dois cachecóis precisam ter ____.',
     ],
     mistake: [
-      'Um erro pode virar sua marca registrada?',
-      'Comece pela sarja. Feche os olhos e mude um quadrado. Veja onde a nova marca se repete e dê um nome ao tecido que inventou por acaso.',
-      'A nova marca me lembra ____.',
+      'Desenhe um bolso para uma jaqueta jeans',
+      'Escolha “Sarja”. Mude “Ordem dos pedais” para “Em ponta”. Ache um ponto em que a diagonal muda de direção e decida onde essa virada deve aparecer no bolso.',
+      'No meu bolso, a listra vira em ____.',
     ],
     paper: [
       'Dá para tecer um pôr do sol de bolso?',

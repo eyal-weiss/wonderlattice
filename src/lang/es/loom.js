@@ -1,14 +1,14 @@
 Wonderlattice.defineText('loom', 'es', {
   invitations: {
     signature: [
-      '¿Puedes esconder tu inicial en una tela?',
-      'Dibuja tu inicial en la cuadrícula pequeña. Busca un orden de los hilos que la disimule. Dale una sola pista a alguien para encontrarla.',
-      'Quiero esconder la letra ____.',
+      'Esconde tu marca en la tela.',
+      'Haz una marca en la cuadrícula de cuatro por cuatro. Basta con una esquina, un zigzag o hasta un punto. Cambia el orden de los hilos hasta necesitar una pista para encontrarla.',
+      'Mi pista es ____.',
     ],
     score: [
-      '¿Puede una bufanda ser una partitura?',
-      'Lee las cuatro filas como cuatro notas. Recorre las columnas tarareando una nota marcada o dando una palmada si hay un acorde. Cambia una casilla para inventar otro final.',
-      'Una columna llena suena como ____.',
+      'Toca una columna de tu bufanda.',
+      'Lee la primera columna de arriba abajo. Da un golpe por cada casilla iluminada y haz una pausa por cada casilla oscura. Cambia una casilla por vez hasta que el ritmo suene a pregunta.',
+      'Mi respuesta suena como ____.',
     ],
     pair: [
       '¿Qué hace que dos bufandas distintas formen pareja?',
@@ -16,9 +16,9 @@ Wonderlattice.defineText('loom', 'es', {
       'Las dos bufandas deben tener ____.',
     ],
     mistake: [
-      '¿Puede un error convertirse en tu sello personal?',
-      'Empieza con la sarga. Cierra los ojos y cambia una casilla. Busca dónde se repite la nueva marca y bautiza la tela que inventaste por accidente.',
-      'La marca nueva me recuerda a ____.',
+      'Diseña un bolsillo para una chaqueta de mezclilla',
+      'Elige «Sarga». Cambia «Orden de los pedales» a «En punta». Busca un giro de la diagonal y decide en qué parte del bolsillo lo pondrías.',
+      'En mi bolsillo la raya gira en ____.',
     ],
     paper: [
       '¿Puedes tejer una puesta de sol de bolsillo?',

@@ -2,14 +2,14 @@
 Wonderlattice.defineText('loom', 'en', {
   invitations: {
     signature: [
-      'Can you hide your initial in a piece of cloth?',
-      'Draw the first letter of your name in the little grid. Find a thread order that disguises it. Give a friend one clue to find it again.',
-      'I want to hide the letter ____.',
+      'Hide your mark in the cloth.',
+      'Make a tiny mark in the four-by-four grid. A corner, a zigzag, even a single dot will do. Change Thread order until you’d need a clue to find it.',
+      'My clue is ____.',
     ],
     score: [
-      'Could a scarf be sheet music?',
-      'Read the four rows of the little grid as four notes. Play the columns in order, humming one marked note or clapping a chord. Flip one square to change the ending.',
-      'A full column sounds like ____.',
+      'Play one column of your scarf.',
+      'Read the first column from top to bottom. Tap for a lit square and rest for a dark one. Change one square until the rhythm sounds like a question.',
+      'My answer sounds like ____.',
     ],
     pair: [
       'What makes two different scarves belong together?',
@@ -17,9 +17,9 @@ Wonderlattice.defineText('loom', 'en', {
       'Both scarves must have ____.',
     ],
     mistake: [
-      'Could a mistake become your trademark?',
-      'Begin with twill. Close your eyes and change one square. Find the new mark where it repeats and give your accidental fabric a name.',
-      'The new mark reminds me of ____.',
+      'Design a pocket for a denim jacket',
+      'Choose Twill. Change Pedal order to Point. Find a place where the diagonal turns and decide where that turn should fall on your pocket.',
+      'On my pocket, the stripe turns at ____.',
     ],
     paper: [
       'Can you weave a pocket-sized sunset?',

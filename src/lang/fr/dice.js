@@ -2,7 +2,7 @@ Wonderlattice.defineText('dice', 'fr', {
   invitations: {
     fair: [
       'Qu’est-ce qui vous donnerait envie de choisir en premier ?',
-      'Essayez les trois dés. Donnez un pouvoir à la personne qui choisit en premier, par exemple un second lancer par partie. Jouez dix manches sur papier. Comment ajuster la règle ?',
+      'Choisissez un dé du jeu de trois et regardez quel adversaire la salle lui oppose. Donnez un avantage à la personne qui choisit en premier et imaginez comment l’autre pourrait le contourner.',
       'Qui choisit en premier peut ____.',
     ],
     cards: [
@@ -21,13 +21,13 @@ Wonderlattice.defineText('dice', 'fr', {
       'Ma nouvelle face indique ____.',
     ],
     reversal: [
-      'Quel tour de magie feriez-vous avec deux dés de chaque couleur ?',
-      'Choisissez deux couleurs parmi les dés de Grime. Dessinez une prédiction et pliez la feuille. Décidez quand révéler ce qui arrive si chaque camp additionne deux lancers.',
-      'Mon public s’attendra à ____.',
+      'Un tour de magie en deux couleurs',
+      'Choisissez les dés de Grime et deux couleurs différentes. Décochez « Lancer deux de chaque et additionner » si nécessaire. Suivez la flèche. Que fera-t-elle quand vous cocherez la case ? Préparez votre effet de surprise.',
+      'Je révélerai le secret quand ____.',
     ],
     menu: [
-      'Un menu peut-il aussi tourner en rond ?',
-      'Choisissez trois plats et demandez à trois amis de les classer. Tracez une flèche pour chaque choix majoritaire entre deux plats. Pouvez-vous inventer des classements qui bouclent la boucle ?',
+      'Trois convives, aucun plat vainqueur',
+      'Regardez les flèches du jeu de trois dés. Remplacez les dés par des plats. Inventez trois convives qui mettent chacun un plat différent en tête. Comment classeraient-ils les autres pour que chaque plat en batte un autre par deux voix contre une ?',
       'Les trois plats sont ____.',
     ],
   },

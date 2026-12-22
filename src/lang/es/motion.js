@@ -2,12 +2,12 @@ Wonderlattice.defineText('motion', 'es', {
   invitations: {
     emblem: [
       '¿Cómo sería tu nombre si fuera una flor?',
-      'Cuenta las letras de un nombre. Intenta dibujar tantos pétalos con los dos brazos. Elige un alcance del lápiz que le vaya a esa persona y envíale la flor sin el nombre.',
-      'Quiero ____ pétalos.',
+      'Empieza con «Flor silvestre». Pon «Rotación interior» en −3 y luego en −4. Cuenta los pétalos. Intenta conseguir uno por cada letra de un apodo. Ajusta el alcance del lápiz para darle carácter a la flor.',
+      'Quiero que mi flor transmita ____.',
     ],
     wallpaper: [
-      '¿Puedes decorar una habitación con una sola línea?',
-      'Guarda un dibujo. Forma un cuadrado con cuatro copias y gira dos de ellas. ¿Qué parte recortarías para empapelar un lugar con el que has soñado?',
+      'Papel de pared para un lugar con el que soñaste',
+      'Enmarca con los dedos un pedacito de tu dibujo. Imagina que se repite por toda una pared. ¿Dónde te gustaría despertar con esa vista?',
       'El papel es para ____.',
     ],
     twins: [
@@ -16,9 +16,9 @@ Wonderlattice.defineText('motion', 'es', {
       'Uno de los gemelos es muy ____.',
     ],
     minute: [
-      '¿Qué se esconde a una décima de vuelta?',
-      'Termina un dibujo con un número entero de vueltas del brazo interior. Cambia ese número en 0,1 y detén el nuevo dibujo a medias. Copia un detalle antes de que se pierda entre las líneas.',
-      'Quiero atrapar una forma que parezca ____.',
+      'Atrapa una forma antes de que desaparezca.',
+      'Pon «Rotación interior» en −3 y termina el dibujo. Prueba con −3,1 y haz una pausa al ver una forma que te guste. Traza su contorno en el aire.',
+      'Atrapé una forma parecida a ____.',
     ],
     dance: [
       '¿Cómo bailarías esta línea?',

@@ -12,8 +12,8 @@ Wonderlattice.defineText('traffic', 'es', {
     ],
     neighbors: [
       '¿Quién echaría de menos una vía que retrasaba a todos?',
-      'Copia el mapa y añade una casa a mitad del atajo. Elige un destino para sus habitantes. Cuenta en una postal cómo vivieron el cierre.',
-      'Cada mañana los vecinos van a ____.',
+      'Con cuatro mil conductores, compara el viaje con el atajo y sin él. Imagina una casa a mitad del atajo. Escribe la primera línea de una postal de alguien que viva allí.',
+      'Señor alcalde, ____.',
     ],
     evolution: [
       '¿Qué ruta sobreviviría a una semana de imitaciones?',
@@ -21,9 +21,9 @@ Wonderlattice.defineText('traffic', 'es', {
       'Cada conductor más añade ____ minutos.',
     ],
     game: [
-      '¿Puedes armar un atasco en la mesa de la cocina?',
-      'Dibuja dos rutas. Cada jugador esconde una moneda con su elección, cara o cruz. Inventa un costo por compartir vía, descubran las monedas a la vez y vuelvan a jugar.',
-      'Compartir una vía cuesta ____ puntos.',
+      'Hora punta en la mesa de la cocina',
+      'Busca las vías que se vuelven más lentas cuantos más conductores las usan. Dibuja dos vías en una servilleta y pon una moneda en cada una. Pasa una a la otra vía. ¿Cuánto deberían pagar por compartirla?',
+      'Mi regla para una vía concurrida es ____.',
     ],
     queue: [
       '¿Dónde más podría un atajo alargar una fila?',

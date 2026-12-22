@@ -7,12 +7,12 @@ Wonderlattice.defineText('motion', 'en', {
   invitations: {
     emblem: [
       'What would your name look like as a flower?',
-      'Count the letters in a name. Try that many petals with the two turning arms. Choose a pen reach that suits the person and send them the flower without the name.',
-      'I want ____ petals.',
+      'Start with Wildflower. Set Inner rotation to −3, then −4. Count the petals. Try for one petal per letter of a nickname. Adjust Pen reach to give the flower character.',
+      'My flower should feel ____.',
     ],
     wallpaper: [
-      'Can a single line furnish a room?',
-      'Save a drawing. Put four copies in a square and turn two of them. Which part would you crop to make wallpaper for a place you’ve dreamed of?',
+      'Wallpaper for a place you dreamed of',
+      'Frame a tiny patch of your drawing with your fingers. Imagine that patch repeating across a wall. Where would you want to wake up to it?',
       'The wallpaper is for ____.',
     ],
     twins: [
@@ -21,9 +21,9 @@ Wonderlattice.defineText('motion', 'en', {
       'One twin is unusually ____.',
     ],
     minute: [
-      'What could be hiding a tenth of a turn away?',
-      'Finish a pattern with a whole number for the inner rotation. Change that number by 0.1 and pause halfway through the new drawing. Choose a detail to sketch before it vanishes into the weave.',
-      'I want to catch a shape like ____.',
+      'Catch a shape before it disappears.',
+      'Set Inner rotation to −3 and finish the drawing. Try −3.1 and pause when you spot a shape you like. Trace its outline in the air.',
+      'I caught a shape like ____.',
     ],
     dance: [
       'Could two hands dance this line?',

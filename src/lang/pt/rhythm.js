@@ -3,12 +3,12 @@ Wonderlattice.defineText('rhythm', 'pt', {
   invitations: {
     knock: [
       'Que batida secreta sua porta reconheceria?',
-      'Comece com três batidas em oito passos. Bata junto e mude o som de uma batida. Ensine o código a alguém e peça uma resposta.',
-      'A batida especial tem som de ____.',
+      'Acompanhe três batidas em oito passos. Dê um som diferente a uma batida. Agora bata de volta como se fosse a porta.',
+      'A porta responde com ____.',
     ],
     duet: [
-      'Suas mãos conseguem discordar e ainda tocar juntas?',
-      'Crie dois anéis de oito passos com três e cinco batidas. Dê um som diferente a cada mão. Decida o que acontece quando batem juntas.',
+      'Duas mãos, um único encontro.',
+      'Crie dois anéis de oito passos com três e cinco batidas. Comece os dois em 0. Mude o início do anel de cinco batidas para 4. Dê um som especial à única batida que os dois têm em comum.',
       'Quando minhas mãos se encontram, eu ____.',
     ],
     verse: [
@@ -22,9 +22,9 @@ Wonderlattice.defineText('rhythm', 'pt', {
       'Minha criatura procura ____.',
     ],
     fabric: [
-      'Como ficaria uma batida de tambor tecida num cachecol?',
-      'Desenhe oito quadrados em fila e pinte as batidas. Repita abaixo, deslocando cada fila um quadrado. Decida onde a diagonal deve mudar de sentido.',
-      'A diagonal muda de sentido a cada ____ linhas.',
+      'Teça um ritmo num cachecol.',
+      'Crie um ritmo de quatro passos. Desenhe quatro quadrados e pinte as batidas. Repita a fileira embaixo, deslocando um quadrado para o lado e levando o que sobrar para a outra ponta. Quando você vai inverter o sentido?',
+      'A estampa muda de sentido quando ____.',
     ],
     echo: [
       'Um ritmo pode responder à própria pergunta?',

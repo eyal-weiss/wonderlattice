@@ -3,7 +3,7 @@ Wonderlattice.defineText('dice', 'en', {
   invitations: {
     fair: [
       'What would make you volunteer to pick first?',
-      'Try the three dice. Give the first player a special power, perhaps one reroll per match. Play ten rounds on paper. How would you adjust the rule?',
+      'Choose a die in the three-dice set. See which rival the room picks. Give the first player one privilege, then invent a way the other player might get around it.',
       'The first player gets to ____.',
     ],
     cards: [
@@ -22,13 +22,13 @@ Wonderlattice.defineText('dice', 'en', {
       'My new face shows ____.',
     ],
     reversal: [
-      'Could you stage a magic trick with two of each die?',
-      'Pick Grime’s dice and choose two colors. Draw a prediction and fold it shut. Decide when to reveal what happens if each side adds two rolls.',
-      'My audience will expect ____.',
+      'A magic trick with two colors',
+      'Choose Grime’s dice and pick two different colors. Turn off “Roll two of each and add them” if it’s on. Follow the arrow. Predict what it will do when you switch it on. Plan your reveal.',
+      'I’ll give away the secret when ____.',
     ],
     menu: [
-      'Can a menu go in circles too?',
-      'Name three dishes. Ask three friends to rank them. Draw an arrow for each majority choice between two dishes. Can you invent rankings that make a loop?',
+      'Three diners, no winning dish',
+      'Look at the arrows in the three-dice set. Replace the dice with dishes. Invent three diners who each put a different dish first. How would they rank the rest so that each dish beats one other dish by two votes to one?',
       'The three dishes are ____.',
     ],
   },

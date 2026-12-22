@@ -1,14 +1,14 @@
 Wonderlattice.defineText('loom', 'fr', {
   invitations: {
     signature: [
-      'Pouvez-vous cacher votre initiale dans un tissu ?',
-      'Tracez-la dans la petite grille. Trouvez un ordre des fils qui la camoufle. Donnez un seul indice à quelqu’un pour la retrouver.',
-      'Je veux cacher la lettre ____.',
+      'Cachez votre marque dans le tissu.',
+      'Tracez un petit signe dans la grille de quatre cases sur quatre. Un angle, un zigzag ou même un point suffit. Changez l’ordre des fils jusqu’à avoir besoin d’un indice pour le retrouver.',
+      'Mon indice est ____.',
     ],
     score: [
-      'Une écharpe peut-elle servir de partition ?',
-      'Les quatre rangées de la grille sont quatre notes. Parcourez les colonnes en fredonnant une note marquée ou en frappant des mains pour un accord. Changez une case pour modifier la fin.',
-      'Une colonne pleine sonne comme ____.',
+      'Jouez une colonne de votre écharpe.',
+      'Lisez la première colonne de haut en bas. Tapez pour une case éclairée et marquez un silence pour une case sombre. Changez une case à la fois jusqu’à ce que le rythme sonne comme une question.',
+      'Ma réponse fait le bruit de ____.',
     ],
     pair: [
       'Qu’est-ce qui fait de deux écharpes différentes une paire ?',
@@ -16,9 +16,9 @@ Wonderlattice.defineText('loom', 'fr', {
       'Les deux écharpes doivent avoir ____.',
     ],
     mistake: [
-      'Une erreur peut-elle devenir votre signature ?',
-      'Partez du sergé. Fermez les yeux et changez une case. Repérez les répétitions de la nouvelle marque et baptisez ce tissu né du hasard.',
-      'La nouvelle marque me rappelle ____.',
+      'Dessinez une poche pour une veste en jean',
+      'Choisissez « Sergé ». Réglez « Ordre des pédales » sur « En pointe ». Repérez un virage de la diagonale et décidez où le placer sur votre poche.',
+      'Sur ma poche, la rayure tourne à ____.',
     ],
     paper: [
       'Pouvez-vous tisser un coucher de soleil de poche ?',
