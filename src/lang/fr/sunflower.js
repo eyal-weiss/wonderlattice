@@ -1,5 +1,37 @@
 /* L’angle secret du tournesol · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('sunflower', 'fr', {
+  invitations: {
+    brooch: [
+      'Une broche ajourée au dixième de degré',
+      'Passez de « Un tournesol » à « Un dixième de degré de plus », et inversement. Dessinez une broche au cœur bien serré, avec des jours entre les bras extérieurs.',
+      'Je laisserais le tissu apparaître en forme de ____.',
+    ],
+    rays: [
+      'Une boussole à huit nouvelles directions',
+      'Choisissez « Trois huitièmes de tour ». Tracez les huit rayons en l’air. Remplacez le nord, le sud et les autres par des lieux qui vous manquent.',
+      'Le rayon du haut pointe vers ____.',
+    ],
+    bet: [
+      'Donnez deux voix à la fleur',
+      'Activez « Montrer les spirales et les compter ». Touchez près du bord, puis près du centre. Prenez deux nombres différents comme durées de deux roulements de tambour.',
+      'Entre les deux roulements, je marquerai le changement avec ____.',
+    ],
+    plate: [
+      'Assiette, je te présente Tournesol.',
+      'Posez des confettis en papier sur une assiette. Tournez-la chaque fois d’un peu plus d’un tiers de tour, en plaçant chaque confetti plus loin du centre.',
+      'Au cœur de la fleur de mon assiette, il faut ____.',
+    ],
+    storm: [
+      'Avis de tempête sur les graines',
+      'Choisissez « Trois huitièmes de tour ». Appuyez dix fois sur « +0,01° ». Présentez le motif changeant comme la météo d’un tout petit village.',
+      'Ce soir, forte probabilité de ____.',
+    ],
+    wall: [
+      'Un motif qui déborde du mur',
+      'Faites glisser « Rotation entre deux graines » jusqu’à trouver un motif de papier peint. Dessinez-en un petit coin. Quelles parties continueraient au plafond ?',
+      'Je laisserais ____ grimper jusqu’au plafond.',
+    ],
+  },
   eyebrow: 'ANGLE D’OR',
   name: 'L’angle secret du tournesol',
   tagline: 'Tournez un peu, déposez une graine, recommencez. Un seul angle donne un tournesol.',

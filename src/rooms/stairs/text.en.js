@@ -1,5 +1,37 @@
 /* The staircase of sound · visitor-facing words (English). */
 Wonderlattice.defineText('stairs', 'en', {
+  invitations: {
+    lift: [
+      'Your fingers just boarded an endless elevator.',
+      'Silently walk two fingers up a short stretch of table. Hide their return behind your other hand, then repeat so only the climb seems visible.',
+      'When the elevator doors finally open, I hope to find ____.',
+    ],
+    ghost: [
+      'No sound. Still going up?',
+      'Leave sound off and choose The endless staircase. Trace one rising dot with your finger, picking up another whenever yours fades from view.',
+      'My silent staircase has the mood of ____.',
+    ],
+    slide: [
+      'Design a slide with no final floor',
+      'Choose “The endless slide.” Follow the motion around the circle with sound off or low. Draw a looping playground slide that hides the trip back up.',
+      'The climb back up disappears behind ____.',
+    ],
+    pair: [
+      'One trip, two directions',
+      'Pick opposite notes on the circle. Trace two ways between them. Make up a road sign that says “up” one way and “down” the other.',
+      'My sign changes direction when ____.',
+    ],
+    drop: [
+      'Catch the staircase losing its disguise.',
+      'Choose “Take the trick away.” Follow the bright dot with your eyes. Invent a gesture to catch it when it drops back down. Sound is optional.',
+      'I catch the falling note with ____.',
+    ],
+    knock: [
+      'Give every homecoming a secret gesture.',
+      'Choose The endless staircase and slow Steps per second. Tap your knee as notes change on screen, adding a flourish when the starting note returns.',
+      'My secret homecoming flourish means ____.',
+    ],
+  },
   eyebrow: 'SOUND · ILLUSION',
   name: 'The staircase of sound',
   tagline: 'A scale that climbs step after step, and never gets any higher.',

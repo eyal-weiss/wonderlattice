@@ -1,5 +1,37 @@
 /* Gana quien pide · palabras para el visitante (es). */
 Wonderlattice.defineText('matching', 'es', {
+  invitations: {
+    wishes: [
+      'Manopla perdida busca segunda vida',
+      'En papel, empareja tres cosas perdidas con tres personas que podrían adoptarlas. Haz una lista de deseos para cada cosa y cada persona. Traza una línea donde una cosa y una persona preferirían, las dos, irse juntas.',
+      'Mi manopla quiere a alguien que ____.',
+    ],
+    plot: [
+      'Una línea roja se cuela en la feria de clubes.',
+      'Toca a un alumno y luego un club para emparejarlos. Sigue formando parejas hasta que aparezca una línea roja. Representa la conversación entre sus dos extremos.',
+      'Dejaría un club estupendo por otro que ofrezca ____.',
+    ],
+    cheer: [
+      'Cambia quién pide. ¿Hurra o suspiro solidario?',
+      'Elige «Deseos opuestos». Sigue a un alumno mientras cambia quién pide. Inventa un pequeño hurra o suspiro para cada club donde acabe.',
+      'Saludaré al segundo club con ____.',
+    ],
+    thumbs: [
+      'Última hora en la feria de clubes',
+      'Elige «Una misma clasificación». Presiona «Cambiar quién pide» y mira cómo vuelven a formarse las parejas. Escribe el titular de mañana sobre el notición de que no pasó nada.',
+      'Mi titular empieza «Seis clubes, ____».',
+    ],
+    diary: [
+      'Un alumno. Dos posibles vidas de club.',
+      'Elige «Deseos enredados». Activa «Marcar cada pareja estable posible». Busca un alumno con dos clubes posibles y empieza una página de diario para cada uno.',
+      'Las dos versiones de mi diario empiezan con ____.',
+    ],
+    hunch: [
+      'Haz la insignia de un club que no existe',
+      'Presiona «Deseos nuevos». Elige la forma de un club y dibuja una insignia a su alrededor. ¿Qué podría ofrecer para atraer a un alumno que lo pone en último lugar?',
+      'La insignia promete ____.',
+    ],
+  },
   eyebrow: 'PAREJAS JUSTAS',
   name: 'Gana quien pide',
   tagline:

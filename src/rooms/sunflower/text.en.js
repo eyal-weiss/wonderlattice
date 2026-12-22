@@ -1,5 +1,37 @@
 /* The sunflower's secret angle · visitor-facing words (English). */
 Wonderlattice.defineText('sunflower', 'en', {
+  invitations: {
+    brooch: [
+      'A pin with a tenth of a degree of daylight',
+      'Switch between “A sunflower” and “A tenth of a degree more.” Sketch a brooch with a tightly packed center and gaps between the outer arms.',
+      'I’d let the fabric show through in the shape of ____.',
+    ],
+    rays: [
+      'A compass with eight new directions',
+      'Choose “Three eighths of a turn.” Trace the eight spokes in the air. Replace north, south and the rest with places you miss.',
+      'The spoke at the top points to ____.',
+    ],
+    bet: [
+      'Give the flower two voices',
+      'Turn on “Show the arms, and count them.” Tap near the rim and near the center. Use two different counts as the lengths of two drum rolls.',
+      'I’ll mark the switch between rolls with ____.',
+    ],
+    plate: [
+      'Dinner plate, meet sunflower.',
+      'Place paper dots on a plate. Turn the plate a little more than a third of a turn each time, setting each dot farther from the center.',
+      'The flower on my plate needs ____ at its center.',
+    ],
+    storm: [
+      'A storm in the seed forecast',
+      'Choose “Three eighths of a turn.” Press “+0.01°” ten times. Report the changing pattern as the weather in a very small town.',
+      "Tonight's forecast brings a strong chance of ____.",
+    ],
+    wall: [
+      'A pattern that spills off the wall',
+      'Drag “Turn between seeds” until you find a wallpaper pattern. Draw a tiny corner of it. Which parts would continue onto the ceiling?',
+      'I’d let ____ climb onto the ceiling.',
+    ],
+  },
   eyebrow: 'GOLDEN ANGLE',
   name: 'The sunflower’s secret angle',
   tagline: 'Turn a little, drop a seed, repeat. Only one angle makes a sunflower.',

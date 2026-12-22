@@ -1,5 +1,37 @@
 /* The leaning tower of blocks · visitor-facing words (English). */
 Wonderlattice.defineText('blocks', 'en', {
+  invitations: {
+    skyline: [
+      'A skyline on the edge',
+      'Choose “4 blocks” and press “Best stack.” Sketch the skyline. Slide the top block a little to the left and add a rooftop garden in the space you made.',
+      'On the tiniest roof I’d plant ____.',
+    ],
+    coaster: [
+      'Your table just grew a tiny cliff.',
+      'Stack coasters or playing cards at a table edge. Slide the top one out, then work downward, chasing a longer overhang that still stands.',
+      'My tiny cliff would make a splendid lookout for ____.',
+    ],
+    reach: [
+      'Can a tower reach across a river?',
+      'Choose “4 blocks” and press “Best stack.” Sketch a river under the overhang. Add a landing spot for someone crossing from the far bank.',
+      'The far bank needs ____.',
+    ],
+    sculpture: [
+      'Build an ugly sculpture you secretly love.',
+      'Tap empty space to add blocks, then drag some left and others right. Stop when your strange sculpture looks gloriously wrong but still stands.',
+      'This masterpiece deserves a place beside ____.',
+    ],
+    wobble: [
+      'One block, two jobs',
+      'Drag a middle block sideways a little. Watch which blocks lose support. Draw a rescue scaffold that keeps the top in the same place.',
+      'My scaffold leans on ____.',
+    ],
+    arc: [
+      'Trace a tower in one sweep',
+      'Choose “31 blocks,” then “Best stack.” Trace the edge in the air with one arm sweep. Turn the gesture into a single brushstroke on paper.',
+      'I’d make my brushstroke widest where ____.',
+    ],
+  },
   eyebrow: 'PHYSICS & MATHS',
   name: 'The leaning tower of blocks',
   tagline: 'How far can a stack of blocks reach past the edge?',

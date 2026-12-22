@@ -645,6 +645,16 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'stopping' },
 
+    awayIdeas: ['wishes'],
+    invitationStart: (s) =>
+      [
+        t.sceneNames[s.wishes] ?? t.shuffledName,
+        s.swap ? t.swap : s.clubs ? t.labels.clubsAsk : t.labels.studentsAsk,
+        t.speed + ' ' + s.speed,
+        s.marks ? t.marks : '',
+      ]
+        .filter(Boolean)
+        .join('\n'),
     defaults,
     ranges: { wishes: [0, MAX_SEED, 'integer'], speed: [1, RATES.length, 'integer'] },
     defaultPreset: 0,

@@ -1,5 +1,37 @@
 /* O caminho reto que parece torto · palavras para o visitante (pt). */
 Wonderlattice.defineText('maps', 'pt', {
+  invitations: {
+    postcard: [
+      'Mesmos alfinetes. Duas viagens de férias.',
+      'Escolha “De Madri a Pequim” e desenhe as duas rotas num só cartão-postal. Dê à rota brilhante e à tracejada paisagens, lanches e surpresas diferentes.',
+      'Queria você aqui, mas antes você precisa saber sobre ____.',
+    ],
+    sticker: [
+      'Mande um adesivo para o norte e veja-o inchar.',
+      'Escolha Mercator. Toque perto do equador para colar um adesivo. Arraste-o para o norte. Desenhe uma cidade onde os objetos do dia a dia crescem assim a caminho da zona norte.',
+      'Por uma tarde, eu deixaria gigante ____.',
+    ],
+    string: [
+      'Um cadarço sai para explorar.',
+      'Cole dois pedacinhos de fita numa bola. Estique um cadarço de um ao outro, rente à superfície. Acrescente uma terceira parada que faça o desvio valer a pena.',
+      'Eu pegaria com gosto o caminho mais longo se ele passasse por ____.',
+    ],
+    ocean: [
+      'Faça de um oceano todo o seu horizonte.',
+      'Mude para o globo e arraste até ter quase só oceano à sua frente. Ponha os alfinetes em margens diferentes, pressione “Repetir a corrida” e invente uma ilha no caminho.',
+      'Minha primeira manhã nessa ilha começa com ____.',
+    ],
+    arm: [
+      'Desenhe uma curva gigante. Depois, troque de mapa.',
+      'Escolha “De Nova York a Tóquio” e trace a rota brilhante no ar. Mude para o mapa gnomônico. Use os dois gestos para reger uma orquestra minúscula.',
+      'A música muda quando minha mão ____.',
+    ],
+    split: [
+      'Onde os dois caminhos se separam?',
+      'Mova os alfinetes até as duas rotas quase se sobreporem. Mova um alfinete mais uma vez. Desenhe uma ilha imaginária no vão e dê a ela um porto.',
+      'O porto da minha ilha fica de frente para ____.',
+    ],
+  },
   eyebrow: 'MAPAS',
   name: 'O caminho reto que parece torto',
   tagline:

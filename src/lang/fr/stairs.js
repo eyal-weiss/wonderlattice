@@ -1,5 +1,37 @@
 /* L’escalier sonore · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('stairs', 'fr', {
+  invitations: {
+    lift: [
+      'Vos doigts viennent d’embarquer dans un ascenseur sans fin.',
+      'En silence, faites grimper deux doigts sur un petit bout de table. Cachez leur retour derrière l’autre main, puis recommencez pour que seule la montée semble visible.',
+      'Quand les portes de l’ascenseur s’ouvriront enfin, j’espère trouver ____.',
+    ],
+    ghost: [
+      'Pas de son. Ça monte toujours ?',
+      'Laissez le son coupé et choisissez « L’escalier sans fin ». Suivez du doigt un point qui monte, et passez à un autre dès que le vôtre s’efface.',
+      'Mon escalier silencieux a une ambiance de ____.',
+    ],
+    slide: [
+      'Inventez un toboggan sans terminus',
+      'Choisissez « Le glissando sans fin ». Suivez le mouvement autour du cercle, son coupé ou très bas. Dessinez un toboggan en boucle qui cache la remontée.',
+      'La remontée disparaît derrière ____.',
+    ],
+    pair: [
+      'Un trajet, deux sens',
+      'Choisissez deux notes opposées sur le cercle. Tracez deux chemins de l’une à l’autre. Inventez un panneau qui indique « ça monte » d’un côté et « ça descend » de l’autre.',
+      'Mon panneau change de sens quand ____.',
+    ],
+    drop: [
+      'Surprenez l’escalier sans son déguisement.',
+      'Choisissez « Retirer l’astuce ». Suivez des yeux le point brillant. Inventez un geste pour le rattraper quand il retombe. Le son est facultatif.',
+      'Je rattrape la note qui tombe avec ____.',
+    ],
+    knock: [
+      'À chaque retour, son geste secret.',
+      'Choisissez « L’escalier sans fin » et ralentissez avec « Marches par seconde ». Tapotez votre genou à chaque changement de note à l’écran, avec une fioriture quand revient la note de départ.',
+      'Ma fioriture secrète de retour veut dire ____.',
+    ],
+  },
   eyebrow: 'SON · ILLUSION',
   name: 'L’escalier sonore',
   tagline: 'Une gamme qui monte marche après marche, sans jamais aller plus haut.',

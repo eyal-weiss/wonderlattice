@@ -1,5 +1,37 @@
 /* La torre inclinada de bloques · palabras para el visitante (es). */
 Wonderlattice.defineText('blocks', 'es', {
+  invitations: {
+    skyline: [
+      'Una ciudad al filo',
+      'Elige «4 bloques» y presiona «La mejor pila». Dibuja su silueta como una ciudad. Desliza el bloque de arriba un poco a la izquierda y añade una azotea con jardín en el espacio que dejaste.',
+      'En la azotea más diminuta plantaría ____.',
+    ],
+    coaster: [
+      'A tu mesa le acaba de salir un mini acantilado.',
+      'Apila posavasos o naipes al borde de una mesa. Desliza hacia fuera el de arriba y sigue hacia abajo, buscando un voladizo más largo que aún se sostenga.',
+      'Mi mini acantilado sería un mirador espléndido para ____.',
+    ],
+    reach: [
+      '¿Llegará una torre al otro lado del río?',
+      'Elige «4 bloques» y presiona «La mejor pila». Dibuja un río bajo el voladizo. Añade un sitio donde pueda pisar alguien que cruce desde la otra orilla.',
+      'La otra orilla necesita ____.',
+    ],
+    sculpture: [
+      'Construye una escultura fea que adores en secreto.',
+      'Toca espacios vacíos para añadir bloques y luego arrastra unos a la izquierda y otros a la derecha. Detente cuando tu extraña escultura se vea gloriosamente mal y siga en pie.',
+      'Esta obra maestra merece un lugar junto a ____.',
+    ],
+    wobble: [
+      'Un bloque, dos trabajos',
+      'Arrastra un bloque del medio un poco hacia un lado. Observa qué bloques pierden apoyo. Dibuja un andamio de rescate que mantenga el de arriba en el mismo sitio.',
+      'Mi andamio se apoya en ____.',
+    ],
+    arc: [
+      'Traza una torre de un solo golpe',
+      'Elige «31 bloques» y luego «La mejor pila». Traza el borde en el aire con un solo movimiento del brazo. Convierte el gesto en una única pincelada sobre papel.',
+      'Haría mi pincelada más ancha donde ____.',
+    ],
+  },
   eyebrow: 'FÍSICA Y MATEMÁTICAS',
   name: 'La torre inclinada de bloques',
   tagline: '¿Hasta dónde puede asomar una pila de bloques más allá del borde?',

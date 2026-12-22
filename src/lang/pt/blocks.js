@@ -1,5 +1,37 @@
 /* A torre inclinada de blocos · palavras para o visitante (pt). */
 Wonderlattice.defineText('blocks', 'pt', {
+  invitations: {
+    skyline: [
+      'Uma cidade inteira na beirada',
+      'Escolha “4 blocos” e pressione “Pilha ideal”. Desenhe a silhueta como se fossem prédios. Deslize o bloco de cima um pouco para a esquerda e faça um jardim de terraço no espaço que se abriu.',
+      'No menor dos telhados, eu plantaria ____.',
+    ],
+    coaster: [
+      'Sua mesa acaba de ganhar um mini penhasco.',
+      'Empilhe porta-copos ou cartas de baralho na beira de uma mesa. Deslize a peça de cima para fora e vá descendo pela pilha, em busca de um avanço maior que ainda fique em pé.',
+      'Meu mini penhasco daria um ótimo mirante para ____.',
+    ],
+    reach: [
+      'Será que uma torre atravessa um rio?',
+      'Escolha “4 blocos” e pressione “Pilha ideal”. Desenhe um rio sob a parte que avança. Acrescente um ponto de chegada para quem vem atravessando da outra margem.',
+      'A outra margem precisa de ____.',
+    ],
+    sculpture: [
+      'Faça uma escultura feia que você ama em segredo.',
+      'Toque em um espaço vazio para adicionar blocos e depois arraste uns para a esquerda e outros para a direita. Pare quando sua estranha escultura parecer gloriosamente errada, mas ainda estiver de pé.',
+      'Esta obra-prima merece um lugar ao lado de ____.',
+    ],
+    wobble: [
+      'Um bloco, duas funções',
+      'Arraste um bloco do meio um pouco para o lado. Veja quais blocos perdem o apoio. Desenhe um andaime de resgate que mantenha o topo no mesmo lugar.',
+      'Meu andaime se apoia em ____.',
+    ],
+    arc: [
+      'Trace uma torre de uma só vez',
+      'Escolha “31 blocos” e depois “Pilha ideal”. Trace a borda no ar com um único movimento do braço. Transforme o gesto numa só pincelada no papel.',
+      'Eu faria a pincelada mais grossa onde ____.',
+    ],
+  },
   eyebrow: 'EQUILÍBRIO',
   name: 'A torre inclinada de blocos',
   tagline: 'Até onde uma pilha de blocos consegue avançar além da borda?',

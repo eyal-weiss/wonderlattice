@@ -1,4 +1,36 @@
 Wonderlattice.defineText('cube', 'fr', {
+  invitations: {
+    dance: [
+      'Apprenez à vos mains une danse à deux temps',
+      'Choisissez « Retour au départ ». Donnez un geste de la main à R et un autre à U. Faites-les dans cet ordre à chaque appui sur « Le répéter ».',
+      'Mon geste pour U commence par ____.',
+    ],
+    stars: [
+      'Cachez presque tout. Qu’est-ce qui brille ?',
+      'Choisissez « Seules quelques pièces bougent ». Vérifiez que « Ne montrer que ce qui a bougé » est activé. Tournez la vue et reliez les pièces brillantes en une constellation sur papier.',
+      'La pièce la plus brillante marque ____ de ma constellation.',
+    ],
+    socks: [
+      'Chaussettes d’abord, chaussures ensuite. Rebelle ?',
+      'Mimez la mise des chaussettes et des chaussures, puis défaites ces gestes à rebours. Inventez une autre routine en deux temps où inverser l’ordre donne un résultat délicieusement absurde.',
+      'L’ordre du quotidien que j’ai bien envie d’inverser, c’est ____.',
+    ],
+    fork: [
+      'Quel autocollant change d’itinéraire ?',
+      'Choisissez « Comparer deux ordres » et prenez deux faces qui se touchent. Appuyez sur « Les tourner ». Trouvez un autocollant à deux destinations et dessinez ses deux trajets.',
+      'Mon autocollant fait un détour par ____.',
+    ],
+    trip: [
+      'Inventez un rituel de retour à la maison',
+      'Choisissez « Retour au départ » et appuyez sur « Répéter jusqu’au retour ». Imaginez un petit accueil pour l’instant où le dernier autocollant rentre au bercail.',
+      'Quand tournera la dernière face, je vais ____.',
+    ],
+    flag: [
+      'Hissez les couleurs d’un cube casse-tête.',
+      'Choisissez « Un cube » et appuyez sur « Effacer ». Essayez quelques mouvements jusqu’à ce qu’une face ressemble à un drapeau. Utilisez « Annuler » pour retrouver une version préférée.',
+      'Je hisserais ce drapeau chaque fois que ____.',
+    ],
+  },
   eyebrow: 'MOUVEMENTS · GROUPES',
   name: 'Au cœur du cube casse-tête',
   tagline:

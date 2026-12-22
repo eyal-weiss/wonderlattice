@@ -1,5 +1,37 @@
 /* La tour penchée de blocs · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('blocks', 'fr', {
+  invitations: {
+    skyline: [
+      'Des gratte-ciel au bord du vide',
+      'Choisissez « 4 blocs » et appuyez sur « Meilleure pile ». Dessinez cette silhouette de ville. Glissez le bloc du haut un peu vers la gauche et ajoutez un jardin sur le toit dans l’espace libéré.',
+      'Sur le plus petit des toits, je planterais ____.',
+    ],
+    coaster: [
+      'Une mini-falaise vient de pousser sur votre table.',
+      'Empilez des sous-verres ou des cartes à jouer au bord d’une table. Faites dépasser le dessus de la pile, puis continuez vers le bas, en cherchant un plus grand surplomb qui tienne encore.',
+      'Ma mini-falaise ferait un superbe belvédère pour ____.',
+    ],
+    reach: [
+      'Une tour peut-elle enjamber une rivière ?',
+      'Choisissez « 4 blocs » et appuyez sur « Meilleure pile ». Dessinez une rivière sous le surplomb. Ajoutez un point d’arrivée pour quelqu’un qui traverse depuis l’autre rive.',
+      'Sur l’autre rive, il faut absolument ____.',
+    ],
+    sculpture: [
+      'Bâtissez une horreur que vous adorez en secret.',
+      'Touchez un espace vide pour ajouter des blocs, puis glissez-en à gauche et d’autres à droite. Arrêtez-vous quand votre étrange sculpture a l’air merveilleusement ratée mais tient encore debout.',
+      'Ce chef-d’œuvre mérite une place à côté de ____.',
+    ],
+    wobble: [
+      'Un bloc, deux missions',
+      'Décalez un peu un bloc du milieu. Repérez les blocs qui perdent leur appui. Dessinez un échafaudage de secours qui garde le sommet à la même place.',
+      'Mon échafaudage s’appuie sur ____.',
+    ],
+    arc: [
+      'Une tour d’un seul élan',
+      'Choisissez « 31 blocs », puis « Meilleure pile ». D’un grand mouvement du bras, suivez le bord en l’air. Transformez ce geste en un seul coup de pinceau sur papier.',
+      'Mon coup de pinceau serait le plus large là où ____.',
+    ],
+  },
   eyebrow: 'PHYSIQUE ET MATHS',
   name: 'La tour penchée de blocs',
   tagline: 'Jusqu’où une pile de blocs peut-elle dépasser du bord ?',

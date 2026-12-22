@@ -1,5 +1,37 @@
 /* El ángulo secreto del girasol · palabras para el visitante (es). */
 Wonderlattice.defineText('sunflower', 'es', {
+  invitations: {
+    brooch: [
+      'Un broche con una décima de grado de aire',
+      'Alterna entre «Un girasol» y «Una décima de grado más». Dibuja un broche con el centro bien apretado y huecos entre los brazos de fuera.',
+      'Dejaría que la tela asomara en forma de ____.',
+    ],
+    rays: [
+      'Una brújula con ocho direcciones nuevas',
+      'Elige «Tres octavos de vuelta». Traza los ocho radios en el aire. Cambia el norte, el sur y los demás por lugares que echas de menos.',
+      'El radio de arriba apunta a ____.',
+    ],
+    bet: [
+      'Dale dos voces a la flor',
+      'Activa «Mostrar los brazos y contarlos». Toca cerca del borde y cerca del centro. Usa dos recuentos distintos para marcar cuánto duran dos redobles de tambor.',
+      'Marcaré el cambio de redoble con ____.',
+    ],
+    plate: [
+      'Plato, te presento al girasol.',
+      'Pon puntos de papel en un plato. Gira el plato cada vez un poco más de un tercio de vuelta y coloca cada punto más lejos del centro.',
+      'La flor de mi plato necesita ____ en el centro.',
+    ],
+    storm: [
+      'Pronóstico de semillas con tormenta',
+      'Elige «Tres octavos de vuelta». Presiona «+0,01°» diez veces. Cuenta cómo cambia el patrón como si dieras el parte del tiempo de un pueblo diminuto.',
+      'Para esta noche hay altas probabilidades de ____.',
+    ],
+    wall: [
+      'Un patrón que se sale de la pared',
+      'Arrastra «Giro entre semillas» hasta encontrar un patrón de papel pintado. Dibuja una esquinita. ¿Qué partes seguirían por el techo?',
+      'Dejaría que ____ trepara hasta el techo.',
+    ],
+  },
   eyebrow: 'ÁNGULO ÁUREO',
   name: 'El ángulo secreto del girasol',
   tagline: 'Gira un poco, suelta una semilla, repite. Solo un ángulo hace un girasol.',

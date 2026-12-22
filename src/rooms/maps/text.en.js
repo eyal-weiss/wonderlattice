@@ -1,5 +1,37 @@
 /* The straight road that looks bent · visitor-facing words (English). */
 Wonderlattice.defineText('maps', 'en', {
+  invitations: {
+    postcard: [
+      'Same pins. Two different holidays.',
+      'Choose “Madrid to Beijing” and sketch both routes on one postcard. Give the glowing route and the dashed route different scenery, snacks and surprises.',
+      'Wish you were here, but first you should know about ____.',
+    ],
+    sticker: [
+      'Send a sticker north and watch it swell.',
+      'Choose Mercator. Tap near the equator to drop a sticker. Drag it north. Sketch a city where everyday objects grow like this on the way uptown.',
+      'For one afternoon, I would supersize my ____.',
+    ],
+    string: [
+      'A shoelace goes exploring.',
+      'Put two bits of tape on a ball. Stretch a shoelace between them along the surface. Add a third stop that makes the detour worthwhile.',
+      'I would gladly take the longer way if it passed ____.',
+    ],
+    ocean: [
+      'Make an ocean your whole horizon.',
+      'Switch to Globe and drag until mostly ocean faces you. Put the pins on different shores, press Race again, and invent an island along the way.',
+      'My first morning on that island begins with ____.',
+    ],
+    arm: [
+      'Draw a giant curve. Then change maps.',
+      'Choose “New York to Tokyo” and trace the glowing route in the air. Switch to Gnomonic. Use both gestures to conduct a tiny orchestra.',
+      'The music changes when my hand ____.',
+    ],
+    split: [
+      'Where do the two roads part?',
+      'Move the pins until the two routes nearly overlap. Move one pin again. Draw an imaginary island inside the gap and give it a harbor.',
+      'My island’s harbor faces ____.',
+    ],
+  },
   eyebrow: 'MAPS',
   name: 'The straight road that looks bent',
   tagline: 'Why a plane from New York to Tokyo flies over Alaska, and why no flat map can tell the whole truth.',

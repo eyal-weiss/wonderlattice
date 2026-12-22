@@ -1,5 +1,37 @@
 /* La route droite qui paraît courbe · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('maps', 'fr', {
+  invitations: {
+    postcard: [
+      'Mêmes épingles. Deux vacances différentes.',
+      'Choisissez « De Madrid à Pékin » et dessinez les deux routes sur une carte postale. Donnez à la ligne lumineuse et à la ligne en pointillés des paysages, des goûters et des surprises différents.',
+      'Dommage que vous ne soyez pas là, mais avant tout, parlons de ____.',
+    ],
+    sticker: [
+      'Envoyez une gommette au nord et regardez-la enfler.',
+      'Choisissez Mercator. Touchez près de l’équateur pour poser une gommette. Faites-la glisser vers le nord. Dessinez une ville où les objets du quotidien grossissent ainsi en montant vers les quartiers nord.',
+      'Le temps d’un après-midi, j’offrirais la taille géante à ____.',
+    ],
+    string: [
+      'Un lacet part en exploration.',
+      'Collez deux bouts de ruban adhésif sur un ballon. Tendez un lacet de l’un à l’autre en suivant la surface. Ajoutez une troisième étape qui vaut le détour.',
+      'Je prendrais volontiers le chemin le plus long s’il passait par ____.',
+    ],
+    ocean: [
+      'Un océan pour tout horizon',
+      'Passez au Globe et faites-le glisser jusqu’à voir surtout de l’océan. Placez les épingles sur des rives différentes, appuyez sur « Refaire la course » et inventez une île en chemin.',
+      'Mon premier matin sur cette île commence par ____.',
+    ],
+    arm: [
+      'Dessinez une courbe géante. Puis changez de carte.',
+      'Choisissez « De New York à Tokyo » et suivez en l’air la ligne lumineuse. Passez à la carte gnomonique. Avec les deux gestes, dirigez un orchestre miniature.',
+      'La musique change quand ma main ____.',
+    ],
+    split: [
+      'Où les deux routes se séparent-elles ?',
+      'Déplacez les épingles jusqu’à ce que les deux routes se confondent presque. Déplacez encore une épingle. Dessinez une île imaginaire dans l’écart et offrez-lui un port.',
+      'Le port de mon île donne sur ____.',
+    ],
+  },
   eyebrow: 'CARTES',
   name: 'La route droite qui paraît courbe',
   tagline:

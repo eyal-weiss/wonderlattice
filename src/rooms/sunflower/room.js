@@ -414,6 +414,14 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'fingerprint' },
 
+    awayIdeas: ['plate'],
+    invitationStart: (s) =>
+      [
+        t.angle + ' ' + degrees(s.angle) + (Math.abs(s.angle - START) < 0.001 ? ' (' + t.labels.golden + ')' : ''),
+        s.arms ? t.arms : '',
+      ]
+        .filter(Boolean)
+        .join('\n'),
     defaults: { angle: START, arms: false, ring: RING },
     ranges: { angle: [0, 180], ring: [0.15, 1] },
     defaultPreset: 0,
