@@ -1,5 +1,37 @@
 /* Plier un dragon · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('dragon', 'fr', {
+  invitations: {
+    dance: [
+      'Apprenez à vos doigts le pas du dragon',
+      'Choisissez « Du vrai papier ». Suivez le tracé depuis un bout en annonçant chaque virage, à gauche ou à droite, puis faites de votre passage préféré une chorégraphie pour les doigts.',
+      'Je danserai le pas du dragon chaque fois que ____.',
+    ],
+    slouch: [
+      'Votre dragon se tient affreusement mal',
+      'Éloignez doucement « Angle des plis » de 90°. Arrêtez-vous à sa pose avachie la plus expressive, puis imitez cette humeur avec vos épaules ou une main.',
+      'Voilà exactement ce que m’inspire ____.',
+    ],
+    dinner: [
+      'Quatre dragons. Un dîner un peu gênant.',
+      'Choisissez « Quatre dragons ». Esquissez une petite table où ils se retrouvent et imaginez un couvert adapté à chaque enroulement.',
+      'La seule chose qui manque à cette table, c’est ____.',
+    ],
+    pet: [
+      'Combien de pliages pour faire un animal de compagnie ?',
+      'Réglez « Pliages » sur un petit nombre. Choisissez « Encore un pliage » jusqu’à ce que la forme mérite un nom et une minuscule responsabilité.',
+      'Mon nouveau dragon est responsable de ____.',
+    ],
+    scrap: [
+      'Un bout de papier rêve d’une autre vie',
+      'Pliez deux fois une chute de papier en forme de bande, desserrez les plis et posez-la sur la tranche. Faites marcher votre nouvelle créature vers un objet qui l’intéresse.',
+      'Elle a fait tout ce chemin pour ____.',
+    ],
+    route: [
+      'Transformez la table en piste secrète',
+      'Faites marcher deux doigts sur une table en tournant à gauche ou à droite à des coins imaginaires. Laissez un ami, ou votre autre main, tenter de refaire le trajet.',
+      'Au bout de la piste, nous découvrons ____.',
+    ],
+  },
   eyebrow: 'PLIAGE DE PAPIER',
   name: 'Plier un dragon',
   tagline:

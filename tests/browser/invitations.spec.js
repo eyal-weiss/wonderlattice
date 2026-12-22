@@ -1,6 +1,19 @@
 import { test, expect } from './helpers.js';
 
-const rooms = ['motion', 'flock', 'rhythm', 'loom', 'dice', 'traffic'];
+const rooms = [
+  'motion',
+  'flock',
+  'rhythm',
+  'loom',
+  'dice',
+  'traffic',
+  'tiles',
+  'cake',
+  'waves',
+  'dragon',
+  'fireflies',
+  'arch',
+];
 
 test('draw a full round before repeating, look back, and leave other rooms alone', async ({ page }) => {
   await page.goto('/#room=flock');
@@ -18,7 +31,8 @@ test('draw a full round before repeating, look back, and leave other rooms alone
   await next();
   await page.locator('#invite-previous').click();
   expect(await read()).toBe(first);
-  await page.goto('/#room=waves');
+  await page.goto('/#room=globe');
+  await expect(page.locator('body')).toHaveAttribute('data-room', 'globe');
   await expect(page.locator('#invitation')).toBeHidden();
 });
 
@@ -117,6 +131,12 @@ test('instructions stay with the experiment on a phone and can be dismissed', as
     rhythm: 'duet',
     traffic: 'neighbors',
     dice: 'reversal',
+    tiles: 'crowd',
+    cake: 'handoff',
+    waves: 'signature',
+    dragon: 'dance',
+    fireflies: 'rebel',
+    arch: 'doorway',
   })) {
     await page.goto('/#room=' + id + '&idea=' + key);
     await expect(page.locator('body')).toHaveAttribute('data-room', id);
@@ -189,4 +209,19 @@ test('unknown idea and unavailable storage still give a full round', async ({ pa
     round.add(await page.locator('#invite-question').innerText());
   }
   expect(round.size).toBe(6);
+});
+
+test('switching the wave view refreshes settings without erasing the choice', async ({ page }) => {
+  await page.goto('/?lang=en#room=waves&idea=signature');
+  await page.locator('#invite-explore').click();
+  await page.locator('#invite-ai').click();
+  await page.locator('#invite-prompt').fill('my silent mark');
+  const preview = page.locator('#invite-settings');
+  await expect(preview).toContainText('Adding waves');
+  await page.locator('#view-portrait').click();
+  await expect(preview).toContainText('Circle portrait');
+  await page.locator('#invite-copy').click();
+  expect(await page.evaluate(() => window.__clipboard.at(-1))).toBe(
+    'my silent mark\n\n' + (await preview.textContent()),
+  );
 });

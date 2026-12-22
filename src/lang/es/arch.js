@@ -1,5 +1,37 @@
 /* Cuélgala, inviértela, constrúyela · palabras para el visitante (es). */
 Wonderlattice.defineText('arch', 'es', {
+  invitations: {
+    doorway: [
+      'Tienes visita esperando. Dibújale una puerta.',
+      'En «El arco de al lado», elige «El tuyo». Arrastra los puntos para que quepa tu visita. Prueba a cambiar «Grosor de las piedras» para que la puerta siga en pie.',
+      'La visita a la que dejo pasar es ____.',
+    ],
+    smile: [
+      'Convierte una cadena alicaída en una entrada triunfal',
+      'Mueve una clavija o cambia «Longitud de la cadena». Si la cadena está colgando, pulsa «Dar la vuelta». Ponle nombre a la nueva entrada.',
+      'Esta entrada llevaría directo a mi ____.',
+    ],
+    bridge: [
+      'Gran inauguración para excursiones diminutas',
+      'Elige «Una carretera que sostener». Ajusta «Longitud de la cadena» y narra el primer viaje por tu puente desde el punto de vista de una hormiga.',
+      'El primer cruce gratis es para ____.',
+    ],
+    castle: [
+      '¿Piedras rechonchas o líos con estilo?',
+      'Elige «Semicírculo» y prueba a variar «Grosor de las piedras». Haz un boceto del arco que pondrías en un castillo, aunque se derrumbe.',
+      'En mi castillo, antes que aburrir, me arriesgaría a ____.',
+    ],
+    string: [
+      'Un cordel dormilón sueña con ser arquitectura',
+      'Deja que un cordel cuelgue flojo entre tus manos. Suéltalo y dibuja de memoria la curva del revés. Añade un habitante diminuto y una puerta de entrada.',
+      'Quien vive en mi arquito siempre deja ____ junto a la puerta.',
+    ],
+    password: [
+      '¿Qué sostiene una puerta?',
+      'Junta las yemas de los dedos formando un arco. Aprieta con suavidad. Ensancha poco a poco el arco y elige una forma para la entrada de un club secreto.',
+      'La única contraseña que se acepta aquí es ____.',
+    ],
+  },
   eyebrow: 'CADENAS Y ARCOS',
   name: 'Cuélgala, inviértela, constrúyela',
   tagline:

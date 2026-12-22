@@ -1,4 +1,36 @@
 Wonderlattice.defineText('tiles', 'es', {
+  invitations: {
+    crowd: [
+      '¿Qué sabe toda esta multitud?',
+      'Comprueba que «Ponerle un ojo» esté activado. Arrastra un punto de la baldosa marcada hasta que todo el mundo ponga cara de sospecha.',
+      'Me vieron ____ y no se perdieron detalle.',
+    ],
+    job: [
+      'Tu nueva criatura ha pedido trabajo',
+      'Elige «Inventar una criatura». Dale un empleo que solo pueda hacer alguien con esa silueta.',
+      'Yo contrataría a esta criatura para ____.',
+    ],
+    move: [
+      'Mismas curvas, otro vecindario',
+      'Elige «Peces» y arrastra un punto. Cambia a «Cuadrados que giran». ¿Dónde podrían darse la mano dos vecinas?',
+      'Para saludarse, mis vecinas ____.',
+    ],
+    party: [
+      'Los pollitos no tienen qué ponerse esta noche',
+      'Elige «Pollitos» y prueba «Jardín», «Mar», «Atardecer» y «Golosinas». Viste a la bandada para un evento imaginario y anuncia cómo hay que ir.',
+      'Voy a llevar a esta elegante bandada a ____.',
+    ],
+    floor: [
+      'Algo se esconde bajo tus pies',
+      'Busca un dibujo que se repita en un suelo, una pared o una tela. Sigue una de las repeticiones con el dedo e imagina la criatura que vive dentro.',
+      'La criatura solo sale cuando alguien ____.',
+    ],
+    duet: [
+      '¿Puede una línea ser de dos caras?',
+      'Dibuja una línea ondulada. Haz una cara a cada lado, con la línea como nariz compartida. Ponles expresiones distintas.',
+      'No se ponen de acuerdo sobre ____.',
+    ],
+  },
   eyebrow: 'TESELADO',
   name: 'Una baldosa que llena el mundo',
   tagline: 'Dobla un lado de una baldosa, su pareja se dobla igual, y el dibujo sigue cubriéndolo todo.',

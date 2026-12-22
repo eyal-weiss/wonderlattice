@@ -301,6 +301,9 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'tiles' },
 
+    awayIdeas: ['scrap', 'route'],
+    invitationStart: (s) =>
+      [t.folds + ' ' + s.folds, t.angle + ' ' + s.angle + '°', s.four ? t.four : ''].filter(Boolean).join('\n'),
     defaults,
     ranges: { folds: [1, M.MAX_FOLDS, 'integer'], angle: [0, 180, 'integer'] },
     defaultPreset: 0,

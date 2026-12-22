@@ -1,5 +1,37 @@
 /* Hang it, flip it, build it · visitor-facing words (English). */
 Wonderlattice.defineText('arch', 'en', {
+  invitations: {
+    doorway: [
+      'A guest is waiting. Draw them a doorway.',
+      'Choose Your own under The arch beside it. Drag the dots to fit your guest. Try changing the stone thickness to keep the doorway standing.',
+      'The guest I am letting through is ____.',
+    ],
+    smile: [
+      'Turn a droopy chain into a grand entrance',
+      'Move a peg or change Length of the chain. If the chain is hanging, press Flip. Give the new entrance a name.',
+      'This entrance would lead straight to my ____.',
+    ],
+    bridge: [
+      'Grand opening for extremely small travelers',
+      'Choose A road to carry. Adjust Length of the chain, then narrate the first trip across your bridge from an ant’s point of view.',
+      'The first free crossing goes to ____.',
+    ],
+    castle: [
+      'Chunky stones or elegant trouble?',
+      'Choose Semicircle and vary Thickness of the stones. Sketch the arch you would put in a castle, even if it collapses.',
+      'In my castle, I would rather risk ____ than be boring.',
+    ],
+    string: [
+      'A sleepy string dreams of becoming architecture',
+      'Let a string hang loosely between your hands. Put it down and sketch the curve upside down from memory. Add a tiny resident and a front door.',
+      'My tiny resident always leaves ____ by the door.',
+    ],
+    password: [
+      'What holds up a doorway?',
+      'Touch your fingertips together in an arch. Press gently. Slowly widen the arch and choose a shape for the entrance to a secret club.',
+      'The only password accepted here is ____.',
+    ],
+  },
   eyebrow: 'CHAINS AND ARCHES',
   name: 'Hang it, flip it, build it',
   tagline:

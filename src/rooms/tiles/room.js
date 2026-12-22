@@ -334,6 +334,16 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'loom' },
 
+    awayIdeas: ['floor', 'duet'],
+    invitationStart: (s) =>
+      [
+        t.rule + ' ' + t.rules[s.rule],
+        t.palette + ' ' + t.palettes[s.palette],
+        t.size + ' ' + s.size,
+        s.eye ? t.eye : '',
+      ]
+        .filter(Boolean)
+        .join('\n'),
     defaults,
     ranges,
     defaultPreset: 0,

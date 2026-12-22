@@ -1,5 +1,37 @@
 /* Hear the shape · visitor-facing words (English). */
 Wonderlattice.defineText('waves', 'en', {
+  invitations: {
+    signature: [
+      'Sign your name without making a sound',
+      'Keep sound off and choose Circle portrait. Move Second tone and Starting phase until the looping shape feels like your personal autograph.',
+      'I would save this signature for ____.',
+    ],
+    wobble: [
+      'Borrow a wobble for your next entrance',
+      'Choose Almost in tune and Adding waves. As the combined wave swells and shrinks, invent a matching walk. Sound is optional.',
+      'I would use this entrance when arriving at ____.',
+    ],
+    hush: [
+      'How much quiet would you like today?',
+      'Choose The sound of silence and Adding waves. Slowly move Starting phase. Stop when the wave looks as quiet as you feel.',
+      'I want to protect a quiet moment for ____.',
+    ],
+    roommates: [
+      'These two waves are terrible roommates',
+      'Choose A perfect fifth and Adding waves. Give each wave a voice and invent their argument. Play both parts or share them with a friend.',
+      'They finally make peace by agreeing to ____.',
+    ],
+    mood: [
+      'What would your afternoon sound like?',
+      'Move Second tone until the picture fits your mood. Stay silent, or set Volume low and press Turn sound on to hear your creation.',
+      'My afternoon needs a little more ____.',
+    ],
+    hum: [
+      'Your two hands have started a band',
+      'Sway both hands at nearly the same pace, letting them drift apart and reunite. Add a soft hum only if you feel like it.',
+      'Our band plays its first show inside ____.',
+    ],
+  },
   eyebrow: 'WAVES · SOUND',
   name: 'Hear the shape',
   tagline: 'Two tones combine into beats, silence, and a looping portrait.',

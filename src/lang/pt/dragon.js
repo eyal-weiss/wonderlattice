@@ -1,5 +1,37 @@
 /* Dobre um dragão · palavras para o visitante (pt). */
 Wonderlattice.defineText('dragon', 'pt', {
+  invitations: {
+    dance: [
+      'Ensine aos seus dedos o passinho do dragão',
+      'Escolha “Papel de verdade”. Siga o caminho a partir de uma ponta, dizendo esquerda ou direita a cada curva, e transforme seu trecho favorito numa dança de dedos.',
+      'Vou dançar o passinho do dragão sempre que ____.',
+    ],
+    slouch: [
+      'Seu dragão está com uma postura terrível',
+      'Afaste aos poucos o “Ângulo dos vincos” dos 90°. Pare na corcunda mais expressiva e imite esse clima com os ombros ou com uma das mãos.',
+      'É exatamente assim que me sinto sobre ____.',
+    ],
+    dinner: [
+      'Quatro dragões. Um jantar cheio de climão.',
+      'Escolha “Quatro dragões”. Rabisque uma mesinha onde eles se encontram e crie um lugar à mesa que combine com cada curva.',
+      'A única coisa que falta nesta mesa é ____.',
+    ],
+    pet: [
+      'De quantas dobras um bichinho precisa?',
+      'Deixe “Dobras” lá embaixo. Escolha “Mais uma dobra” até a forma merecer um nome e uma pequena responsabilidade.',
+      'Meu novo dragão é responsável por ____.',
+    ],
+    scrap: [
+      'Um retalho de papel quer uma vida nova',
+      'Dobre duas vezes uma tira de papel que ia sobrar, afrouxe os vincos e ponha a tira de pé sobre a borda. Leve sua nova criatura até um objeto que desperte a curiosidade dela.',
+      'Ela veio de tão longe só para ____.',
+    ],
+    route: [
+      'Transforme a mesa numa trilha secreta',
+      'Faça dois dedos caminharem pela mesa, virando à esquerda ou à direita em esquinas imaginárias. Chame alguém, ou a sua outra mão, para tentar refazer o caminho.',
+      'No fim da trilha, descobrimos ____.',
+    ],
+  },
   eyebrow: 'DOBRADURA DE PAPEL',
   name: 'Dobre um dragão',
   tagline: 'Dobre uma tira de papel ao meio, de novo e de novo, abra cada vinco em ângulo reto, e dali sai um dragão.',

@@ -2,6 +2,38 @@
 // Lo que recibe cada persona es su «parte»; un «trozo» es un tramo entero del pastel, un «pedazo» es un trocito de una
 // parte, y lo que Ben quita de su trozo es «el recorte».
 Wonderlattice.defineText('cake', 'es', {
+  invitations: {
+    snack: [
+      'Inventa una merienda digna de negociación',
+      'Dibuja una merienda alargada con tres rellenos. Invéntate tres personas a las que les encante una parte distinta. Marca dos cortes y dale un trozo a cada una.',
+      'El trozo por el que pelearía con mucha educación tiene ____.',
+    ],
+    handoff: [
+      'Te toca la diplomacia pastelera',
+      'Elige «Trozos iguales». Toca un trozo para pasárselo a la siguiente persona. Escoge un nuevo reparto y defiéndelo en una frase.',
+      'Si alguien protesta, mi ofrenda de paz será ____.',
+    ],
+    tastes: [
+      'Toma prestado otro paladar',
+      'Mueve «Cuánto difieren sus gustos» y luego elige «Buscar un corte justo». Diseña un minimenú para quien se llevó el trozo más corto.',
+      'El postre más diminuto de mi menú sabe a ____.',
+    ],
+    drama: [
+      'Un escándalo pastelero muy educado',
+      'Elige «Más de la mitad para cada uno». Desliza un cuchillo hasta que alguien envidie a quien tiene al lado. Narra el momento como si presentaras un programa de cocina.',
+      'Para salvar la fiesta, sin perder ni un segundo yo ____.',
+    ],
+    method: [
+      '¿Qué diría quien arbitra?',
+      'Elige «Muéstrame un método». Antes de pulsar «Siguiente paso», invéntate una frase para una de las tres amistades.',
+      'Justo antes del siguiente corte, alguien susurra «____».',
+    ],
+    treaty: [
+      'Tres tenedores entran en una cumbre de paz',
+      'Antes de compartir una merienda real o imaginaria, que cada cual diga su parte favorita. Si juegas por tu cuenta, habla por tu yo de la mañana, el de la tarde y el de medianoche.',
+      'Con mucho gusto cambiaría el trozo más grande por ____.',
+    ],
+  },
   eyebrow: 'REPARTO JUSTO',
   name: 'Todos se llevan el trozo más grande',
   tagline: 'Un pastel, tres gustos. Córtalo bien y cada uno creerá que se llevó más de la mitad.',

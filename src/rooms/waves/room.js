@@ -183,6 +183,14 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'motion' },
 
+    awayIdeas: ['hum'],
+    invitationStart: (s) =>
+      [
+        t.firstTone + ' ' + s.f + t.hz,
+        t.secondTone + ' ' + s.ratio + '× · ' + tenths(s.f * s.ratio) + t.hz,
+        t.phase + ' ' + s.phase + '°',
+        t.view + ' ' + (s.portrait ? t.viewPortrait : t.viewWaves),
+      ].join('\n'),
     defaults: { f: 220, ratio: 1.5, phase: 0, volume: 20, portrait: false },
     ranges: { f: [110, 440], ratio: [0.5, 2], phase: [0, 360], volume: [0, 50] },
     defaultPreset: 0,
@@ -242,6 +250,7 @@
           s.portrait = portrait;
           $(id).setAttribute('aria-pressed', true);
           $(portrait ? 'view-waves' : 'view-portrait').setAttribute('aria-pressed', false);
+          stage.sync();
           stage.draw();
         });
       }
