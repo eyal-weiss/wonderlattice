@@ -1,4 +1,36 @@
 Wonderlattice.defineText('motion', 'pt', {
+  invitations: {
+    emblem: [
+      'Como seria o seu nome em forma de flor?',
+      'Comece com “Flor do campo”. Ajuste a rotação interna para −3 e depois −4. Conte as pétalas. Tente criar uma por letra de um apelido. Ajuste o alcance da caneta para dar personalidade à flor.',
+      'Quero que minha flor transmita ____.',
+    ],
+    wallpaper: [
+      'Papel de parede para um lugar com que você sonhou',
+      'Emoldure um pedacinho do desenho com os dedos. Imagine esse pedaço se repetindo por toda uma parede. Onde você gostaria de acordar com essa vista?',
+      'O papel de parede é para ____.',
+    ],
+    twins: [
+      'Consegue desenhar gêmeos de temperamentos diferentes?',
+      'Mantenha a rotação fixa. Encurte o alcance da caneta para um gêmeo e aumente para o outro. Dê nomes a eles antes de apresentá-los a alguém.',
+      'Um dos gêmeos é muito ____.',
+    ],
+    minute: [
+      'Capture uma forma antes que ela desapareça.',
+      'Ajuste a rotação interna para −3 e termine o desenho. Tente −3,1 e pause quando aparecer uma forma de que goste. Trace o contorno dela no ar.',
+      'Capturei uma forma que lembra ____.',
+    ],
+    dance: [
+      'Como você dançaria essa linha?',
+      'Mostre os braços e diminua a velocidade. Trace uma volta com o cotovelo e outra com o pulso. Invente um final dramático para a caneta.',
+      'O último gesto deve lembrar ____.',
+    ],
+    sky: [
+      'Onde está a constelação no seu desenho?',
+      'Pause uma curva que cruza a si mesma. Marque cinco cruzamentos no papel, esconda a curva e ligue os pontos do seu jeito. Que história deu nome à constelação?',
+      'Minha constelação recebeu o nome de ____.',
+    ],
+  },
   eyebrow: 'GEOMETRIA',
   name: 'Pintar com movimento',
   tagline: 'Dois braços que giram e uma caneta desenham flores, estrelas e tramas.',

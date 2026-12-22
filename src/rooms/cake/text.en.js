@@ -1,5 +1,37 @@
 /* Everyone gets the biggest slice · visitor-facing words (English). */
 Wonderlattice.defineText('cake', 'en', {
+  invitations: {
+    snack: [
+      'Invent a snack worth negotiating over',
+      'Draw a long snack with three fillings. Invent three people who each love a different part. Mark two cuts and give everyone a piece.',
+      'The piece I would fight politely to keep has ____.',
+    ],
+    handoff: [
+      'You’re the cake diplomat',
+      'Choose Equal pieces. Tap a piece to pass it on. Choose a new arrangement and make a case for it in one sentence.',
+      'If someone objects, my peace offering will be ____.',
+    ],
+    tastes: [
+      'Borrow someone else’s taste buds',
+      'Move How different their tastes are, then choose Find a fair cut. Design a tiny menu for whoever took the shortest piece.',
+      'The tiniest dessert on my menu tastes like ____.',
+    ],
+    drama: [
+      'A very polite cake scandal',
+      'Choose More than half each. Slide a knife until someone envies a neighbor. Narrate the moment like a cooking show host.',
+      'To rescue the party, I would immediately ____.',
+    ],
+    method: [
+      'What would the referee say?',
+      'Choose Show me a method. Before pressing Next step, make up a line of dialogue for one of the three friends.',
+      'Just before the next cut, someone whispers “____.”',
+    ],
+    treaty: [
+      'Three forks walk into a peace meeting',
+      'Before sharing a real or imagined snack, let everyone name a favorite part. Playing alone, speak for your morning, afternoon, and midnight selves.',
+      'I would happily trade the biggest piece for ____.',
+    ],
+  },
   eyebrow: 'FAIR DIVISION',
   name: 'Everyone gets the biggest slice',
   tagline: 'One cake, three tastes. Cut it right and each person thinks they got more than half.',

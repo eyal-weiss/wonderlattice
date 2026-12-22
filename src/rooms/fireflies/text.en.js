@@ -1,5 +1,37 @@
 /* Fireflies that fall into step · visitor-facing words (English). */
 Wonderlattice.defineText('fireflies', 'en', {
+  invitations: {
+    rebel: [
+      'The meadow found a beat. Are you joining?',
+      'Choose Just past the edge, then Scatter their rhythms. Tap your own beat. As the meadow changes, decide when to join in.',
+      'I’ll change my beat when ____.',
+    ],
+    straggler: [
+      'Someone is late to the glow party',
+      'With Show everyone’s rhythm on, follow one dot around the circle. Give that firefly a name and a wonderful excuse for being late.',
+      'My firefly is late because it stopped to ____.',
+    ],
+    travel: [
+      'A postcard from a jet-lagged firefly',
+      'Choose Day and night, then Fly eight time zones. Write a postcard from a sleepy firefly trying to adjust to its new day.',
+      'After landing, my firefly absolutely refuses to ____.',
+    ],
+    gathering: [
+      'Find your ideal amount of togetherness',
+      'Move How much they notice each other and pause where the meadow looks like your kind of party. Perfect agreement is entirely optional.',
+      'My perfect gathering leaves enough room to ____.',
+    ],
+    applause: [
+      "Start the world's quietest applause club",
+      'Pat your knees gently beside a friend and see if your rhythms drift together. Playing solo, let one hand lead and the other gradually catch up.',
+      'Our quiet club gives a standing ovation to ____.',
+    ],
+    borrow: [
+      'Borrow a rhythm for a song',
+      'Find two repeating sounds nearby. Copy one rhythm by tapping. Weave in the other with your free hand, or imagine the sound.',
+      'I’d bring the second rhythm in when ____.',
+    ],
+  },
   eyebrow: 'SYNCHRONY',
   name: 'Fireflies that fall into step',
   tagline: 'Each keeps its own time, until they start noticing each other.',

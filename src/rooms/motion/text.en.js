@@ -4,6 +4,38 @@
  * and "why.*"), so they are translated through the 'page' scope instead.
  */
 Wonderlattice.defineText('motion', 'en', {
+  invitations: {
+    emblem: [
+      'What would your name look like as a flower?',
+      'Start with Wildflower. Set Inner rotation to −3, then −4. Count the petals. Try for one petal per letter of a nickname. Adjust Pen reach to give the flower character.',
+      'My flower should feel ____.',
+    ],
+    wallpaper: [
+      'Wallpaper for a place you dreamed of',
+      'Frame a tiny patch of your drawing with your fingers. Imagine that patch repeating across a wall. Where would you want to wake up to it?',
+      'The wallpaper is for ____.',
+    ],
+    twins: [
+      'Can you draw twins with different personalities?',
+      'Keep the rotation fixed. Give one twin a short pen reach and the other a long one. Name them before you show them to someone.',
+      'One twin is unusually ____.',
+    ],
+    minute: [
+      'Catch a shape before it disappears.',
+      'Set Inner rotation to −3 and finish the drawing. Try −3.1 and pause when you spot a shape you like. Trace its outline in the air.',
+      'I caught a shape like ____.',
+    ],
+    dance: [
+      'Could two hands dance this line?',
+      'Show the arms and slow them down. Trace one turn with your elbow and let your wrist do the other. Invent a dramatic ending for the pen.',
+      'The last gesture should feel like ____.',
+    ],
+    sky: [
+      'Where is the constellation in your drawing?',
+      'Pause a curve with crossings. Mark five crossings on paper, hide the curve and join the dots your own way. What story gave this constellation its name?',
+      'My constellation is named after ____.',
+    ],
+  },
   eyebrow: 'GEOMETRY',
   name: 'Paint with motion',
   tagline: 'Two turning arms and a pen draw flowers, stars, and weaves.',

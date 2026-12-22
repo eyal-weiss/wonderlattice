@@ -1,5 +1,37 @@
 /* A tile that fills the world · visitor-facing words (English). */
 Wonderlattice.defineText('tiles', 'en', {
+  invitations: {
+    crowd: [
+      'What does the whole crowd know?',
+      'Make sure “Give it an eye” is on. Drag one dot on the outlined tile until everyone looks suspicious.',
+      'They all saw me ____.',
+    ],
+    job: [
+      'Your new creature has applied for a job',
+      'Choose Invent a creature. Give it a job that only someone with that outline could do.',
+      'I would hire this creature to ____.',
+    ],
+    move: [
+      'Same wiggles, different neighbors',
+      'Choose Fish and drag one dot. Switch to Squares that turn. Where could two neighbors shake hands?',
+      'My neighbors greet each other by ____.',
+    ],
+    party: [
+      'The chicks need something to wear tonight',
+      'Choose Chicks, then try Garden, Sea, Dusk, and Sweets. Dress the crowd for an imaginary event and announce the dress code.',
+      'I am taking this stylish flock to ____.',
+    ],
+    floor: [
+      'Something is hiding under your feet',
+      'Find a repeating pattern on a floor, wall, or piece of fabric. Trace one repeat with your finger and imagine the creature living inside.',
+      'The creature only comes out when someone ____.',
+    ],
+    duet: [
+      'Can one line belong to two faces?',
+      'Draw one wiggly line. Make a face on each side, sharing the line as a nose. Give them different expressions.',
+      'They disagree about ____.',
+    ],
+  },
   eyebrow: 'TILING',
   name: 'A tile that fills the world',
   tagline: 'Bend one edge of a tile, its partner bends to match, and the pattern still covers everything.',

@@ -1,4 +1,36 @@
 Wonderlattice.defineText('tiles', 'fr', {
+  invitations: {
+    crowd: [
+      'Que sait donc toute cette foule ?',
+      'Vérifiez que « Lui donner un œil » est activé. Faites glisser un point du carreau entouré jusqu’à ce que tout le monde prenne un air louche.',
+      'Toute la bande a vu le moment où j’ai ____.',
+    ],
+    job: [
+      'Votre nouvelle créature postule à un emploi',
+      'Choisissez « Inventer une créature ». Trouvez-lui un métier que seul un être avec cette silhouette pourrait faire.',
+      'J’embaucherais cette créature pour ____.',
+    ],
+    move: [
+      'Mêmes tortillons, nouveaux voisins',
+      'Choisissez « Poissons » et faites glisser un point. Passez à « Des carrés qui tournent ». Où deux voisins pourraient-ils se serrer la main ?',
+      'Mes voisins se saluent en ____.',
+    ],
+    party: [
+      'Les poussins n’ont rien à se mettre ce soir',
+      'Choisissez « Poussins », puis essayez « Jardin », « Mer », « Crépuscule » et « Bonbons ». Habillez la troupe pour une fête imaginaire et annoncez la tenue exigée.',
+      'J’emmène cette élégante volée à ____.',
+    ],
+    floor: [
+      'Quelque chose se cache sous vos pieds',
+      'Trouvez un motif répété sur un sol, un mur ou un tissu. Suivez du doigt un seul exemplaire et imaginez la créature qui vit à l’intérieur.',
+      'La créature ne sort que quand quelqu’un ____.',
+    ],
+    duet: [
+      'Un seul trait pour deux visages, possible ?',
+      'Tracez une ligne qui ondule. Dessinez un visage de chaque côté, avec cette ligne comme nez commun. Donnez-leur des expressions différentes.',
+      'Leur grand désaccord porte sur ____.',
+    ],
+  },
   eyebrow: 'PAVAGE',
   name: 'Un carreau qui remplit le monde',
   tagline: 'Courbez un côté d’un carreau, son partenaire se courbe pareil, et le motif couvre toujours tout.',

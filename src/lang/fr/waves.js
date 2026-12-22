@@ -1,4 +1,36 @@
 Wonderlattice.defineText('waves', 'fr', {
+  invitations: {
+    signature: [
+      'Signez sans faire le moindre bruit',
+      'Laissez le son coupé et choisissez « Portrait en cercle ». Réglez « Second son » et « Phase de départ » jusqu’à ce que la boucle ressemble à votre autographe.',
+      'Je garderais cette signature pour ____.',
+    ],
+    wobble: [
+      'Empruntez un balancement pour votre prochaine entrée',
+      'Choisissez « Presque juste » et « Additionner les ondes ». Pendant que l’onde combinée enfle et retombe, inventez une démarche assortie. Le son est facultatif.',
+      'Je ferais cette entrée en arrivant à ____.',
+    ],
+    hush: [
+      'Quelle dose de calme vous faut-il aujourd’hui ?',
+      'Choisissez « Le son du silence » et « Additionner les ondes ». Déplacez lentement « Phase de départ ». Arrêtez-vous quand l’onde a l’air aussi calme que vous.',
+      'Je veux préserver un moment de calme pour ____.',
+    ],
+    roommates: [
+      'Ces deux ondes font une coloc infernale',
+      'Choisissez « Une quinte juste » et « Additionner les ondes ». Donnez une voix à chaque onde et inventez leur dispute. Jouez les deux rôles ou partagez-les avec un ami.',
+      'Elles font enfin la paix en acceptant de ____.',
+    ],
+    mood: [
+      'Quel son aurait votre après-midi ?',
+      'Déplacez « Second son » jusqu’à ce que l’image colle à votre humeur. Restez en silence, ou réglez « Volume » tout bas et appuyez sur « Activer le son » pour entendre votre création.',
+      'Mon après-midi a besoin d’un peu plus de ____.',
+    ],
+    hum: [
+      'Vos deux mains ont monté un groupe',
+      'Balancez les deux mains presque à la même allure, en les laissant se décaler puis se retrouver. Ajoutez un petit fredonnement seulement si le cœur vous en dit.',
+      'Notre groupe donne son premier concert dans ____.',
+    ],
+  },
   eyebrow: 'ONDES · SON',
   name: 'Entendre la forme',
   tagline: 'Deux sons se combinent en battements, en silence et en un portrait qui boucle.',

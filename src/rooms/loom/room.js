@@ -294,6 +294,22 @@
       weftColours: [0, L.colourOrders.length - 1, 'integer'],
       palette: [0, PALETTES.length - 1, 'integer'],
     },
+    awayIdeas: ['paper', 'signal'],
+    invitationStart: (s) => {
+      const pedals = [0, 1, 2, 3].map((p) => {
+        const bits = [0, 1, 2, 3].map((h) => Number(L.lifts(s.tieup, p, h))).join('');
+        return t.treadleLabel(p + 1) + ' ' + bits;
+      });
+      return [
+        t.palettes[s.palette],
+        t.threading + ' ' + t.orders[s.threading],
+        t.treadling + ' ' + t.orders[s.treadling],
+        t.warpColours + ' ' + t.colourOrders[s.warpColours],
+        t.weftColours + ' ' + t.colourOrders[s.weftColours],
+        t.tieup,
+        ...pedals,
+      ].join('\n');
+    },
     defaultPreset: 1,
     presets,
 

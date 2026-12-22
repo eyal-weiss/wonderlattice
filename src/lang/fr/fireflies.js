@@ -1,4 +1,36 @@
 Wonderlattice.defineText('fireflies', 'fr', {
+  invitations: {
+    rebel: [
+      'La prairie a trouvé le rythme. Vous suivez ?',
+      'Choisissez « Juste après le seuil », puis « Brouiller leurs rythmes ». Tapez votre propre cadence. Pendant que la prairie change, décidez à quel moment vous joindre à elle.',
+      'Je changerai de cadence quand ____.',
+    ],
+    straggler: [
+      'Il y a une retardataire à la fête phosphorescente',
+      'Avec « Montrer le rythme de toutes » activé, suivez un point autour du cercle. Donnez à cette luciole un nom et une excuse fabuleuse pour son retard.',
+      'Ma luciole est en retard parce qu’elle s’est arrêtée pour ____.',
+    ],
+    travel: [
+      'Carte postale d’une luciole en plein décalage horaire',
+      'Choisissez « Le jour et la nuit », puis « Traverser huit fuseaux horaires ». Écrivez la carte postale d’une luciole ensommeillée qui tente de s’adapter à sa nouvelle journée.',
+      'Depuis l’atterrissage, ma luciole refuse catégoriquement de ____.',
+    ],
+    gathering: [
+      'Trouvez votre dose idéale de convivialité',
+      'Déplacez « À quel point elles se remarquent » et arrêtez-vous quand la prairie ressemble à une fête comme vous les aimez. L’accord parfait est tout à fait facultatif.',
+      'Ma réunion idéale laisse assez de place pour ____.',
+    ],
+    applause: [
+      'Fondez le club d’applaudissements le plus discret du monde',
+      'Tapotez doucement vos genoux à côté d’un ami et voyez si vos rythmes se rapprochent. En solo, laissez une main mener et l’autre la rattraper peu à peu.',
+      'Notre club tout en douceur fait une ovation debout à ____.',
+    ],
+    borrow: [
+      'Empruntez un rythme pour une chanson',
+      'Repérez deux sons qui se répètent près de vous. Reproduisez l’un des rythmes en tapotant. Mêlez-y l’autre avec votre main libre, ou imaginez le son.',
+      'Je ferais entrer le second rythme quand ____.',
+    ],
+  },
   eyebrow: 'SYNCHRONIE',
   name: 'Des lucioles qui se synchronisent',
   tagline: 'Chacune à son rythme, jusqu’à ce qu’elles commencent à se remarquer.',

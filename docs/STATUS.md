@@ -16,6 +16,14 @@ This file is a changelog of the site, newest first. How the code fits together i
 - **Room ideas:** issues labelled `room idea`, indexed in #19; the ones labelled `ready to build` are approved.
 - Text drawn inside the pictures doesn't grow with the Display setting; the browser's zoom enlarges everything.
 
+## Unreleased
+
+- **Something to make** offers six creative invitations each in 12 rooms in all six languages. The second set
+  covers tiles, cake, waves, paper folding, fireflies and arches. Try a new idea, bring the instructions
+  to the drawing, or keep an idea in My trail.
+  The optional prompt editor shows current settings separately. Edits stay in the room for the visit and are
+  left out of shared links and saved ideas. The site makes no requests to an AI service.
+
 ## 2026-12-18
 
 - **The straight road that looks bent** joins the map in all six languages. Two planes race from New York to Tokyo

@@ -1,5 +1,37 @@
 /* Ritmos de Euclides · palavras para o visitante (pt). */
 Wonderlattice.defineText('rhythm', 'pt', {
+  invitations: {
+    knock: [
+      'Que batida secreta sua porta reconheceria?',
+      'Acompanhe três batidas em oito passos. Dê um som diferente a uma batida. Agora bata de volta como se fosse a porta.',
+      'A porta responde com ____.',
+    ],
+    duet: [
+      'Duas mãos, um único encontro.',
+      'Crie dois anéis de oito passos com três e cinco batidas. Comece os dois em 0. Mude o início do anel de cinco batidas para 4. Dê um som especial à única batida que os dois têm em comum.',
+      'Quando minhas mãos se encontram, eu ____.',
+    ],
+    verse: [
+      'As pausas podem escrever um poema?',
+      'Escolha um ritmo com pausas longas e curtas. Diga uma sílaba por batida. Escreva um verso que deixe a melhor palavra no ar durante o silêncio mais longo.',
+      'A palavra antes do silêncio é ____.',
+    ],
+    walk: [
+      'Que criatura anda assim?',
+      'Distribua cinco batidas por doze passos. Caminhe com dois dedos pela mesa no ritmo das batidas. Mude o passo inicial e invente por que sua criatura hesita.',
+      'Minha criatura procura ____.',
+    ],
+    fabric: [
+      'Teça um ritmo num cachecol.',
+      'Crie um ritmo de quatro passos. Desenhe quatro quadrados e pinte as batidas. Repita a fileira embaixo, deslocando um quadrado para o lado e levando o que sobrar para a outra ponta. Quando você vai inverter o sentido?',
+      'A estampa muda de sentido quando ____.',
+    ],
+    echo: [
+      'Um ritmo pode responder à própria pergunta?',
+      'Use os mesmos passos e batidas em dois anéis. Mova o início do segundo até ouvir uma resposta. Cante uma palavra diferente para cada voz.',
+      'A voz que responde canta ____.',
+    ],
+  },
   eyebrow: 'RITMOS EUCLIDIANOS',
   name: 'Ritmos de Euclides',
   tagline:

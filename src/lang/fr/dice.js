@@ -1,4 +1,36 @@
 Wonderlattice.defineText('dice', 'fr', {
+  invitations: {
+    fair: [
+      'Qu’est-ce qui vous donnerait envie de choisir en premier ?',
+      'Choisissez un dé du jeu de trois et regardez quel adversaire la salle lui oppose. Donnez un avantage à la personne qui choisit en premier et imaginez comment l’autre pourrait le contourner.',
+      'Qui choisit en premier peut ____.',
+    ],
+    cards: [
+      'Pouvez-vous jouer sans lancer les dés ?',
+      'Copiez les six faces de chaque dé sur six petits papiers. Piochez dans deux tas sans remettre les papiers. Quand changeriez-vous de tas si vous le pouviez ?',
+      'Je ne peux changer de tas que si ____.',
+    ],
+    league: [
+      'Qui gagne un tournoi où chacun a un rival ?',
+      'Dessinez un tournoi à trois dés dont un passe directement en finale. Jouez deux fois en accordant ce privilège à des dés différents. Imaginez un tournoi plus équitable.',
+      'Un dé va en finale si ____.',
+    ],
+    repair: [
+      'Une seule nouvelle face peut-elle briser le cercle ?',
+      'Recopiez les trois dés. Changez un nombre sur un dé et tracez les nouvelles flèches. En cas de doute, dessinez les 36 paires possibles.',
+      'Ma nouvelle face indique ____.',
+    ],
+    reversal: [
+      'Un tour de magie en deux couleurs',
+      'Choisissez les dés de Grime et deux couleurs différentes. Décochez « Lancer deux de chaque et additionner » si nécessaire. Suivez la flèche. Que fera-t-elle quand vous cocherez la case ? Préparez votre effet de surprise.',
+      'Je révélerai le secret quand ____.',
+    ],
+    menu: [
+      'Trois convives, aucun plat vainqueur',
+      'Regardez les flèches du jeu de trois dés. Remplacez les dés par des plats. Inventez trois convives qui mettent chacun un plat différent en tête. Comment classeraient-ils les autres pour que chaque plat en batte un autre par deux voix contre une ?',
+      'Les trois plats sont ____.',
+    ],
+  },
   eyebrow: 'DÉNOMBREMENT',
   name: 'Les dés qui se battent entre eux',
   tagline: 'Choisissez n’importe quel dé. Il y en a toujours un qui le bat.',

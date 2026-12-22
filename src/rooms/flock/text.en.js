@@ -1,5 +1,45 @@
 /* A mind of many · visitor-facing words (English). */
 Wonderlattice.defineText('flock', 'en', {
+  invitations: {
+    orchestra: [
+      'What would a flock sound like if each bird played a note?',
+      'Show one neighborhood and follow the bird inside the circle. Hum a note for it. What makes your note change?',
+      'My note changes when ____.',
+    ],
+    memory: [
+      'How long does a turn last?',
+      'With light trails on, watch one bend. Trace the bend in the air, then keep turning after the bird straightens out.',
+      'I let go of the turn when ____.',
+    ],
+    harbor: [
+      'Can you guide a flock into an imaginary harbor?',
+      'Pick a patch of sky. Give yourself just three touches to gather birds there. Now design a trickier harbor for someone else.',
+      'The harbor is shaped like ____.',
+    ],
+    fourth: [
+      'Give the birds one new rule.',
+      'Choose Repel and drag through the flock. Imagine a rule that helps two separated birds find each other again. What signal could one bird send to the other?',
+      'When I lose sight of you, I ____.',
+    ],
+    chorus: [
+      'Can a group change direction without a conductor?',
+      'Sit in a circle with friends. Each person slowly turns a finger to match a neighbor. Invent a secret signal that could send a wave around the circle.',
+      'Our secret signal is ____.',
+    ],
+    weather: [
+      'How would you bottle a thunderstorm in a flock?',
+      'Make a restless sky with the three sliders. Choose “Keep this moment,” then change one slider to bring back the calm. Which sky would you keep on your wall?',
+      'The sky changes when ____.',
+    ],
+  },
+  tryHere: 'Try it with the flock ↑',
+  birdCount: '{n} birds',
+  invitationPrompts: {
+    orchestra: [
+      'I’m making music from a moving flock in Wonderlattice. Each bird follows nearby birds. I want to invent a sound for the bird inside the circle.',
+      'If I left the line blank, ask me what the bird could do to change the sound and wait. Otherwise, help me try my rule with my voice or by tapping. Give me one change to test and let me decide which version I like.',
+    ],
+  },
   eyebrow: 'EMERGENCE',
   name: 'A mind of many',
   tagline: 'No leader, just neighbours: guide a flock into motion.',

@@ -1,5 +1,37 @@
 /* Pendure, vire, construa · palavras para o visitante (pt). */
 Wonderlattice.defineText('arch', 'pt', {
+  invitations: {
+    doorway: [
+      'Tem visita esperando. Desenhe uma porta para ela.',
+      'Escolha “O seu próprio” em “O arco ao lado”. Arraste os pontos até a visita caber. Tente mudar a espessura das pedras para a porta continuar em pé.',
+      'A visita que vou deixar passar é ____.',
+    ],
+    smile: [
+      'De corrente caidinha a entrada triunfal',
+      'Mova um pino ou mude o “Comprimento da corrente”. Se a corrente estiver pendurada, aperte “Virar”. Dê um nome à nova entrada.',
+      'Essa entrada daria direto no meu ____.',
+    ],
+    bridge: [
+      'Grande inauguração para viajantes extremamente pequenos',
+      'Escolha “Uma estrada para carregar”. Ajuste o “Comprimento da corrente” e narre a primeira travessia da sua ponte do ponto de vista de uma formiga.',
+      'A primeira travessia grátis vai para ____.',
+    ],
+    castle: [
+      'Pedras parrudas ou encrenca elegante?',
+      'Escolha “Semicírculo” e varie a “Espessura das pedras”. Rabisque o arco que você poria num castelo, mesmo que ele desabe.',
+      'No meu castelo, melhor arriscar ____ do que não ter graça.',
+    ],
+    string: [
+      'Um barbante sonolento sonha em virar arquitetura',
+      'Deixe um barbante pender frouxo entre as mãos. Largue o barbante e desenhe de memória a curva de cabeça para baixo. Acrescente alguém bem pequeno morando ali e uma porta de entrada.',
+      'Quem mora na minha casinha sempre deixa ____ perto da porta.',
+    ],
+    password: [
+      'O que mantém uma entrada em pé?',
+      'Encoste as pontas dos dedos, formando um arco. Aperte de leve. Abra o arco devagar e escolha um formato para a entrada de um clube secreto.',
+      'A única senha aceita aqui é ____.',
+    ],
+  },
   eyebrow: 'CORRENTES E ARCOS',
   name: 'Pendure, vire, construa',
   tagline:

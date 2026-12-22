@@ -1,4 +1,36 @@
 Wonderlattice.defineText('loom', 'pt', {
+  invitations: {
+    signature: [
+      'Esconda sua marca no tecido.',
+      'Faça uma marquinha na grade de quatro por quatro. Pode ser um canto, um zigue-zague ou até um ponto. Mude a ordem dos fios até precisar de uma pista para encontrar a marca.',
+      'Minha pista é ____.',
+    ],
+    score: [
+      'Toque uma coluna do seu cachecol.',
+      'Leia a primeira coluna de cima para baixo. Dê uma batida para cada quadrado aceso e faça uma pausa para cada quadrado escuro. Mude um quadrado por vez até o ritmo soar como uma pergunta.',
+      'Minha resposta tem som de ____.',
+    ],
+    pair: [
+      'O que faz de dois cachecóis diferentes um par?',
+      'Escolha alguém para presentear. Salve um tecido para essa pessoa e mude só dois quadrados para criar o seu. Que detalhe os dois precisam ter em comum?',
+      'Os dois cachecóis precisam ter ____.',
+    ],
+    mistake: [
+      'Desenhe um bolso para uma jaqueta jeans',
+      'Escolha “Sarja”. Mude “Ordem dos pedais” para “Em ponta”. Ache um ponto em que a diagonal muda de direção e decida onde essa virada deve aparecer no bolso.',
+      'No meu bolso, a listra vira em ____.',
+    ],
+    paper: [
+      'Dá para tecer um pôr do sol de bolso?',
+      'Escolha papéis de duas cores. Entrelace quatro tiras com outras quatro seguindo uma linha da grade por tira. Decida onde vai aparecer o último raio de sol.',
+      'As duas cores do meu pôr do sol são ____.',
+    ],
+    signal: [
+      'Uma estampa pode levar uma mensagem secreta?',
+      'Cada coluna de quatro quadrados vale uma letra. Invente um alfabeto para uma mensagem de quatro letras. Entregue a alguém a chave e a grade.',
+      'Minha mensagem de quatro letras é ____.',
+    ],
+  },
   eyebrow: 'TECELAGEM',
   name: 'O tear matemático',
   tagline: 'Troque um quadradinho numa grade de sim e não, e o tecido inteiro muda.',

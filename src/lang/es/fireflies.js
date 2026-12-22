@@ -1,4 +1,36 @@
 Wonderlattice.defineText('fireflies', 'es', {
+  invitations: {
+    rebel: [
+      'El prado ya tiene compás. ¿Te unes?',
+      'Elige «Justo pasado el umbral» y luego «Desordenar sus ritmos». Marca tu propio compás con golpecitos. Mientras el prado cambia, decide cuándo sumarte.',
+      'Cambiaré de compás cuando ____.',
+    ],
+    straggler: [
+      'Alguien llega tarde a la fiesta del brillo',
+      'Con «Mostrar el ritmo de todas» activado, sigue un punto por el círculo. Ponle a esa luciérnaga un nombre y una excusa maravillosa para su retraso.',
+      'Mi luciérnaga llega tarde porque paró a ____.',
+    ],
+    travel: [
+      'Postal de una luciérnaga con jet lag',
+      'Elige «Día y noche» y luego «Volar ocho husos horarios». Escribe la postal de una luciérnaga soñolienta que intenta adaptarse a su nuevo día.',
+      'Tras aterrizar, mi luciérnaga se niega en redondo a ____.',
+    ],
+    gathering: [
+      'Encuentra tu dosis ideal de compañía',
+      'Mueve «Cuánto se fijan unas en otras» y detente donde el prado parezca una fiesta a tu gusto. La sintonía perfecta es totalmente opcional.',
+      'Mi reunión perfecta deja espacio suficiente para ____.',
+    ],
+    applause: [
+      'Funda el club de aplausos más silencioso del mundo',
+      'Date palmaditas suaves en las rodillas junto a alguien y mira si los dos ritmos se van acercando. Si juegas por tu cuenta, deja que una mano guíe y la otra la alcance poco a poco.',
+      'Nuestro silencioso club ovaciona en pie a ____.',
+    ],
+    borrow: [
+      'Toma prestado un ritmo para una canción',
+      'Busca cerca dos sonidos que se repitan. Copia uno de los ritmos dando golpecitos. Entreteje el otro con la mano libre o imagina su sonido.',
+      'Haría entrar el segundo ritmo cuando ____.',
+    ],
+  },
   eyebrow: 'SINCRONÍA',
   name: 'Luciérnagas que se sincronizan',
   tagline: 'Cada una lleva su propio ritmo, hasta que empiezan a fijarse unas en otras.',

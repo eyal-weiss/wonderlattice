@@ -1,4 +1,36 @@
 Wonderlattice.defineText('dice', 'pt', {
+  invitations: {
+    fair: [
+      'O que faria você querer escolher primeiro?',
+      'Escolha um dado do conjunto de três e veja qual rival a sala escolhe. Dê uma vantagem a quem escolhe primeiro e invente um jeito de a outra pessoa contornar essa vantagem.',
+      'Quem escolhe primeiro pode ____.',
+    ],
+    cards: [
+      'Dá para jogar sem rolar os dados?',
+      'Copie as seis faces de cada dado em seis papéis. Sorteie um papel de cada uma de duas pilhas sem devolver. Quando você trocaria de pilha se pudesse?',
+      'Só posso trocar de pilha quando ____.',
+    ],
+    league: [
+      'Quem ganha um torneio em que todo mundo tem rival?',
+      'Monte uma chave com três dados e passe um direto para a final. Jogue duas vezes dando essa vaga a dados diferentes. Crie uma chave mais justa.',
+      'Um dado vai para a final se ____.',
+    ],
+    repair: [
+      'Uma face nova pode quebrar o círculo?',
+      'Copie os três dados. Mude um número em um dado e desenhe as novas setas. Se ficar na dúvida, desenhe os 36 pares possíveis.',
+      'Minha nova face mostra ____.',
+    ],
+    reversal: [
+      'Um truque de mágica com duas cores',
+      'Escolha os dados de Grime e duas cores diferentes. Desmarque “Lançar dois de cada e somar” se estiver marcado. Siga a seta. O que vai acontecer com ela quando você marcar a opção? Planeje a revelação.',
+      'Vou revelar o segredo quando ____.',
+    ],
+    menu: [
+      'Três pessoas à mesa, nenhum prato vencedor',
+      'Veja as setas do conjunto de três dados. Troque os dados por pratos. Invente três pessoas que ponham pratos diferentes em primeiro lugar. Como elas ordenariam os outros para que cada prato ganhe de outro por dois votos a um?',
+      'Os três pratos são ____.',
+    ],
+  },
   eyebrow: 'CONTAGEM',
   name: 'Os dados que vencem uns aos outros',
   tagline: 'Escolha qualquer dado. Sempre existe um que o vence.',

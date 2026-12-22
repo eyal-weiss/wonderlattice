@@ -1,5 +1,37 @@
 /* Words · The dice that beat each other (English). Every visitor-facing string for the dice room. */
 Wonderlattice.defineText('dice', 'en', {
+  invitations: {
+    fair: [
+      'What would make you volunteer to pick first?',
+      'Choose a die in the three-dice set. See which rival the room picks. Give the first player one privilege, then invent a way the other player might get around it.',
+      'The first player gets to ____.',
+    ],
+    cards: [
+      'Can you play these dice without rolling anything?',
+      'Copy each die’s six faces onto six slips. Draw from two piles and leave the slips out. Decide when you’d switch piles if you could.',
+      'I can switch piles only when ____.',
+    ],
+    league: [
+      'Who wins a tournament where everyone has a rival?',
+      'Use the three dice and draw a bracket with one die going straight to the final. Play it twice with different finalists getting that pass. Design a fairer bracket.',
+      'A die earns a place in the final by ____.',
+    ],
+    repair: [
+      'Can one new face break the circle?',
+      'Copy the three dice. Change a single number on one die and sketch the new arrows. Check a close call by drawing all 36 possible pairs.',
+      'My new face shows ____.',
+    ],
+    reversal: [
+      'A magic trick with two colors',
+      'Choose Grime’s dice and pick two different colors. Turn off “Roll two of each and add them” if it’s on. Follow the arrow. Predict what it will do when you switch it on. Plan your reveal.',
+      'I’ll give away the secret when ____.',
+    ],
+    menu: [
+      'Three diners, no winning dish',
+      'Look at the arrows in the three-dice set. Replace the dice with dishes. Invent three diners who each put a different dish first. How would they rank the rest so that each dish beats one other dish by two votes to one?',
+      'The three dishes are ____.',
+    ],
+  },
   eyebrow: 'COUNTING',
   name: 'The dice that beat each other',
   tagline: 'Pick any die. There is always one that beats it.',

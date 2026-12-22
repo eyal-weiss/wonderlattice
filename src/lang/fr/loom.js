@@ -1,4 +1,36 @@
 Wonderlattice.defineText('loom', 'fr', {
+  invitations: {
+    signature: [
+      'Cachez votre marque dans le tissu.',
+      'Tracez un petit signe dans la grille de quatre cases sur quatre. Un angle, un zigzag ou même un point suffit. Changez l’ordre des fils jusqu’à avoir besoin d’un indice pour le retrouver.',
+      'Mon indice est ____.',
+    ],
+    score: [
+      'Jouez une colonne de votre écharpe.',
+      'Lisez la première colonne de haut en bas. Tapez pour une case éclairée et marquez un silence pour une case sombre. Changez une case à la fois jusqu’à ce que le rythme sonne comme une question.',
+      'Ma réponse fait le bruit de ____.',
+    ],
+    pair: [
+      'Qu’est-ce qui fait de deux écharpes différentes une paire ?',
+      'Pensez à quelqu’un et gardez un tissu pour cette personne. Changez deux cases seulement pour créer le vôtre. Quel détail les deux écharpes doivent-elles partager ?',
+      'Les deux écharpes doivent avoir ____.',
+    ],
+    mistake: [
+      'Dessinez une poche pour une veste en jean',
+      'Choisissez « Sergé ». Réglez « Ordre des pédales » sur « En pointe ». Repérez un virage de la diagonale et décidez où le placer sur votre poche.',
+      'Sur ma poche, la rayure tourne à ____.',
+    ],
+    paper: [
+      'Pouvez-vous tisser un coucher de soleil de poche ?',
+      'Prenez du papier de deux couleurs. Tissez quatre bandes à travers quatre autres, en suivant une rangée de la grille par bande. Où apparaîtra le dernier rayon de soleil ?',
+      'Mes deux couleurs du couchant sont ____.',
+    ],
+    signal: [
+      'Un motif peut-il porter un message secret ?',
+      'Chaque colonne de quatre cases représente une lettre. Inventez un alphabet pour un message de quatre lettres. Confiez la clé et la grille à quelqu’un.',
+      'Mon message de quatre lettres est ____.',
+    ],
+  },
   eyebrow: 'TISSAGE',
   name: 'Le métier à tisser mathématique',
   tagline: 'Changez une case d’une minuscule grille de oui et de non, et tout le tissu change.',

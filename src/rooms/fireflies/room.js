@@ -232,6 +232,9 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'flock' },
 
+    awayIdeas: ['applause', 'borrow'],
+    invitationStart: (s) =>
+      [t.coupling + ' ' + s.coupling, s.sun ? t.sun : '', s.circle ? t.circle : ''].filter(Boolean).join('\n'),
     defaults: { coupling: 0, sun: false, circle: true },
     ranges: { coupling: [0, 3] },
     defaultPreset: 0,

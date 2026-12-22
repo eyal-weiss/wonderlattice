@@ -405,3 +405,125 @@
   cursor: pointer;
   font-weight: 700;
 }
+
+/* A single invitation between the activity and the route onward. */
+#invitation {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  padding: clamp(16px, 3vw, 28px);
+  margin-top: 24px;
+  background: color-mix(in srgb, var(--accent) 11%, var(--panel));
+  border: 2px solid var(--edge);
+  border-inline-start: 8px solid var(--accent);
+  border-radius: 14px;
+}
+.focus-mode #invitation,
+#invitation[hidden] {
+  display: none;
+}
+#invitation .invite-body {
+  flex: 1 1 25rem;
+  min-width: 0;
+}
+#invite-question {
+  font: var(--display-weight) 1.375rem/1.25 var(--font-display);
+  margin: 6px 0 0;
+  text-wrap: balance;
+}
+.invite-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+}
+.invite-actions .button {
+  margin: 0;
+  white-space: normal;
+}
+#invite-previous:disabled {
+  visibility: hidden;
+}
+#invite-prompt {
+  display: block;
+  resize: vertical;
+  font: inherit;
+  width: 100%;
+  line-height: 1.5;
+  padding: 12px;
+  border: 1px solid var(--line-strong);
+  background: var(--panel-2);
+  color: var(--ink);
+  border-radius: 8px;
+}
+#invite-ai {
+  color: var(--em);
+  font-weight: 600;
+  font-size: 1rem;
+}
+#invitation:has(#invite-activity:not([hidden])) .invite-body,
+#invite-tools {
+  flex-basis: 100%;
+}
+#invite-tools {
+  min-width: 0;
+}
+#invite-activity {
+  max-width: 68ch;
+  line-height: 1.5;
+}
+#invite-choice {
+  font-weight: 600;
+  margin-bottom: 0;
+}
+#invite-tools .quiet {
+  color: var(--em);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#invite-details {
+  margin-top: 8px;
+}
+#invite-hint,
+#invite-settings,
+#invite-details label {
+  font-size: 0.9375rem;
+  color: var(--soft);
+  line-height: 1.45;
+}
+#invite-settings {
+  white-space: pre-line;
+  unicode-bidi: plaintext;
+  margin: 12px 0 0;
+  padding-inline-start: 12px;
+  border-inline-start: 3px solid var(--line-strong);
+}
+#invite-prompt {
+  margin-bottom: 12px;
+}
+#invite-guide {
+  flex: none;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  border-inline-start: 3px solid var(--accent);
+  background: var(--panel-2);
+  border-radius: 6px;
+  padding-inline-start: 12px;
+}
+#invite-reminder {
+  flex: 1;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  padding-block: 10px;
+  max-height: min(21svh, 10rem);
+  overflow: auto;
+}
+#invite-close {
+  min-width: 40px;
+  min-height: 40px;
+}
+.focus-mode #invite-guide {
+  display: none;
+}

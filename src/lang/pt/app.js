@@ -1,4 +1,24 @@
 Wonderlattice.defineText('app', 'pt', {
+  invitation: {
+    label: 'Uma ideia para criar',
+    explore: 'Veja como começar',
+    another: 'Outra ideia',
+    previous: 'Anterior',
+    try: 'Experimentar na sala ↑',
+    ai: 'Preparar um pedido para a IA',
+    hint: 'Edite o texto e copie para a ferramenta de IA que preferir. Suas mudanças duram só esta visita. Elas ficam fora da ideia salva e do link.',
+    copy: 'Copiar pedido',
+    keep: 'Guardar esta ideia',
+    share: 'Copiar link da ideia',
+    close: 'Ocultar passos',
+    copied: 'Copiado.',
+    prompt:
+      'Se deixei a lacuna em branco, pergunte sobre essa escolha e espere minha resposta. Se já respondi, me ajude a testar minha ideia com o que tenho à mão. Sugira uma mudança para testar e deixe que eu escolha entre as duas versões. Se incluí configurações, elas descrevem meu ponto de partida.',
+    hide: 'Ocultar instruções',
+    include: 'Incluir as configurações atuais',
+    settings: 'Minhas configurações atuais em “{room}”',
+    intro: 'Estou explorando “{room}” no Wonderlattice. Quero experimentar esta ideia.',
+  },
   threads: {
     motion_waves: 'Veja rotações virarem ondas.',
     phases_voltage: 'Como a eletricidade é transportada?',

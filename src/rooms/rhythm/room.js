@@ -815,6 +815,13 @@
       startc: [0, MAX_STEPS - 1, 'integer'],
       speed: [1, 6],
     },
+    invitationStart: (s) =>
+      ['', 'b', 'c']
+        .slice(0, s.rings)
+        .map((k, i) =>
+          [t.ringNames[i], t.status(s['beats' + k], s['steps' + k]), t.start + ' ' + s['start' + k]].join(' · '),
+        )
+        .join('\n'),
     defaultPreset: 0,
     presets: t.presets.map((p, i) => ({ ...p, badge: ['3·8', '5·16', '7·12'][i], settings: PRESETS[i] })),
 
