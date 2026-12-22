@@ -1,5 +1,37 @@
 /* A forma escondida no acaso · palavras para o visitante (pt). */
 Wonderlattice.defineText('galton', 'pt', {
+  invitations: {
+    dunes: [
+      'Para onde o vento levou sua barraca?',
+      'Escolha “Bolinhas nos pinos”. Rabisque as dunas que as bolinhas formam. Mude “Chance de quicar para a direita” e desenhe as novas dunas por cima das antigas.',
+      'Eu armaria a barraca da expedição ____ antes da próxima rajada.',
+    ],
+    sled: [
+      'Esculpa um morro de trenó muito suspeito.',
+      'Abra “Um dado viciado” e arraste as barras até ficarem bem desiguais. Aumente “Lançamentos em cada média” e escolha o monte que você mais gostaria de descer de trenó.',
+      'Meu trenó está indo direto para ____.',
+    ],
+    spotlight: [
+      'O que vive além do facho de luz?',
+      'Escolha “Um farol teimoso”. Olhe perto da ponta da parede, onde a luz quase nunca bate. Rabisque o que o próximo clarão pode flagrar ali.',
+      'O facho de luz achou ____, e eu vou olhar mais de perto.',
+    ],
+    hunch: [
+      'Um alçapão no compartimento mais lotado',
+      'Escolha “Bolinhas nos pinos” e aperte “Despejar de novo”. Imagine um alçapão embaixo do monte mais alto. Desenhe o instante em que ele se abre.',
+      'A primeira bolinha a atravessar o chão descobre ____.',
+    ],
+    stroll: [
+      'Uma moeda coreografa uma dança de seis passos',
+      'Fique de pé num espaço livre ou faça dois dedos caminharem sobre uma mesa. Jogue uma moeda seis vezes. Deu cara, vá para a esquerda. Deu coroa, vá para a direita. Invente um final.',
+      'Meu grand finale é ____.',
+    ],
+    town: [
+      'Toque os pinos como um piano',
+      'Escolha “Bolinhas nos pinos”. Passe um dedo pelos compartimentos. Bata mais forte nos montes mais altos. Mude “Fileiras de pinos” e toque o novo ritmo.',
+      'Vou transformar a parte mais silenciosa em ____.',
+    ],
+  },
   concept: 'Tabuleiro de Galton',
   playQuestion: 'Por que os quiques ao acaso desenham um sino?',
   eyebrow: 'PROBABILIDADE',

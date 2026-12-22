@@ -1,4 +1,36 @@
 Wonderlattice.defineText('ribbon', 'pt', {
+  invitations: {
+    trail: [
+      'Uma trilha de migalhas sem fim',
+      'Escolha “Meia torção” e ative “Destacar as bordas”. Trace a borda no ar, parando sempre que sua viajante merecer um agrado.',
+      'Na curva mais surpreendente, minha viajante encontra ____.',
+    ],
+    scarf: [
+      'Cachecol fininho ou faixa gigante de desfile?',
+      'Escolha “Meia torção” e ajuste “Largura da fita”. Rabisque uma fantasia que use a torção para esconder uma cor até você se virar.',
+      'A cor escondida aparece quando eu ____.',
+    ],
+    hideout: [
+      'Onde você guardaria um segredinho?',
+      'Compare “Sem torção” com “Uma torção inteira”. Gire cada vista até achar um esconderijo. Desenhe um mapa do tesouro visto do outro lado.',
+      'Vou esconder ____ logo depois daquela curva.',
+    ],
+    slide: [
+      'Mudou o ângulo, abriu um parque aquático.',
+      'Use “Olhar mais de perto” e arraste a fita para girar. Ache uma vista que lembre um toboágua incrível e planeje seu passeio imaginário com a ponta do dedo.',
+      'No fim do meu toboágua tem ____.',
+    ],
+    dance: [
+      'Cada borda com seu próprio passo de dança',
+      'Escolha “Uma torção inteira” e ative “Destacar as bordas”. Deixe cada mão seguir uma borda numa dança lenta no ar.',
+      'Minha dança a duas mãos seria perfeita para ____.',
+    ],
+    souvenir: [
+      'Mande uma carta para o outro lado',
+      'Dê meia torção numa tira de papel e cole as pontas com fita adesiva. Desenhe uma trilha pelo meio até ela se encontrar consigo mesma. Coloque uma caixa de correio na metade do caminho.',
+      'A primeira carta nessa caixa de correio diz ____.',
+    ],
+  },
   concept: 'Faixa de Möbius',
   playQuestion: 'Quantos lados uma faixa de papel pode ter?',
   eyebrow: 'TOPOLOGIA · 3D',

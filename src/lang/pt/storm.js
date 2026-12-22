@@ -1,4 +1,36 @@
 Wonderlattice.defineText('storm', 'pt', {
+  invitations: {
+    postage: [
+      'Um selo sobrevive a uma tempestade?',
+      'Escolha “Limpar” e desenhe um selo minúsculo. Selecione “O truque de Hamming” e aperte “Enviar de novo”. Redesenhe um detalhe para deixar seu selo mais fácil de reconhecer.',
+      'A única coisa que meu selo precisa mesmo dizer é ____.',
+    ],
+    mood: [
+      'O clima está retocando seu sorriso.',
+      'Escolha “Sorriso” e “Sem proteção”. Aumente “Força da tempestade” aos poucos, de olho no momento em que o rosto que chega parece mudar de humor.',
+      'Essa nova expressão tem cara de quem vai ____.',
+    ],
+    alien: [
+      'Como um alienígena faria as malas para a viagem?',
+      'Escolha “Alienígena”. Troque “Sem proteção” por “Repetir três vezes”. Use a mudança em “Bits enviados” para rabiscar duas malas bem diferentes.',
+      'Eu mandaria bits extras numa boa para proteger ____.',
+    ],
+    detective: [
+      'Termine a imagem que a tempestade começou',
+      'Escolha “Um bit de paridade” e aperte “Enviar de novo”. Procure um trecho tracejado. Se não aparecer nenhum, aumente “Força da tempestade”. Rabisque um substituto surpreendente.',
+      'Dentro desse pedacinho vou esconder ____.',
+    ],
+    compass: [
+      'Deixe uma flecha avariada sugerir seu próximo passo.',
+      'Escolha “Limpar”, desenhe uma flecha e envie com “Sem proteção”. Veja para onde aponta a flecha que chegou, ou para onde parece apontar, e procure algo interessante naquela direção.',
+      'Minha bússola tempestuosa está me convidando a ____.',
+    ],
+    copies: [
+      'Três cópias guardam um padrão secreto',
+      'Desenhe três fileiras idênticas de pontos e traços. Mude uma marca. Entregue as fileiras a alguém para consertar, ou esconda um erro diferente em cada coluna.',
+      'A mensagem que eu guardaria em três vias é ____.',
+    ],
+  },
   eyebrow: 'CORREÇÃO DE ERROS',
   name: 'Uma imagem no meio da tempestade',
   tagline: 'Alguns bits extras bem pensados deixam uma imagem se consertar sozinha.',

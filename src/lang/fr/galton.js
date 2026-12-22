@@ -1,5 +1,37 @@
 /* La forme cachée dans le hasard · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('galton', 'fr', {
+  invitations: {
+    dunes: [
+      'Où le vent a-t-il poussé votre tente ?',
+      'Choisissez « Des billes sur des clous ». Dessinez les dunes que forment les billes. Changez « Chance de rebondir à droite » et tracez les nouvelles dunes par-dessus les anciennes.',
+      'Je planterais la tente de l’expédition ____ avant la prochaine rafale.',
+    ],
+    sled: [
+      'Sculptez une piste de luge très douteuse.',
+      'Ouvrez « Un dé pipé » et tirez ses barres pour lui donner une forme biscornue. Augmentez « Lancers par moyenne » et choisissez le tas que vous aimeriez le plus dévaler en luge.',
+      'Ma luge fonce droit vers ____.',
+    ],
+    spotlight: [
+      'Qu’est-ce qui se cache hors du faisceau ?',
+      'Choisissez « Un phare têtu ». Regardez vers le bout du mur, là où la lumière tombe rarement. Dessinez ce que le prochain éclat pourrait y surprendre.',
+      'Le faisceau a déniché ____, et je vais voir ça de plus près.',
+    ],
+    hunch: [
+      'Offrez une trappe à la case la plus remplie',
+      'Choisissez « Des billes sur des clous » et appuyez sur « Verser encore ». Imaginez une trappe sous le plus haut tas. Dessinez l’instant où elle s’ouvre.',
+      'La première bille à passer à travers le plancher découvre ____.',
+    ],
+    stroll: [
+      'Une pièce chorégraphie une danse en six pas',
+      'Mettez-vous dans un endroit dégagé ou faites marcher deux doigts sur une table. Jouez six fois à pile ou face. Allez à gauche pour face, à droite pour pile. Inventez un final.',
+      'Mon grand final, c’est ____.',
+    ],
+    town: [
+      'Jouez des clous comme d’un piano',
+      'Choisissez « Des billes sur des clous ». Promenez un doigt le long des cases. Tapez plus fort pour les tas les plus hauts. Changez « Rangées de clous » et jouez le nouveau rythme.',
+      'Je transformerai le passage le plus calme en ____.',
+    ],
+  },
   concept: 'Planche de Galton',
   playQuestion: 'Pourquoi des rebonds au hasard dessinent-ils une cloche ?',
   eyebrow: 'PROBABILITÉS',

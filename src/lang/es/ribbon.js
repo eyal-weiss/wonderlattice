@@ -1,4 +1,36 @@
 Wonderlattice.defineText('ribbon', 'es', {
+  invitations: {
+    trail: [
+      'Un rastro de migas sin final',
+      'Elige «Media torsión» y activa «Resaltar los bordes». Traza el borde en el aire y haz una pausa donde tu viajero merezca un premio.',
+      'En la curva más sorprendente, mi viajero encuentra ____.',
+    ],
+    scarf: [
+      '¿Bufanda flaquita o pancarta gigante de desfile?',
+      'Elige «Media torsión» y ajusta «Ancho de la cinta». Dibuja un disfraz que use la torsión para esconder un color hasta que te des la vuelta.',
+      'El color escondido aparece cuando yo ____.',
+    ],
+    hideout: [
+      '¿Dónde guardarías un secretito?',
+      'Compara «Sin torsión» con «Una torsión completa». Gira cada vista hasta encontrar un escondite. Dibuja un mapa del tesoro desde el otro lado.',
+      'Voy a esconder ____ justo detrás de esa curva.',
+    ],
+    slide: [
+      'Cambias el ángulo y abre un parque acuático.',
+      'Usa «Mirar de cerca» y arrastra la cinta. Busca una vista que parezca un tobogán maravilloso y recorre tu bajada imaginaria con la punta de un dedo.',
+      'Al final de mi tobogán hay ____.',
+    ],
+    dance: [
+      'Dale a cada borde su propio paso de baile',
+      'Elige «Una torsión completa» y activa «Resaltar los bordes». Deja que cada mano siga un borde en una danza lenta en el aire.',
+      'Mi baile a dos manos sería perfecto para ____.',
+    ],
+    souvenir: [
+      'Envía una carta al otro lado',
+      'Dale media vuelta a una tira de papel y pega los extremos con cinta adhesiva. Dibuja un sendero por el centro hasta que se encuentre consigo mismo. Añade un buzón a medio camino.',
+      'La primera carta de ese buzón dice ____.',
+    ],
+  },
   concept: 'Banda de Möbius',
   playQuestion: '¿Cuántas caras puede tener una tira de papel?',
   eyebrow: 'TOPOLOGÍA · 3D',

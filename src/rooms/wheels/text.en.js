@@ -1,5 +1,37 @@
 /* Square wheels, smooth ride · visitor-facing words (English). */
 Wonderlattice.defineText('wheels', 'en', {
+  invitations: {
+    cargo: [
+      'Special delivery. One extremely nervous soufflé.',
+      'Choose “Square wheels.” Watch the two cups of water. Sketch a package so delicate that only one of the carts could deliver it.',
+      'My cargo is ____, so this delivery absolutely needs its own road.',
+    ],
+    flower: [
+      'A flower wheel is paving the scenic route.',
+      'Choose “Your own wheel” and start from “Flower.” Drag one dot and watch the road reshape, then choose where your unusual route should lead.',
+      'This freshly paved road goes to ____.',
+    ],
+    breakfast: [
+      'An egg takes the scenic route',
+      'Choose “Your own wheel” and start from “Egg.” Trace the road with a finger. Sketch the pattern it would leave on a strip of toast.',
+      'I’ll fill the dips with ____.',
+    ],
+    rebel: [
+      'One rebellious dot changes the whole road',
+      'Choose “Your own wheel” and start from “Circle.” Drag one dot outward. Design a roadside sign for the bump you just made.',
+      'Beside that peculiar bump I’d put ____.',
+    ],
+    palm: [
+      'Play the road with your palm',
+      'Press “Another wheel” and trace its road in the air. Turn the curves into a hand dance or a tune. Try it again with another wheel.',
+      'I’ll mark the highest point by ____.',
+    ],
+    sock: [
+      'You are now the delivery cart',
+      'Balance a folded sock on the back of your hand. Make your elbow bob while keeping the parcel level. Invent a bumpier route home.',
+      'My wobbly sock parcel secretly contains ____.',
+    ],
+  },
   eyebrow: 'ROADS AND WHEELS',
   name: 'Square wheels, smooth ride',
   tagline:

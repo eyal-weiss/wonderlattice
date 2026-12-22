@@ -1,4 +1,36 @@
 Wonderlattice.defineText('storm', 'fr', {
+  invitations: {
+    postage: [
+      'Un timbre peut-il survivre à une tempête ?',
+      'Choisissez « Effacer » et dessinez un minuscule timbre-poste. Sélectionnez « L’astuce de Hamming » et appuyez sur « Renvoyer ». Retouchez un détail pour que votre timbre soit plus facile à reconnaître.',
+      'La chose que mon timbre doit absolument dire, c’est ____.',
+    ],
+    mood: [
+      'La météo retouche votre sourire.',
+      'Prenez « Sourire » et « Aucune protection ». Augmentez petit à petit « Force de la tempête » et guettez le moment où le visage à l’arrivée semble changer d’humeur.',
+      'Cette nouvelle mine a l’air prête à ____.',
+    ],
+    alien: [
+      'Comment un extraterrestre ferait-il ses bagages ?',
+      'Prenez « Extraterrestre ». Essayez « Aucune protection », puis « Le dire trois fois ». Inspirez-vous du changement dans « Bits envoyés » pour dessiner deux valises très différentes.',
+      'J’enverrais volontiers des bits en plus pour protéger ____.',
+    ],
+    detective: [
+      'Finissez l’image commencée par la tempête',
+      'Choisissez « Un bit de parité » et appuyez sur « Renvoyer ». Cherchez une zone en pointillés. S’il n’y en a aucune, augmentez « Force de la tempête ». Dessinez un remplacement surprenant.',
+      'Dans ce petit coin, je cacherai ____.',
+    ],
+    compass: [
+      'Une flèche cabossée vous souffle la suite.',
+      'Choisissez « Effacer », dessinez une flèche et envoyez-la avec « Aucune protection ». Regardez où pointe celle qui arrive, ou semble pointer, et cherchez quelque chose d’intéressant par là.',
+      'Ma boussole secouée par la tempête m’invite à ____.',
+    ],
+    copies: [
+      'Trois copies veillent sur un motif secret',
+      'Dessinez trois rangées identiques de points et de traits. Changez un signe. Confiez les rangées à quelqu’un pour les réparer, ou cachez une erreur différente dans chaque colonne.',
+      'Le message que je garderais en trois exemplaires, c’est ____.',
+    ],
+  },
   eyebrow: 'CORRECTION D’ERREURS',
   name: 'Une image dans la tempête',
   tagline: 'Quelques bits en plus, bien choisis, et une image se répare toute seule.',

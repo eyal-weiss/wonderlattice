@@ -1,5 +1,37 @@
 /* The shape hiding inside randomness · visitor-facing words (English). */
 Wonderlattice.defineText('galton', 'en', {
+  invitations: {
+    dunes: [
+      'Where did the wind move your tent?',
+      'Choose “Balls on pegs.” Sketch the dunes the balls make. Change “Chance of bouncing right” and draw the new dunes over the old ones.',
+      'I’d pitch the explorer’s tent ____ before the next gust.',
+    ],
+    sled: [
+      'Sculpt a very questionable sledding hill.',
+      'Open “A lopsided die” and drag its bars into an uneven shape. Raise “Throws in each average” and pick the heap you’d most enjoy sledding down.',
+      'My sled is heading straight toward ____.',
+    ],
+    spotlight: [
+      'What lives beyond the spotlight?',
+      'Choose “A stubborn spinner.” Look near the end of the wall where the light rarely lands. Sketch what the next flash might catch there.',
+      'The spotlight has found ____, and I’m taking a closer look.',
+    ],
+    hunch: [
+      'Give the busiest bin a trapdoor',
+      'Choose “Balls on pegs” and press “Pour again.” Imagine a trapdoor beneath the tallest pile. Draw the instant it opens.',
+      'The first ball through the floor discovers ____.',
+    ],
+    stroll: [
+      'A coin choreographs a six-step dance',
+      'Stand in a clear spot or walk two fingers across a table. Flip a coin six times. Move left for heads, right for tails. Invent a finish.',
+      'My final flourish is ____.',
+    ],
+    town: [
+      'Play the pegs like a piano',
+      'Choose “Balls on pegs.” Run a finger along the bins. Tap harder for taller piles. Change “Rows of pegs” and play the new rhythm.',
+      'I’ll turn the quietest part into ____.',
+    ],
+  },
   concept: 'Galton board',
   playQuestion: 'Why do random bounces make a bell?',
   eyebrow: 'PROBABILITY',

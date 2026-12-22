@@ -802,6 +802,17 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'sample' },
 
+    awayIdeas: ['stroll'],
+    invitationStart: (s) => {
+      const view = t.viewLabel + ' ' + t.views[s.view];
+      if (s.view === BOARD) return [view, t.rows + ' ' + s.rows, t.tilt + ' ' + s.tilt + '%'].join('\n');
+      if (s.view === SPINNER) return [view, t.spins + ' ' + s.n].join('\n');
+      const shape = t.shapes[shapeOf(s)];
+      const die = shape
+        ? t.shapeLabel + ' ' + shape
+        : FACES.map((face, i) => t.announce.die(i + 1, s[face])).join(' · ');
+      return [view, die, t.throws + ' ' + s.n].join('\n');
+    },
     defaults: { view: 0, rows: 12, tilt: 50, n: 10, one: 8, two: 1, three: 1, four: 1, five: 1, six: 8, seed: 1 },
     ranges: {
       view: [0, 2, 'integer'],

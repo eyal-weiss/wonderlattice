@@ -1,5 +1,37 @@
 /* La forma escondida en el azar · palabras para el visitante (es). */
 Wonderlattice.defineText('galton', 'es', {
+  invitations: {
+    dunes: [
+      '¿Adónde se llevó el viento tu carpa?',
+      'Elige «Bolas y clavos». Dibuja las dunas que forman las bolas. Cambia «Probabilidad de rebotar a la derecha» y dibuja las nuevas dunas encima de las anteriores.',
+      'Yo pondría mi carpa de expedición ____ antes de la próxima ráfaga.',
+    ],
+    sled: [
+      'Esculpe una pista de trineo muy sospechosa.',
+      'Abre «Un dado cargado» y arrastra sus barras hasta darle una forma dispareja. Sube «Tiradas en cada promedio» y elige el montón por el que más te gustaría bajar en trineo.',
+      'Mi trineo va directo hacia ____.',
+    ],
+    spotlight: [
+      '¿Qué vive más allá del haz de luz?',
+      'Elige «Un faro testarudo». Mira cerca del extremo de la pared, donde la luz casi nunca cae. Dibuja lo que el próximo destello podría sorprender allí.',
+      'El haz de luz descubrió ____, y voy a mirar más de cerca.',
+    ],
+    hunch: [
+      'Ponle una trampilla a la casilla más concurrida',
+      'Elige «Bolas y clavos» y presiona «Soltar otra vez». Imagina una trampilla debajo del montón más alto. Dibuja el instante en que se abre.',
+      'La primera bola que cae por el piso descubre ____.',
+    ],
+    stroll: [
+      'Una moneda coreografía un baile de seis pasos',
+      'Ponte en un lugar despejado o haz caminar dos dedos sobre una mesa. Lanza una moneda seis veces. Muévete a la izquierda con cara y a la derecha con cruz. Inventa un final.',
+      'Mi gran floritura final es ____.',
+    ],
+    town: [
+      'Toca los clavos como si fueran un piano',
+      'Elige «Bolas y clavos». Pasa un dedo por las casillas. Da toques más fuertes en los montones más altos. Cambia «Filas de clavos» y toca el nuevo ritmo.',
+      'Voy a convertir la parte más calladita en ____.',
+    ],
+  },
   concept: 'Tablero de Galton',
   playQuestion: '¿Por qué los rebotes al azar dibujan una campana?',
   eyebrow: 'PROBABILIDAD',

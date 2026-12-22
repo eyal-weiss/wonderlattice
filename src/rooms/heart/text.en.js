@@ -1,5 +1,37 @@
 /* A heartbeat travels · visitor-facing words (English). */
 Wonderlattice.defineText('heart', 'en', {
+  invitations: {
+    duet: [
+      'Two taps begin a duet',
+      'Turn off “Pacemaker in the corner.” When the sheet settles, tap two spots in quick succession. Give each wave a hand gesture and let them meet.',
+      'At the meeting point, my duet needs ____.',
+    ],
+    twirl: [
+      'Your wave has developed a dramatic twist.',
+      'Drag across a traveling wave to break it. Follow a curling edge with your wrist and invent a dance move from the path it takes.',
+      'This move belongs at a ____ party.',
+    ],
+    nap: [
+      'A pause you can play',
+      'Turn off “Pacemaker in the corner” and lengthen “Recovery time.” Tap one spot at different intervals. Turn the pauses that let new rings through into a rhythm.',
+      'Between taps I’ll ____.',
+    ],
+    garden: [
+      'Plant something where the ripples collide.',
+      'Switch off “Pacemaker in the corner” and tap three points of a triangle. Watch the rings meet, then imagine a garden along their collision lines.',
+      'The first thing growing in my ripple garden is ____.',
+    ],
+    knock: [
+      'Knock, knock. The wave has a delivery.',
+      'Turn off “Pacemaker in the corner.” Tap near one edge. Write a four-word message that can cross the sheet before the wave reaches the other side.',
+      'The first word of my message is ____.',
+    ],
+    shoulder: [
+      'Send a lazy ripple down your arm.',
+      'Move your shoulder, then elbow, wrist, and fingers, letting each settle after its turn. Try the other arm or pass the movement to a friend.',
+      'My next full-body ripple will begin at my ____.',
+    ],
+  },
   eyebrow: 'EXCITABLE MEDIA',
   name: 'A heartbeat travels',
   tagline: 'Tap a sheet of cells and a wave rolls out. Break it, and it curls into a spiral.',

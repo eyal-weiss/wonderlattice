@@ -1056,6 +1056,8 @@
     connection: { ...t.connection, go: 'motion' },
 
     // The number of sides, or a drawn wheel: its dots' distances from the axle, in % of the longest possible.
+    awayIdeas: ['sock'],
+    invitationStart: (s) => t.kind + ' ' + nameOf(s),
     defaults: { sides: 4, own: false, ...HEART },
     ranges: { sides: [3, 12, 'integer'], ...Object.fromEntries(KEYS.map((k) => [k, [30, 100, 'integer']])) },
     defaultPreset: 0,

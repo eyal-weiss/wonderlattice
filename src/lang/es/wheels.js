@@ -1,5 +1,37 @@
 /* Ruedas cuadradas, viaje suave · palabras para el visitante (es). */
 Wonderlattice.defineText('wheels', 'es', {
+  invitations: {
+    cargo: [
+      'Entrega especial. Un suflé con los nervios de punta.',
+      'Elige «Ruedas cuadradas». Mira los dos vasos de agua. Dibuja un paquete tan delicado que solo uno de los carritos pueda entregarlo.',
+      'Mi carga es ____, así que esta entrega necesita sí o sí su propio camino.',
+    ],
+    flower: [
+      'Una rueda florida está pavimentando la ruta panorámica.',
+      'Elige «Tu propia rueda» y empieza con «Flor». Arrastra un punto, mira cómo cambia de forma el camino y decide adónde debería llevar tu insólita ruta.',
+      'Este camino recién pavimentado va a ____.',
+    ],
+    breakfast: [
+      'Un huevo se va por el camino bonito',
+      'Elige «Tu propia rueda» y empieza con «Huevo». Recorre el camino con un dedo. Dibuja el patrón que dejaría en una tira de pan tostado.',
+      'Voy a rellenar las hondonadas con ____.',
+    ],
+    rebel: [
+      'Un punto rebelde cambia todo el camino',
+      'Elige «Tu propia rueda» y empieza con «Círculo». Arrastra un punto hacia fuera. Diseña un letrero de carretera para la joroba que acabas de crear.',
+      'Junto a esa joroba tan peculiar yo pondría ____.',
+    ],
+    palm: [
+      'Toca el camino con la palma de la mano',
+      'Presiona «Otra rueda» y traza su camino en el aire. Convierte las curvas en un baile de manos o en una melodía. Repítelo con otra rueda.',
+      'Voy a marcar el punto más alto ____.',
+    ],
+    sock: [
+      'Ahora el carrito de reparto eres tú',
+      'Equilibra un calcetín doblado en el dorso de la mano. Sube y baja el codo sin que el paquete pierda el nivel. Inventa un camino a casa con más baches.',
+      'Mi tambaleante paquete de calcetín esconde en secreto ____.',
+    ],
+  },
   eyebrow: 'CAMINOS Y RUEDAS',
   name: 'Ruedas cuadradas, viaje suave',
   tagline:

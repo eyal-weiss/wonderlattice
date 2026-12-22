@@ -1,5 +1,37 @@
 /* La máquina que descubrió los sabores · palabras para el visitante (es). */
 Wonderlattice.defineText('flavours', 'es', {
+  invitations: {
+    supper: [
+      'Cocina para una visita que jamás ha existido',
+      'Invéntate una visita para cenar y toca comidas para indicar qué le gusta y qué no. Arma su cena a partir de algo de «Sugerencias para ti».',
+      'El toque final inesperado de mi visita es ____.',
+    ],
+    bridge: [
+      'Dos comidas lejanas comparten tu picnic.',
+      'Presiona «Mostrar los rasgos que pusimos». Elige dos comidas muy alejadas en el mapa e imagina un plato o una combinación de picnic que pueda unirlas.',
+      'El delicioso puente entre ellas es ____.',
+    ],
+    mystery: [
+      'Un menú con un plato secreto',
+      'Desliza «Casillas en blanco» hacia el 90%. Busca dos comidas que ahora estén juntas en el mapa y escribe una pista para el menú que pueda referirse a cualquiera de las dos.',
+      'Mi menú promete un saborcito a ____.',
+    ],
+    rumor: [
+      'Un antojo favorito desata un sabroso rumor',
+      'Elige «Amante del dulce». Prueba con un me gusta más y mira qué pasa en «Sugerencias para ti». Convierte una recomendación en una sorpresa de picnic.',
+      'El invitado comodín de mi picnic es ____.',
+    ],
+    rescue: [
+      'Dale una segunda audición a una comida rechazada.',
+      'Marca dos comidas con «no es para mí» y mira dónde quedan en el mapa. Inventa otra forma de prepararlas que te tiente a darle otra oportunidad a alguna.',
+      'Quizá lo reconsidere si llega con ____.',
+    ],
+    palette: [
+      'Te damos la bienvenida a Plaza Palomita',
+      'Dibuja en papel palomitas y otras cuatro comidas. Pon cerca las que comerías juntas. Inventa un nombre para el barrio que queda entre tus dos favoritas.',
+      'En mi pueblo de antojos, ____ vive al lado de las palomitas.',
+    ],
+  },
   eyebrow: 'RECOMENDACIONES',
   name: 'La máquina que descubrió los sabores',
   tagline: 'Nadie le dijo qué comidas son dulces. Lo averiguó viendo a quién le gustaba cada cosa.',
