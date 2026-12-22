@@ -886,6 +886,15 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'matching' },
 
+    awayIdeas: ['snack', 'treaty'],
+    invitationStart: (s) => {
+      const { left, right } = target(s);
+      const lengths = [left, right - left, 1 - right];
+      return [
+        t.taste + ' ' + s.taste + '%',
+        ...lengths.map((length, i) => t.people[M.PERMS[s.who][i]] + ' ' + t.labels.ofCake(num(length * 100))),
+      ].join('\n');
+    },
     defaults: { ...DEFAULTS },
     ranges: {
       taste: [0, 100, 'integer'],

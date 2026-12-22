@@ -2,6 +2,38 @@
 // O que cada pessoa recebe é a sua “parte”; um “pedaço” é um trecho inteiro do bolo, um “pedacinho” é um bocado de uma
 // parte, e o que Ben tira do seu pedaço é “a apara”.
 Wonderlattice.defineText('cake', 'pt', {
+  invitations: {
+    snack: [
+      'Invente um lanche que valha uma negociação',
+      'Desenhe um lanche comprido com três recheios. Invente três pessoas, cada uma fã de uma parte diferente. Marque dois cortes e dê um pedaço a cada uma.',
+      'O pedaço que eu defenderia com toda a educação tem ____.',
+    ],
+    handoff: [
+      'Sua missão é a diplomacia do bolo',
+      'Escolha “Pedaços iguais”. Toque num pedaço para passá-lo adiante. Escolha uma nova distribuição e defenda essa escolha em uma frase.',
+      'Se alguém reclamar, minha oferta de paz será ____.',
+    ],
+    tastes: [
+      'Pegue emprestado o paladar de outra pessoa',
+      'Mexa em “Quão diferentes são os gostos” e depois escolha “Achar um corte justo”. Crie um minicardápio para quem ficou com o pedaço mais curto.',
+      'A menor sobremesa do meu cardápio tem gosto de ____.',
+    ],
+    drama: [
+      'Um escândalo de bolo muito educado',
+      'Escolha “Mais da metade para cada um”. Deslize uma faca até alguém ficar com inveja do pedaço ao lado. Narre o momento como num programa de culinária.',
+      'Para salvar a festa, minha primeira atitude seria ____.',
+    ],
+    method: [
+      'O que diria quem apita o jogo?',
+      'Escolha “Me mostre um método”. Antes de apertar “Próximo passo”, invente uma fala para uma das três pessoas da turma.',
+      'Pouco antes do próximo corte, alguém sussurra “____.”',
+    ],
+    treaty: [
+      'Três garfos entram numa reunião de paz',
+      'Antes de dividir um lanche de verdade ou imaginário, cada pessoa diz sua parte favorita. Jogando só, fale pelo seu eu da manhã, da tarde e da meia-noite.',
+      'Eu trocaria numa boa o maior pedaço por ____.',
+    ],
+  },
   eyebrow: 'DIVISÃO JUSTA',
   name: 'Todo mundo fica com a maior fatia',
   tagline: 'Um bolo, três gostos. Corte do jeito certo e cada um acha que ficou com mais da metade.',

@@ -1,4 +1,36 @@
 Wonderlattice.defineText('fireflies', 'pt', {
+  invitations: {
+    rebel: [
+      'O campo achou um ritmo. Você vai entrar?',
+      'Escolha “Logo depois do limiar” e depois “Bagunçar os ritmos”. Batuque no seu próprio ritmo. Conforme o campo muda, decida quando entrar junto.',
+      'Vou mudar meu ritmo quando ____.',
+    ],
+    straggler: [
+      'Tem atraso na festa do brilho',
+      'Com “Mostrar o ritmo de todos” ativado, acompanhe um ponto em volta do círculo. Dê a esse vaga-lume um nome e uma ótima desculpa para o atraso.',
+      'Meu vaga-lume se atrasou porque parou para ____.',
+    ],
+    travel: [
+      'Um cartão-postal de um vaga-lume com jet lag',
+      'Escolha “Dia e noite” e depois “Voar oito fusos horários”. Escreva um cartão-postal de um vaga-lume morrendo de sono que tenta se adaptar ao novo dia.',
+      'Depois de pousar, meu vaga-lume se recusa terminantemente a ____.',
+    ],
+    gathering: [
+      'Ache a sua dose ideal de grude',
+      'Mexa em “Quanto eles prestam atenção uns nos outros” e pare quando o campo tiver a cara da sua festa ideal. Sintonia perfeita é totalmente opcional.',
+      'Meu encontro perfeito tem espaço de sobra para ____.',
+    ],
+    applause: [
+      'Funde o clube de aplausos mais silencioso do mundo',
+      'Dê tapinhas leves nos joelhos ao lado de alguém e veja se os ritmos se aproximam. Jogando só, deixe uma mão puxar e a outra ir alcançando aos poucos.',
+      'Nosso clube silencioso aplaude de pé ____.',
+    ],
+    borrow: [
+      'Pegue um ritmo emprestado para uma música',
+      'Ache dois sons que se repetem por perto. Imite um dos ritmos batucando. Encaixe o outro com a mão livre, ou imagine o som.',
+      'Eu faria o segundo ritmo entrar quando ____.',
+    ],
+  },
   eyebrow: 'SINCRONIA',
   name: 'Vaga-lumes que entram no ritmo',
   tagline: 'Cada um no seu ritmo, até que começam a prestar atenção uns nos outros.',

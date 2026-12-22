@@ -1413,6 +1413,16 @@
 
     // Pegs in centimetres (the pegs start 1 m apart), the chain's length and the stones' thickness in centimetres,
     // the towers stone by stone (base 4: 0 to 3 storeys each), and the drawn arch's dots in % of the span.
+    awayIdeas: ['string', 'password'],
+    invitationStart: (s) =>
+      [
+        t.length + ' ' + s.chain + t.cm,
+        t.thick + ' ' + s.thick + t.cm,
+        s.road ? t.road : '',
+        t.beside + ' ' + t.shapes[SHAPES[s.shape]],
+      ]
+        .filter(Boolean)
+        .join('\n'),
     defaults: { ...presetSettings[0], road: false, ...Object.fromEntries(DOTS.map((k) => [k, 50])) },
     ranges: {
       ax: [-90, -5, 'integer'],

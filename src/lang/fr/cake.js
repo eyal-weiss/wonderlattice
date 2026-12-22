@@ -2,6 +2,38 @@
 // Ce que reçoit chaque personne est sa « part » ; un « morceau » est un tronçon entier du gâteau, un « bout » un petit
 // morceau d’une part, et ce que Ben enlève de son morceau est « la rognure ».
 Wonderlattice.defineText('cake', 'fr', {
+  invitations: {
+    snack: [
+      'Inventez un goûter qui mérite des négociations',
+      'Dessinez une longue gourmandise à trois garnitures. Inventez trois personnes qui aiment chacune une partie différente. Marquez deux coupes et donnez une part à chacun.',
+      'La part que je défendrais poliment contient ____.',
+    ],
+    handoff: [
+      'Vous voilà diplomate du gâteau',
+      'Choisissez « Morceaux égaux ». Touchez un morceau pour le passer à la personne suivante. Trouvez une nouvelle distribution et plaidez sa cause en une phrase.',
+      'En cas de protestation, mon offrande de paix sera ____.',
+    ],
+    tastes: [
+      'Empruntez les papilles de quelqu’un d’autre',
+      'Déplacez « À quel point leurs goûts diffèrent », puis choisissez « Découpe équitable ». Imaginez un mini-menu pour la personne qui a eu le morceau le plus court.',
+      'Le plus minuscule dessert de mon menu a un goût de ____.',
+    ],
+    drama: [
+      'Un scandale pâtissier d’une grande politesse',
+      'Choisissez « Plus de la moitié chacun ». Faites glisser un couteau jusqu’à ce que quelqu’un envie son voisin. Commentez la scène comme à la télé, dans une émission de cuisine.',
+      'Pour sauver la fête, je m’empresserais de ____.',
+    ],
+    method: [
+      'Qu’en dirait l’arbitre ?',
+      'Choisissez « Montrez-moi une méthode ». Avant d’appuyer sur « Étape suivante », inventez une réplique pour l’un des trois amis.',
+      'Juste avant la coupe suivante, quelqu’un chuchote « ____ ».',
+    ],
+    treaty: [
+      'C’est trois fourchettes à un sommet pour la paix',
+      'Avant de partager un goûter, réel ou imaginaire, laissez chacun nommer sa partie préférée. En solo, parlez au nom de votre moi du matin, de l’après-midi et de minuit.',
+      'J’échangerais volontiers la plus grosse part contre ____.',
+    ],
+  },
   eyebrow: 'PARTAGE ÉQUITABLE',
   name: 'Tout le monde a la plus grosse part',
   tagline: 'Un gâteau, trois goûts. Coupez-le bien, et chacun pense avoir reçu plus de la moitié.',

@@ -1,5 +1,37 @@
 /* Fold a dragon · visitor-facing words (English). */
 Wonderlattice.defineText('dragon', 'en', {
+  invitations: {
+    dance: [
+      'Teach your fingers the dragon shuffle',
+      'Choose Real paper. Trace the path from one end, calling each turn left or right, then turn your favorite stretch into a finger dance.',
+      'I will perform the dragon shuffle whenever ____.',
+    ],
+    slouch: [
+      'Your dragon has developed terrible posture',
+      'Move Crease angle slowly away from 90°. Stop at its most expressive slouch, then copy that mood with your shoulders or one hand.',
+      'This is exactly how I feel about ____.',
+    ],
+    dinner: [
+      'Four dragons. One awkward dinner.',
+      'Choose Four dragons. Sketch a tiny table where they meet and design a place setting that fits each curl.',
+      'The one thing missing from this table is ____.',
+    ],
+    pet: [
+      'How many folds does a pet need?',
+      'Set Folds low. Choose Fold once more until the shape earns a name and a tiny responsibility.',
+      'My new dragon is in charge of ____.',
+    ],
+    scrap: [
+      'A scrap of paper wants another life',
+      'Fold a scrap strip twice, loosen the creases, and stand it on its edge. Walk your new creature toward an object that interests it.',
+      'It has traveled all this way to ____.',
+    ],
+    route: [
+      'Turn the tabletop into a secret trail',
+      'Walk two fingers across a table, turning left or right at imaginary corners. Let a friend, or your other hand, try to retrace it.',
+      'At the end of the trail, we discover ____.',
+    ],
+  },
   eyebrow: 'PAPER FOLDING',
   name: 'Fold a dragon',
   tagline: 'Fold a strip of paper in half again and again, open every crease to a right angle, and out comes a dragon.',

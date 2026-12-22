@@ -1,4 +1,36 @@
 Wonderlattice.defineText('waves', 'pt', {
+  invitations: {
+    signature: [
+      'Assine seu nome sem fazer barulho',
+      'Deixe o som desligado e escolha “Retrato circular”. Mexa em “Segundo tom” e “Fase inicial” até o desenho em laço parecer o seu autógrafo.',
+      'Eu guardaria essa assinatura para ____.',
+    ],
+    wobble: [
+      'Pegue um gingado emprestado para sua próxima entrada',
+      'Escolha “Quase afinados” e “Somando ondas”. Enquanto a onda combinada cresce e encolhe, invente um jeito de andar no mesmo embalo. O som é opcional.',
+      'Eu usaria essa entrada na hora de chegar a ____.',
+    ],
+    hush: [
+      'Quanto silêncio você quer hoje?',
+      'Escolha “O som do silêncio” e “Somando ondas”. Mexa devagar em “Fase inicial”. Pare quando a onda parecer tão quieta quanto o seu humor.',
+      'Quero reservar um momento de sossego para ____.',
+    ],
+    roommates: [
+      'Essas duas ondas não sabem dividir apartamento',
+      'Escolha “Uma quinta justa” e “Somando ondas”. Dê uma voz a cada onda e invente a discussão. Faça os dois papéis ou divida a cena com alguém.',
+      'As pazes só saem quando as duas topam ____.',
+    ],
+    mood: [
+      'Como soaria a sua tarde?',
+      'Mexa em “Segundo tom” até o desenho combinar com seu humor. Fique no silêncio, ou deixe o “Volume” baixo e aperte “Ligar o som” para ouvir sua criação.',
+      'Minha tarde precisa de um pouco mais de ____.',
+    ],
+    hum: [
+      'Suas duas mãos montaram uma banda',
+      'Balance as duas mãos quase no mesmo ritmo, deixando que se afastem e se reencontrem. Cantarole baixinho só se der vontade.',
+      'O palco de estreia da nossa banda fica dentro de ____.',
+    ],
+  },
   eyebrow: 'ONDAS · SOM',
   name: 'Ouça a forma',
   tagline: 'Dois tons se combinam em batimentos, silêncio e um retrato em laço.',

@@ -1,4 +1,36 @@
 Wonderlattice.defineText('tiles', 'pt', {
+  invitations: {
+    crowd: [
+      'O que essa turma toda sabe?',
+      'Deixe “Colocar um olho” ativado. Arraste um ponto do ladrilho destacado até todo mundo ficar com cara de desconfiança.',
+      'Todo mundo me viu ____.',
+    ],
+    job: [
+      'Sua nova criatura se candidatou a um emprego',
+      'Escolha “Inventar uma criatura”. Dê a ela um trabalho que só alguém com esse contorno conseguiria fazer.',
+      'Eu contrataria essa criatura para ____.',
+    ],
+    move: [
+      'Mesmas curvas, nova vizinhança',
+      'Escolha “Peixes” e arraste um ponto. Mude para “Quadrados que giram”. Onde duas figuras vizinhas poderiam se cumprimentar com um aperto de mão?',
+      'Na minha vizinhança, todo mundo se cumprimenta ____.',
+    ],
+    party: [
+      'Os pintinhos precisam de roupa para hoje à noite',
+      'Escolha “Pintinhos” e experimente “Jardim”, “Mar”, “Crepúsculo” e “Doces”. Vista a turma para um evento imaginário e anuncie o traje.',
+      'Vou levar este bando cheio de estilo para ____.',
+    ],
+    floor: [
+      'Tem alguma coisa escondida sob os seus pés',
+      'Ache um padrão que se repete num piso, numa parede ou num tecido. Contorne uma repetição com o dedo e imagine a criatura que mora ali dentro.',
+      'A criatura só sai quando alguém ____.',
+    ],
+    duet: [
+      'Uma linha só pode ser de dois rostos?',
+      'Desenhe uma linha ondulada. Faça um rosto de cada lado, com a linha servindo de nariz para os dois. Dê a eles expressões diferentes.',
+      'Os dois rostos discordam sobre ____.',
+    ],
+  },
   eyebrow: 'LADRILHAMENTO',
   name: 'Um ladrilho que enche o mundo',
   tagline: 'Dobre um lado de um ladrilho, o par dele se dobra igual, e o desenho continua cobrindo tudo.',

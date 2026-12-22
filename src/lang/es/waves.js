@@ -1,4 +1,36 @@
 Wonderlattice.defineText('waves', 'es', {
+  invitations: {
+    signature: [
+      'Echa tu firma sin hacer ni un ruido',
+      'Deja el sonido apagado y elige «Retrato circular». Mueve «Segundo tono» y «Fase inicial» hasta que los bucles parezcan tu autógrafo personal.',
+      'Guardaría esta firma para ____.',
+    ],
+    wobble: [
+      'Toma prestado un bamboleo para tu próxima entrada',
+      'Elige «Casi afinados» y «Sumar ondas». Mientras la onda combinada crece y mengua, inventa unos andares a juego. El sonido es opcional.',
+      'Haría esta entrada triunfal al llegar a ____.',
+    ],
+    hush: [
+      '¿Cuánto silencio te apetece hoy?',
+      'Elige «El sonido del silencio» y «Sumar ondas». Mueve despacio «Fase inicial». Para cuando la onda se vea tan en calma como tú.',
+      'Quiero reservar un ratito de silencio para ____.',
+    ],
+    roommates: [
+      'Estas dos ondas no saben convivir',
+      'Elige «Una quinta justa» y «Sumar ondas». Ponle voz a cada onda e invéntate su discusión. Haz los dos papeles o repártelos con alguien.',
+      'Por fin hacen las paces y acuerdan ____.',
+    ],
+    mood: [
+      '¿A qué sonaría tu tarde?',
+      'Mueve «Segundo tono» hasta que el dibujo encaje con tu ánimo. Quédate en silencio, o pon «Volumen» bajito y pulsa «Activar el sonido» para oír tu creación.',
+      'A mi tarde le falta un poco más de ____.',
+    ],
+    hum: [
+      'Tus dos manos han montado un grupo',
+      'Balancea las dos manos casi al mismo ritmo y deja que se separen y se reencuentren. Añade un suave tarareo solo si te apetece.',
+      'Nuestro grupo da su primer concierto dentro de ____.',
+    ],
+  },
   eyebrow: 'ONDAS · SONIDO',
   name: 'Escucha la forma',
   tagline: 'Dos tonos se combinan en pulsaciones, silencio y un retrato que da vueltas.',

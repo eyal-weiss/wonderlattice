@@ -1,5 +1,37 @@
 /* Suspendre, retourner, bâtir · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('arch', 'fr', {
+  invitations: {
+    doorway: [
+      'Un invité patiente. Dessinez-lui une porte.',
+      'Pour l’arc d’à côté, choisissez de façonner le vôtre. Faites glisser les points pour l’ajuster à votre invité. Essayez de changer l’épaisseur des pierres pour que la porte reste debout.',
+      'L’invité que je laisse passer, c’est ____.',
+    ],
+    smile: [
+      'Changez une chaîne toute molle en entrée grandiose',
+      'Déplacez un crochet ou modifiez « Longueur de la chaîne ». Si la chaîne pend, appuyez sur « Retourner ». Donnez un nom à cette nouvelle entrée.',
+      'Cette entrée mènerait tout droit à mon ____.',
+    ],
+    bridge: [
+      'Grande inauguration pour voyageurs minuscules',
+      'Choisissez « Une route à porter ». Réglez « Longueur de la chaîne », puis racontez la première traversée de votre pont vue par une fourmi.',
+      'La première traversée gratuite revient à ____.',
+    ],
+    castle: [
+      'Pierres costaudes ou élégants ennuis ?',
+      'Choisissez le demi-cercle et faites varier « Épaisseur des pierres ». Esquissez l’arc que vous mettriez dans un château, même s’il s’écroule.',
+      'Dans mon château, je préfère risquer ____ plutôt que de faire dans le banal.',
+    ],
+    string: [
+      'Une ficelle somnolente rêve de devenir architecture',
+      'Laissez pendre mollement une ficelle entre vos mains. Posez-la et dessinez de mémoire la courbe à l’envers. Ajoutez un minuscule habitant et une porte d’entrée.',
+      'Mon minuscule habitant laisse toujours ____ près de la porte.',
+    ],
+    password: [
+      'Qu’est-ce qui fait tenir un passage ?',
+      'Joignez le bout de vos doigts pour former un arc. Appuyez doucement. Élargissez lentement l’arc et choisissez une forme pour l’entrée d’un club secret.',
+      'Ici, le seul mot de passe accepté est ____.',
+    ],
+  },
   eyebrow: 'CHAÎNES ET ARCS',
   name: 'Suspendre, retourner, bâtir',
   tagline:

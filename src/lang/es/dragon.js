@@ -1,5 +1,37 @@
 /* Dobla un dragón · palabras para el visitante (es). */
 Wonderlattice.defineText('dragon', 'es', {
+  invitations: {
+    dance: [
+      'Enseña a tus dedos el meneo del dragón',
+      'Elige «Papel de verdad». Recorre el camino desde un extremo cantando cada giro, izquierda o derecha, y convierte tu tramo favorito en un baile de dedos.',
+      'Bailaré el meneo del dragón siempre que ____.',
+    ],
+    slouch: [
+      'Tu dragón ha cogido una postura fatal',
+      'Aleja despacio «Ángulo de los pliegues» de los 90°. Para en su pose más expresiva y copia ese ánimo con los hombros o una mano.',
+      'Así exactamente me siento con respecto a ____.',
+    ],
+    dinner: [
+      'Cuatro dragones. Una cena incómoda.',
+      'Elige «Cuatro dragones». Haz el boceto de una mesita donde se reúnan y diseña un servicio de mesa a la medida de cada rizo.',
+      'Lo único que falta en esta mesa es ____.',
+    ],
+    pet: [
+      '¿Cuántos dobleces necesita una mascota?',
+      'Pon «Dobleces» bajo. Elige «Doblar una vez más» hasta que la forma se gane un nombre y una pequeña responsabilidad.',
+      'Mi nuevo dragón se encarga de ____.',
+    ],
+    scrap: [
+      'Un retal de papel quiere otra vida',
+      'Dobla dos veces una tira de papel sobrante, afloja los pliegues y ponla de canto. Haz caminar a tu nueva criatura hacia un objeto que le interese.',
+      'Ha viajado hasta aquí para ____.',
+    ],
+    route: [
+      'Convierte la mesa en una senda secreta',
+      'Pasea dos dedos por una mesa, girando a izquierda o derecha en esquinas imaginarias. Que alguien, o tu otra mano, intente repetir el recorrido.',
+      'Al final de la senda descubrimos ____.',
+    ],
+  },
   eyebrow: 'PLEGADO DE PAPEL',
   name: 'Dobla un dragón',
   tagline: 'Dobla una tira de papel por la mitad una y otra vez, abre cada pliegue en ángulo recto, y sale un dragón.',
