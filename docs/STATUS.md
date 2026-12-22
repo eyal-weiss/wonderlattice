@@ -16,6 +16,13 @@ This file is a changelog of the site, newest first. How the code fits together i
 - **Room ideas:** issues labelled `room idea`, indexed in #19; the ones labelled `ready to build` are approved.
 - Text drawn inside the pictures doesn't grow with the Display setting; the browser's zoom enlarges everything.
 
+## Unreleased
+
+- **Something to make** offers six creative invitations each in the motion, flock, rhythm, loom, dice and traffic
+  rooms in all six languages. Try a new idea, bring the instructions to the drawing, or keep an idea in My trail.
+  The optional prompt editor shows current settings separately. Edits stay in the room for the visit and are
+  left out of shared links and saved ideas. The site makes no requests to an AI service.
+
 ## 2026-12-14
 
 - **The machine that found flavours** joins the map in all six languages. Rate a few foods and see how

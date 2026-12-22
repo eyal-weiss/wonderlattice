@@ -1,4 +1,44 @@
 Wonderlattice.defineText('flock', 'pt', {
+  invitations: {
+    orchestra: [
+      'Como soaria um bando se cada ave tocasse uma nota?',
+      'Mostre uma vizinhança e siga a ave dentro do círculo. Cantarole uma nota para ela. O que faz sua nota mudar?',
+      'Minha nota muda quando ____.',
+    ],
+    memory: [
+      'Quanto tempo dura uma curva?',
+      'Com os rastros de luz ligados, observe um deles fazer uma curva. Desenhe a curva no ar e continue virando depois que a ave voltar a voar em linha reta.',
+      'Termino minha curva quando ____.',
+    ],
+    harbor: [
+      'Consegue guiar o bando até um porto imaginário?',
+      'Escolha um pedaço do céu. Junte as aves ali com apenas três toques. Agora invente um porto mais difícil para outra pessoa.',
+      'O porto tem forma de ____.',
+    ],
+    fourth: [
+      'Dê uma regra nova às aves.',
+      'Escolha “Repelir” e arraste o dedo pelo bando. Imagine uma regra que ajude duas aves separadas a se reencontrar. Que sinal uma poderia mandar à outra?',
+      'Quando perco você de vista, ____.',
+    ],
+    chorus: [
+      'Um grupo pode mudar de direção sem regente?',
+      'Sente-se em roda com amigos. Cada pessoa vira devagar um dedo para apontar na mesma direção de alguém ao lado. Inventem um sinal secreto que mande uma onda pela roda.',
+      'Nosso sinal secreto é ____.',
+    ],
+    weather: [
+      'Como guardar uma tempestade dentro de um bando?',
+      'Agite o céu com os três controles deslizantes. Escolha “Guardar este momento” e mova um só controle para trazer a calmaria de volta. Qual céu você penduraria na parede?',
+      'O céu muda quando ____.',
+    ],
+  },
+  tryHere: 'Experimentar com o bando ↑',
+  birdCount: '{n} aves',
+  invitationPrompts: {
+    orchestra: [
+      'Estou fazendo música com um bando de aves em movimento no Wonderlattice. Cada ave segue as aves próximas. Quero inventar um som para a ave dentro do círculo.',
+      'Se deixei a lacuna em branco, pergunte o que a ave poderia fazer para mudar o som e espere minha resposta. Se já respondi, me ajude a testar a regra com minha voz ou com batidas. Sugira uma mudança para testar e deixe que eu decida de qual versão gosto mais.',
+    ],
+  },
   eyebrow: 'EMERGÊNCIA',
   name: 'Uma mente de muitos',
   tagline: 'Sem líder, só vizinhos: coloque um bando em movimento.',

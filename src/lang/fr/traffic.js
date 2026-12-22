@@ -1,4 +1,36 @@
 Wonderlattice.defineText('traffic', 'fr', {
+  invitations: {
+    sign: [
+      'Que dirait un panneau au-dessus du raccourci ?',
+      'Comparez les trajets avec mille puis quatre mille conducteurs, route ouverte puis fermée. Rédigez un panneau de six mots auquel vous vous fieriez dans les deux cas.',
+      'Mon panneau doit contenir le mot ____.',
+    ],
+    gate: [
+      'Une horloge gérerait-elle mieux cette route que le maire ?',
+      'Trouvez deux niveaux de circulation qui vous feraient prendre des décisions opposées. Dessinez le trafic d’une journée et indiquez quand ouvrir la barrière. Et si la pointe arrive plus tôt ?',
+      'La barrière s’ouvre quand ____.',
+    ],
+    neighbors: [
+      'À qui manquerait une route qui ralentissait tout le monde ?',
+      'Avec 4 000 conducteurs, comparez le trajet avec et sans le raccourci. Imaginez une maison à mi-chemin du raccourci. Écrivez la première ligne d’une carte postale de l’un de ses habitants.',
+      'Madame la maire, ____.',
+    ],
+    evolution: [
+      'Quel itinéraire survivrait à une semaine d’imitation ?',
+      'Dessinez dix points pour dix conducteurs. Chaque matin, l’un copie le trajet le plus rapide de la veille. Inventez une règle de retard en cas de foule. Le favori change-t-il encore ?',
+      'Chaque conducteur en plus ajoute ____ minutes.',
+    ],
+    game: [
+      'Heure de pointe sur la table de cuisine',
+      'Cherchez les routes où le trajet s’allonge quand les conducteurs sont plus nombreux. Dessinez deux routes sur une serviette et posez une pièce sur chacune. Faites passer une pièce sur l’autre route. Combien devraient-elles payer pour la partager ?',
+      'Ma règle pour une route encombrée est ____.',
+    ],
+    queue: [
+      'Où un raccourci pourrait-il encore allonger une file ?',
+      'Dessinez deux files à un festival. Ouvrez un passage entre elles. Décidez comment les gens choisissent leur file puis faites avancer dix billets de papier sur votre plan.',
+      'On change de file quand ____.',
+    ],
+  },
   concept: 'Paradoxe de Braess',
   playQuestion: 'Un raccourci peut-il ralentir tout le monde ?',
   eyebrow: 'THÉORIE DES JEUX',

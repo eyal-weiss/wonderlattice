@@ -377,6 +377,7 @@
   function leaveRoom() {
     // A dialog from the last room shouldn't cover the next one (e.g. after Back or a shared link).
     document.querySelectorAll('dialog[open]').forEach((d) => d.close());
+    W.invitations.leave();
     $('trail-return').hidden = true;
     W.silence();
     W.narration.stop();
@@ -411,7 +412,7 @@
   }
 
   /** Show a room by id (unknown ids are ignored). Navigation history is the caller's job. */
-  function choose(id) {
+  function choose(id, idea) {
     const next = W.room(id);
     if (!next) return;
     prepare(next);
@@ -431,6 +432,7 @@
     } else stage.enter(next);
     document.dispatchEvent(new Event('wonderlattice:room'));
     const host = $(next.layout === 'custom' ? 'motion-connection' : 'connection');
+    W.invitations.show(next, host, idea);
     const link = W.related(id, visitedRooms())[0];
     if (link) {
       const message = document.createElement('p');
@@ -478,10 +480,10 @@
   }
 
   /** Visitor navigation: open a room, remember it in history, and start at its top. */
-  function open(id) {
+  function open(id, idea) {
     if (!W.room(id)) return Promise.resolve();
     return withRoom(id, () => {
-      choose(id);
+      choose(id, idea);
       setHash('room=' + id);
       window.scrollTo(0, 0);
       document.querySelector(`#${panelOf(current)} h1`)?.focus({ preventScroll: true });
@@ -548,12 +550,12 @@
         if (q.has(key) && q.get(key).trim()) saved[key] = Number(q.get(key));
       }
       room.readLink?.(q, saved);
-      if ([...q.keys()].some((key) => key !== 'room')) {
+      if ([...q.keys()].some((key) => key !== 'room' && key !== 'idea')) {
         room.restore?.(saved, s);
         stage.setChosenFor(id, -1);
       }
     }
-    choose(id);
+    choose(id, q.get('idea'));
     return true;
   }
 
@@ -587,8 +589,8 @@
 
   function restoreLoaded(item, room) {
     if (room.layout === 'custom') {
-      open(room.id);
-      room.restore(item.settings, item.title);
+      open(room.id, item.idea);
+      room.restore(item.settings, item.idea ? W.text(room.id).names.own : item.title);
       return;
     }
     stage.adopt(room); // its settings, if this is the first time the room is here
@@ -608,7 +610,7 @@
     for (const key of booleanKeys(room)) if (typeof saved[key] === 'boolean') s[key] = saved[key];
     room.restore?.(saved, s);
     stage.setChosenFor(room.id, -1);
-    open(room.id);
+    open(room.id, item.idea);
   }
 
   function bindDialogs() {
@@ -734,7 +736,11 @@
       }
       const url = new URL(location.href);
       url.searchParams.set('lang', e.target.value);
-      if (current) url.hash = params().toString();
+      if (current) {
+        const q = params();
+        if (W.invitations.key) q.set('idea', W.invitations.key);
+        url.hash = q.toString();
+      }
       location.href = url.href;
     });
   }

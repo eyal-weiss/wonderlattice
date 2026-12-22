@@ -169,6 +169,7 @@
     $('scene-play').textContent = playing ? words().pause : words().play;
     document.querySelectorAll('.scene-preset').forEach((b, i) => b.setAttribute('aria-pressed', i === chosen[room.id]));
     room.readouts?.(settings[room.id], stage);
+    W.invitations.refresh(room.id);
   }
 
   function size() {

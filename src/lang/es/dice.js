@@ -1,4 +1,36 @@
 Wonderlattice.defineText('dice', 'es', {
+  invitations: {
+    fair: [
+      '¿Qué te animaría a elegir primero?',
+      'Elige un dado del grupo de tres y mira qué rival elige la sala. Dale una ventaja a quien elige primero e inventa una forma de que la otra persona la esquive.',
+      'Quien elige primero puede ____.',
+    ],
+    cards: [
+      '¿Puedes jugar sin lanzar los dados?',
+      'Copia las seis caras de cada dado en seis papelitos. Saca uno de cada uno de dos montones sin devolverlos. ¿Cuándo cambiarías de montón si pudieras?',
+      'Solo puedo cambiar de montón cuando ____.',
+    ],
+    league: [
+      '¿Quién gana un torneo en el que todos tienen rival?',
+      'Dibuja un torneo de tres dados y pasa uno directo a la final. Juega dos veces y cambia el dado que recibe ese pase. Diseña un torneo más justo.',
+      'Un dado llega a la final si ____.',
+    ],
+    repair: [
+      '¿Puede una sola cara nueva romper el círculo?',
+      'Copia los tres dados. Cambia un número de uno de ellos y dibuja las flechas nuevas. Para resolver una duda, dibuja las 36 parejas posibles.',
+      'En mi cara nueva aparece el número ____.',
+    ],
+    reversal: [
+      'Un truco de magia con dos colores',
+      'Elige los dados de Grime y dos colores distintos. Desactiva «Tirar dos de cada uno y sumarlos» si está activado. Sigue la flecha. ¿Qué le pasará cuando actives la opción? Prepara la gran revelación.',
+      'Revelaré el secreto cuando ____.',
+    ],
+    menu: [
+      'Tres comensales y ningún plato ganador',
+      'Mira las flechas del grupo de tres dados. Sustituye los dados por platos. Inventa tres comensales que pongan platos distintos en primer lugar. ¿Cómo ordenarían los demás para que cada plato gane a otro por dos votos a uno?',
+      'Los tres platos son ____.',
+    ],
+  },
   eyebrow: 'CONTAR',
   name: 'Los dados que se ganan entre sí',
   tagline: 'Elige cualquier dado. Siempre hay uno que le gana.',

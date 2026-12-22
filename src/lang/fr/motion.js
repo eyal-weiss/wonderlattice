@@ -1,4 +1,36 @@
 Wonderlattice.defineText('motion', 'fr', {
+  invitations: {
+    emblem: [
+      'À quoi ressemblerait votre prénom en fleur ?',
+      'Partez de « Fleur des champs ». Réglez la rotation intérieure sur −3, puis −4. Comptez les pétales. Essayez d’en obtenir un par lettre d’un surnom. Ajustez la portée du stylo pour donner du caractère à votre fleur.',
+      'Je voudrais que ma fleur évoque ____.',
+    ],
+    wallpaper: [
+      'Du papier peint pour un lieu dont vous avez rêvé',
+      'Encadrez du bout des doigts un fragment de votre dessin. Imaginez ce motif répété sur tout un mur. Où aimeriez-vous vous réveiller devant ce décor ?',
+      'Le papier peint est destiné à ____.',
+    ],
+    twins: [
+      'Pouvez-vous dessiner des jumeaux de caractères différents ?',
+      'Gardez la même rotation. Raccourcissez la portée du stylo pour l’un et allongez-la pour l’autre. Nommez-les avant de les présenter à quelqu’un.',
+      'L’un des jumeaux est très ____.',
+    ],
+    minute: [
+      'Attrapez une forme avant qu’elle disparaisse.',
+      'Réglez la rotation intérieure sur −3 et terminez le dessin. Essayez −3,1 et faites une pause dès qu’une forme vous plaît. Tracez son contour en l’air.',
+      'J’ai attrapé une forme qui évoque ____.',
+    ],
+    dance: [
+      'Comment danser cette ligne ?',
+      'Affichez les bras et ralentissez-les. Tracez un tour avec le coude et l’autre avec le poignet. Inventez un final spectaculaire pour le stylo.',
+      'Le dernier geste doit évoquer ____.',
+    ],
+    sky: [
+      'Où se cache une constellation dans votre dessin ?',
+      'Arrêtez une courbe qui se recoupe. Marquez cinq croisements sur du papier, cachez la courbe et reliez les points à votre guise. Quelle histoire a donné son nom à cette constellation ?',
+      'Ma constellation porte le nom de ____.',
+    ],
+  },
   eyebrow: 'GÉOMÉTRIE',
   name: 'Peindre avec le mouvement',
   tagline: 'Deux bras qui tournent et un stylo dessinent fleurs, étoiles et entrelacs.',

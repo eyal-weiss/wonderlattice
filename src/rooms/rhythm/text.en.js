@@ -1,5 +1,37 @@
 /* Rhythms from Euclid · visitor-facing words (English). */
 Wonderlattice.defineText('rhythm', 'en', {
+  invitations: {
+    knock: [
+      'What secret knock would your door recognize?',
+      'Tap along to three beats in eight steps. Give one tap a different sound. Now knock back as if you were the door.',
+      'The door answers with ____.',
+    ],
+    duet: [
+      'Two hands, one chance to meet.',
+      'Make two eight-step rings with three and five beats. Start both at 0. Move the five-beat ring’s start to 4. Give the one beat they share a sound of its own.',
+      'When my hands meet, I ____.',
+    ],
+    verse: [
+      'Can the gaps write a poem?',
+      'Choose a rhythm with long and short gaps. Speak one syllable on each beat. Write a line that leaves the best word hanging over the longest silence.',
+      'The word before the silence is ____.',
+    ],
+    walk: [
+      'What kind of creature walks like this?',
+      'Spread five beats over twelve steps. Walk two fingers across a table on the beats. Change the starting step and invent a reason your creature hesitates.',
+      'My creature is looking for ____.',
+    ],
+    fabric: [
+      'Weave a beat into a scarf.',
+      'Make a rhythm with four steps. Draw four squares and shade the beats. Repeat the row below, shifting it one square sideways and wrapping the end around. When will you reverse direction?',
+      'The pattern turns back when ____.',
+    ],
+    echo: [
+      'Can a rhythm answer its own question?',
+      'Give two rings the same steps and beats. Move the start of the second until you hear an answer. Sing a different word for each voice.',
+      'The answering voice sings ____.',
+    ],
+  },
   eyebrow: 'EUCLIDEAN RHYTHMS',
   name: 'Rhythms from Euclid',
   tagline: 'Spread a few beats round a circle as evenly as you can, and out come rhythms played around the world.',

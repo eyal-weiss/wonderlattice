@@ -1,4 +1,44 @@
 Wonderlattice.defineText('flock', 'fr', {
+  invitations: {
+    orchestra: [
+      'Quelle musique ferait un vol d’oiseaux si chacun jouait une note ?',
+      'Montrez un voisinage et suivez l’oiseau dans le cercle. Fredonnez une note pour lui. Qu’est-ce qui fait changer votre note ?',
+      'Ma note change quand ____.',
+    ],
+    memory: [
+      'Combien de temps dure un virage ?',
+      'Avec les traînées lumineuses, repérez une courbe. Tracez-la en l’air et continuez à tourner quand l’oiseau reprend une trajectoire droite.',
+      'Je termine mon virage quand ____.',
+    ],
+    harbor: [
+      'Pouvez-vous guider les oiseaux vers un port imaginaire ?',
+      'Choisissez un coin de ciel. Rassemblez-y les oiseaux en trois touches seulement. Dessinez ensuite un port plus difficile à atteindre pour quelqu’un d’autre.',
+      'Le port a la forme de ____.',
+    ],
+    fourth: [
+      'Donnez une nouvelle règle aux oiseaux.',
+      'Choisissez « Repousser » et faites glisser le doigt parmi les oiseaux. Imaginez une règle qui aiderait deux oiseaux séparés à se retrouver. Quel signal l’un pourrait-il envoyer à l’autre ?',
+      'Quand je te perds de vue, ____.',
+    ],
+    chorus: [
+      'Un groupe peut-il changer de direction sans chef d’orchestre ?',
+      'Asseyez-vous en cercle. Chacun tourne lentement un doigt pour indiquer la même direction qu’un voisin. Inventez un signal secret qui ferait courir une vague autour du cercle.',
+      'Notre signal secret est ____.',
+    ],
+    weather: [
+      'Comment enfermer un orage dans un vol d’oiseaux ?',
+      'Agitez le ciel avec les trois curseurs. Choisissez « Garder ce moment », puis déplacez un seul curseur pour ramener le calme. Quel ciel accrocheriez-vous au mur ?',
+      'Le ciel change quand ____.',
+    ],
+  },
+  tryHere: 'Essayer avec les oiseaux ↑',
+  birdCount: '{n} oiseaux',
+  invitationPrompts: {
+    orchestra: [
+      'Je crée de la musique à partir d’un vol d’oiseaux dans Wonderlattice. Chaque oiseau suit ses voisins. Je voudrais inventer un son pour l’oiseau dans le cercle.',
+      'Si j’ai laissé un blanc, demande-moi ce que l’oiseau pourrait faire pour changer le son et attends. Sinon, aide-moi à essayer ma règle avec ma voix ou en tapotant. Propose un changement à tester et laisse-moi choisir la version qui me plaît.',
+    ],
+  },
   eyebrow: 'ÉMERGENCE',
   name: 'Un esprit collectif',
   tagline: 'Pas de chef, juste des voisins : mettez une nuée en mouvement.',

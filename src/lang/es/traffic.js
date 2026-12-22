@@ -1,4 +1,36 @@
 Wonderlattice.defineText('traffic', 'es', {
+  invitations: {
+    sign: [
+      '¿Qué diría un cartel sobre el atajo?',
+      'Compara los viajes con mil y cuatro mil conductores, con el atajo abierto y cerrado. Escribe un cartel de seis palabras en el que confiarías en ambos casos.',
+      'Mi cartel debe incluir la palabra ____.',
+    ],
+    gate: [
+      '¿Gestionaría mejor esta vía un reloj que el alcalde?',
+      'Busca dos niveles de tráfico que te lleven a decisiones opuestas. Dibuja el tráfico de un día y marca cuándo abrirías la barrera. ¿Y si se adelanta la hora punta?',
+      'La barrera se abre cuando ____.',
+    ],
+    neighbors: [
+      '¿Quién echaría de menos una vía que retrasaba a todos?',
+      'Con cuatro mil conductores, compara el viaje con el atajo y sin él. Imagina una casa a mitad del atajo. Escribe la primera línea de una postal de alguien que viva allí.',
+      'Señor alcalde, ____.',
+    ],
+    evolution: [
+      '¿Qué ruta sobreviviría a una semana de imitaciones?',
+      'Dibuja diez puntos que representen conductores. Cada mañana uno imita la ruta más rápida de ayer. Inventa una demora para las vías llenas. ¿Sigue cambiando la favorita?',
+      'Cada conductor más añade ____ minutos.',
+    ],
+    game: [
+      'Hora punta en la mesa de la cocina',
+      'Busca las vías que se vuelven más lentas cuantos más conductores las usan. Dibuja dos vías en una servilleta y pon una moneda en cada una. Pasa una a la otra vía. ¿Cuánto deberían pagar por compartirla?',
+      'Mi regla para una vía concurrida es ____.',
+    ],
+    queue: [
+      '¿Dónde más podría un atajo alargar una fila?',
+      'Dibuja dos filas en un festival y abre un paso entre ellas. Decide cómo elige la gente y mueve diez entradas de papel por tu diseño.',
+      'La gente cambia de fila cuando ____.',
+    ],
+  },
   concept: 'Paradoja de Braess',
   playQuestion: '¿Puede un atajo retrasar a todos?',
   eyebrow: 'TEORÍA DE JUEGOS',

@@ -1,4 +1,36 @@
 Wonderlattice.defineText('loom', 'es', {
+  invitations: {
+    signature: [
+      'Esconde tu marca en la tela.',
+      'Haz una marca en la cuadrícula de cuatro por cuatro. Basta con una esquina, un zigzag o hasta un punto. Cambia el orden de los hilos hasta necesitar una pista para encontrarla.',
+      'Mi pista es ____.',
+    ],
+    score: [
+      'Toca una columna de tu bufanda.',
+      'Lee la primera columna de arriba abajo. Da un golpe por cada casilla iluminada y haz una pausa por cada casilla oscura. Cambia una casilla por vez hasta que el ritmo suene a pregunta.',
+      'Mi respuesta suena como ____.',
+    ],
+    pair: [
+      '¿Qué hace que dos bufandas distintas formen pareja?',
+      'Elige para quién diseñar. Guarda una tela para esa persona y cambia solo dos casillas para crear la tuya. ¿Qué detalle deben compartir?',
+      'Las dos bufandas deben tener ____.',
+    ],
+    mistake: [
+      'Diseña un bolsillo para una chaqueta de mezclilla',
+      'Elige «Sarga». Cambia «Orden de los pedales» a «En punta». Busca un giro de la diagonal y decide en qué parte del bolsillo lo pondrías.',
+      'En mi bolsillo la raya gira en ____.',
+    ],
+    paper: [
+      '¿Puedes tejer una puesta de sol de bolsillo?',
+      'Elige papeles de dos colores. Entrelaza cuatro tiras con otras cuatro siguiendo una fila de la cuadrícula por tira. Decide por dónde asomará el último rayo de sol.',
+      'Los dos colores de mi atardecer son ____.',
+    ],
+    signal: [
+      '¿Puede un estampado llevar un mensaje secreto?',
+      'Haz que cada columna de cuatro casillas represente una letra. Inventa un alfabeto para un mensaje de cuatro letras. Dale a alguien la clave y la cuadrícula.',
+      'Mi mensaje de cuatro letras es ____.',
+    ],
+  },
   eyebrow: 'TEJIDO',
   name: 'El telar matemático',
   tagline: 'Cambia una casilla en una cuadrícula diminuta de síes y noes, y toda la tela cambia.',

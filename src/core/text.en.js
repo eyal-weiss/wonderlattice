@@ -6,6 +6,26 @@
 Wonderlattice.defineLanguage('en', { name: 'English', dir: 'ltr', speech: 'en-US' });
 
 Wonderlattice.defineText('app', 'en', {
+  invitation: {
+    label: 'Something to make',
+    explore: 'Show me how',
+    another: 'Another idea',
+    previous: 'Previous',
+    try: 'Try it in the room ↑',
+    ai: 'Make a prompt',
+    hint: 'Edit the text and copy it to your own AI tool. Your edits last for this visit. Saved ideas and links leave them out.',
+    copy: 'Copy prompt',
+    keep: 'Keep this idea',
+    share: 'Copy idea link',
+    close: 'Hide steps',
+    copied: 'Copied.',
+    prompt:
+      'If I left the line blank, ask me about that choice and wait. Otherwise, help me try my idea using what I have. Suggest one change to test and let me choose between the two versions. The settings below, if included, describe my starting point.',
+    hide: 'Hide instructions',
+    include: 'Include current settings',
+    settings: 'My current settings in {room}',
+    intro: 'I’m exploring {room} in Wonderlattice. Here’s what I want to try.',
+  },
   threads: {
     motion_waves: 'Watch rotations turn into waves.',
     phases_voltage: 'How does power travel?',
