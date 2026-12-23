@@ -1,4 +1,36 @@
 Wonderlattice.defineText('plane', 'fr', {
+  invitations: {
+    kite: [
+      'Un cercle tente de s’envoler',
+      'Choisissez « Fabriquer une aile ». Réglez « Épaisseur » et « Cambrure ». Tracez le contour dans les airs et faites-en un cerf-volant avec une queue de votre invention.',
+      'Mon cerf-volant traînera une guirlande de ____.',
+    ],
+    mask: [
+      'Qui se cache quand tout se retourne ?',
+      'Choisissez « Un visage » sous « Image », puis la fonction « Retournement · 1/z ». Bougez « Courbure » jusqu’à trouver une tête que vous feriez à une fête très bizarre.',
+      'Je porterais ce visage à ____ sans jamais donner d’explication.',
+    ],
+    morph: [
+      'Arrêtez le poisson à mi-chemin de l’étrange.',
+      'Choisissez « Un poisson au carré », puis faites aller et venir « Courbure ». Figez votre créature entre-deux préférée et imitez sa courbe avec tout le bras.',
+      'Je laisserais ma créature entre-deux vivre dans ____.',
+    ],
+    calm: [
+      'Inventez un timbre qui ne s’étire presque pas',
+      'Choisissez « L’enrouler ». Faites glisser la boussole jusqu’à un étirement proche de 1×. Dessinez un timbre-poste assez petit pour tenir à cet endroit.',
+      'Mon timbre célèbre ____.',
+    ],
+    breeze: [
+      'Embarquez sur un filet d’air',
+      'Choisissez « Fabriquer une aile ». Avec « Montrer l’air qui s’écoule autour » activé, suivez un seul trajet. Changez la « Cambrure » et offrez à quelqu’un de minuscule le voyage de sa vie.',
+      'À bord, j’emmène ____, qui a droit à la plus belle vue.',
+    ],
+    spoon: [
+      'Un palais des glaces vous attend dans votre cuillère.',
+      'Regardez votre reflet au dos d’une cuillère propre, puis dans le creux. Inclinez-la doucement et trouvez votre portrait le plus étrange.',
+      'Si ce portrait pouvait s’exposer n’importe où, je choisirais ____.',
+    ],
+  },
   eyebrow: 'NOMBRES COMPLEXES',
   name: 'Courber le plan',
   tagline: 'Courbez une image sans la déchirer ; un cercle devient une aile.',

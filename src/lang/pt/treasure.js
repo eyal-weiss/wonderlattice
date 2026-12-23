@@ -1,4 +1,36 @@
 Wonderlattice.defineText('treasure', 'pt', {
+  invitations: {
+    museum: [
+      'O Museu dos Alarmes Falsos',
+      'Escolha “Tesouro raro” e aperte “Varrer a ilha”. Cave nos apitos até achar areia. Transforme um objeto por perto numa peça de museu que explica o alarme falso.',
+      'A plaquinha embaixo da minha peça diz “____”.',
+    ],
+    crew: [
+      'Escolha seu quadrado, comandante.',
+      'Varra a ilha e peça que cada pessoa escolha um quadrado que apita e invente um motivo. Se estiver só, escolha um para você e outro para um papagaio rabugento. Agora é cavar.',
+      'Se meu quadrado estiver vazio, vou ____ com a maior alegria.',
+    ],
+    quiet: [
+      'E se alguma coisa nunca der um pio?',
+      'Varra a ilha e escolha um quadrado sem apito. Imagine que há ali algo que o detector deixou passar e depois sussurre ou escreva um recadinho dessa coisa.',
+      'Meu quadrado quieto mantém ____ em segurança.',
+    ],
+    partner: [
+      'Uma segunda opinião muda a bandeira',
+      'Escolha “Um segundo detector” e varra a ilha. Desenhe uma bandeira para um quadrado onde os dois detectores apitam. Cave e depois mude um detalhe para contar a história.',
+      'O símbolo que continua na minha bandeira é ____.',
+    ],
+    mystery: [
+      'Dois buracos, um mistério bem curtinho.',
+      'Escolha “Tesouro por toda parte”, varra a ilha e aperte “Cavar em cada apito”. Pegue dois quadrados cavados. Junte o que você achou num mistério de apenas duas frases.',
+      'Meu mistério termina quando alguém descobre ____.',
+    ],
+    cups: [
+      'Um botão, três copos e uma pista suspeita',
+      'Esconda um botão debaixo de um copo e embaralhe três copos. Antes de espiar, escreva duas pistas sobre o esconderijo. Faça uma delas soar super convincente.',
+      'Minha pista mais suspeita começa com ____.',
+    ],
+  },
   eyebrow: 'PROBABILIDADE',
   name: 'O detector de tesouros imperfeito',
   tagline: 'Um detector que acerta 95% das vezes apita. Tem tesouro? Geralmente não.',

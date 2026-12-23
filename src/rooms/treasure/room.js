@@ -511,6 +511,11 @@
     connection: { ...t.connection, go: 'dice' },
 
     still: true,
+    awayIdeas: ['cups'],
+    invitationStart: (s) =>
+      [t.treasure + ' ' + t.share(s.treasure), t.accuracy + ' ' + s.accuracy + '%', s.second && t.second]
+        .filter(Boolean)
+        .join('\n'),
     defaults: { treasure: 2, accuracy: 95, second: false, seed: 1 },
     previewSettings: { treasure: 2, accuracy: 95, second: false, seed: 3 },
     ranges: { treasure: [1, 50, 'integer'], accuracy: [50, 99, 'integer'], seed: [1, 9999, 'integer'] },

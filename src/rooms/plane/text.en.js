@@ -1,5 +1,37 @@
 /* Bend the plane · visitor-facing words (English). Other languages: text.<lang>.js (docs/TRANSLATING.md). */
 Wonderlattice.defineText('plane', 'en', {
+  invitations: {
+    kite: [
+      'A circle is trying to fly',
+      'Choose “Make a wing.” Adjust “Thickness” and “Arch.” Trace the outline in the air and turn it into a kite with a tail of your own.',
+      'My kite will trail a string of ____.',
+    ],
+    mask: [
+      'Who is hiding inside out?',
+      'Choose “A face” under “Picture” and the inside-out function. Move “How far bent” until you find an expression you’d wear to a very odd party.',
+      'I would wear this face to ____ and refuse to explain it.',
+    ],
+    morph: [
+      'Stop the fish halfway to somewhere strange.',
+      'Choose Square a fish, then move How far bent back and forth. Freeze your favorite in-between creature and copy its curve with your whole arm.',
+      'I would let my in-between creature live in ____.',
+    ],
+    calm: [
+      'Design a postage stamp that barely stretches',
+      'Choose “Wrap it around.” Drag the compass until the stretch is near 1×. Sketch a postage stamp small enough to fit there.',
+      'My stamp commemorates ____.',
+    ],
+    breeze: [
+      'Ride a line of air',
+      'Choose “Make a wing.” With “Show the air flowing past” on, trace one path. Change “Arch” and offer a tiny passenger the ride of a lifetime.',
+      'My passenger is a ____ and gets the best view.',
+    ],
+    spoon: [
+      "There's a funhouse waiting in your spoon.",
+      'Look at your reflection in the back of a clean spoon, then the front. Tilt it slowly and find your strangest portrait.',
+      'If this portrait could hang anywhere, I would choose ____.',
+    ],
+  },
   eyebrow: 'COMPLEX NUMBERS',
   name: 'Bend the plane',
   tagline: 'Bend a picture without tearing it; a circle becomes a wing.',

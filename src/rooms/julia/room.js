@@ -572,6 +572,11 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'plane' },
 
+    awayIdeas: ['doodle'],
+    invitationStart: (s) =>
+      [t.seed(complex(s.cx, s.cy, 4)), s.journey && t.readout.journey + ' ' + complex(s.zx, s.zy)]
+        .filter(Boolean)
+        .join('\n'),
     defaults,
     ranges: {
       cx: [MAP_VIEW.x0, MAP_VIEW.x1],

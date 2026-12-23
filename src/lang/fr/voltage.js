@@ -1,5 +1,37 @@
 /* Éclairer une ville à 100 km · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('voltage', 'fr', {
+  invitations: {
+    festival: [
+      'Chaque fenêtre allumée rejoint votre festival',
+      'Choisissez « La moitié perdue ». Faites glisser la tension vers une valeur plus haute. À mesure que les fenêtres s’allument, ajoutez des stands, de la musique ou des coins douillets à une fête nocturne imaginaire.',
+      'Quand toute la ville arrive, mon festival s’ouvre avec ____.',
+    ],
+    mayor: [
+      'Plus de métal ou plus de tension, Maire ?',
+      'Comparez « Juste plus de métal » avec « Comme une ligne à haute tension ». Choisissez un plan pour votre ville imaginaire, puis fêtez ça en coupant un ruban invisible.',
+      'Mon discours à la mairie commence par « Ce soir, nous choisissons ____ ».',
+    ],
+    tune: [
+      'Offrez au fil qui rougeoie une bande-son secrète.',
+      'Faites glisser sur l’échelle des tensions. Activez le son si vous voulez, ou restez en silence et observez la lueur. Inventez un petit air ou une danse des doigts.',
+      'Mon spectacle du fil incandescent serait parfait pour ____.',
+    ],
+    story: [
+      'Une fenêtre a une histoire du soir',
+      'Choisissez « CC, années 1880 » et repérez une maison dans la ville sombre. Passez en « CA » et augmentez la tension. Racontez l’histoire de la première lumière.',
+      'En attendant la lumière, la personne d’à côté, dans mon conte, est ____.',
+    ],
+    soften: [
+      'Un ciel de nuit brodé en deux couleurs',
+      'Choisissez « La moitié perdue ». Dessinez la ligne qui rougeoie et les fenêtres en deux couleurs. Montez la tension et décidez où les couleurs devraient échanger leurs places.',
+      'Je garde le fil le plus brillant pour ____.',
+    ],
+    paper: [
+      'Qui frappe à la fenêtre éclairée ?',
+      'Avec un crayon et du papier, dessinez une petite ville à six fenêtres. Ombrez tout autour de l’une d’elles pour qu’elle semble briller, puis inventez une fête à l’intérieur.',
+      'À ma fenêtre lumineuse, la visite surprise, c’est ____.',
+    ],
+  },
   eyebrow: 'LIGNES ÉLECTRIQUES',
   name: 'Éclairer une ville à 100 km',
   tagline: 'Envoyez la même puissance sous une tension dix fois plus haute, et le fil gaspille cent fois moins.',

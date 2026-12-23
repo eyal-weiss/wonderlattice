@@ -1,5 +1,37 @@
 /* La mesa que olvida · palabras para el visitante (es). */
 Wonderlattice.defineText('billiards', 'es', {
+  invitations: {
+    lace: [
+      'Deja que una bola de billar te teja un encaje.',
+      'Activa «Larga exposición» y arrastra sobre cualquiera de las mesas para tirar. Deja que las estelas se acumulen y elige un trocito que coserías en algo tuyo.',
+      'Cosería este encaje en mi ____.',
+    ],
+    caller: [
+      'El público enloquece, muy bajito.',
+      'Elige «Tirar desde un foco». En la elipse, arrastra desde el punto blanco para apuntar. Narra en susurros el gran final mientras la bola se acerca a la tronera.',
+      'La victoria de mi tiro estrella se celebra con ____.',
+    ],
+    fingers: [
+      'Tus dos dedos van camino de una ruptura.',
+      'Elige «Tiros gemelos» y baja la «Velocidad». Sigue con dos dedos, justo por encima de la pantalla, la bola del estadio y su gemela mientras sus caminos se separan.',
+      'Cuando mis dedos toman caminos distintos, su bailecito se convierte en ____.',
+    ],
+    garden: [
+      'Planta un jardín que la bola nunca visite',
+      'Elige «Tiros gemelos». Activa «Mostrar la curva que el tiro de la elipse nunca cruza». Escoge un hueco que este tiro evite y reserva ahí un jardín secreto.',
+      'En el lugar que mi bola evita, plantaría ____.',
+    ],
+    moves: [
+      'Marca el ritmo de los tres primeros rebotes',
+      'Pulsa «Nuevo tiro». Da un golpecito por cada uno de los tres primeros rebotes de la bola del estadio. Repite ese ritmo y añade un final que la bola nunca tocó.',
+      'Mi golpe final suena como ____.',
+    ],
+    sock: [
+      'Un calcetín hecho bola toma la ruta turística.',
+      'Siéntate cerca de una pared despejada y haz rodar suavemente un calcetín enrollado contra ella. Prueba varios ángulos y decide dónde iría una tronera de mentirijillas.',
+      'Mi calcetín gana un punto extra si llega a ____.',
+    ],
+  },
   eyebrow: 'CAOS · GEOMETRÍA',
   name: 'La mesa que olvida',
   tagline: 'El mismo tiro, dos veces, en dos mesas de billar. Una mesa lo recuerda; la otra lo olvida en segundos.',

@@ -519,6 +519,8 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'fireflies' },
 
+    awayIdeas: ['thanks'],
+    invitationStart: (s) => [t.shortcuts + ' ' + s.shortcuts, s.rumour && t.rumour].filter(Boolean).join('\n'),
     defaults: { shortcuts: 5, seed: 24, rumour: false },
     ranges: { shortcuts: [0, M.MOST, 'integer'], seed: [1, 9999, 'integer'] },
     defaultPreset: 1,

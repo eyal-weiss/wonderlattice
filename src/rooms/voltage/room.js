@@ -1082,6 +1082,13 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'traffic' },
 
+    awayIdeas: ['paper'],
+    invitationStart: (s) =>
+      [
+        t.voltage + ' ' + kvText(s.kv),
+        t.modeLabel + ' ' + t.modes[s.current],
+        t.metal + ' ' + t.times(sig(s.metal)),
+      ].join('\n'),
     defaults: { kv: START, current: AC, metal: 1, auto: true },
     ranges: {
       kv: [M.MIN_KV, M.MAX_KV],

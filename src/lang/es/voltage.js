@@ -1,5 +1,37 @@
 /* Ilumina un pueblo a 100 km · palabras para el visitante (es). */
 Wonderlattice.defineText('voltage', 'es', {
+  invitations: {
+    festival: [
+      'Cada ventana encendida se suma a tu festival',
+      'Elige «La mitad, perdida». Desliza el voltaje hacia un número más alto. A medida que se iluminen las ventanas, añade puestos, música o rinconcitos acogedores a un festival nocturno imaginario.',
+      'Cuando llegue todo el pueblo, mi festival arranca con ____.',
+    ],
+    mayor: [
+      'Mandas en el pueblo. ¿Más metal o más voltaje?',
+      'Compara «Solo añade metal» con «Como una gran línea de la red». Elige un plan para tu pueblo de mentirijillas y celébralo cortando una cinta invisible.',
+      'Mi discurso en el ayuntamiento empieza así, «Esta noche elegimos ____».',
+    ],
+    tune: [
+      'Ponle una banda sonora secreta al cable brillante.',
+      'Arrastra la escala de voltaje. Si quieres, pulsa «Activar el sonido», o quédate en silencio y observa el brillo. Inventa una melodía suave o un baile de dedos.',
+      'Mi espectáculo del cable brillante sería perfecto para ____.',
+    ],
+    story: [
+      'Una ventana tiene un cuento para dormir',
+      'Elige «CC, años 1880» y escoge una casa del pueblo a oscuras. Cambia a «CA» y sube el voltaje. Cuenta la historia de la primera luz.',
+      'Hasta que llegue la luz, en la casa de al lado de mi cuento vive ____.',
+    ],
+    soften: [
+      'Un cielo nocturno bordado en dos colores',
+      'Elige «La mitad, perdida». Boceta la línea brillante y las ventanas en dos colores. Sube el voltaje y decide dónde deberían intercambiarse los colores.',
+      'Guardaré el hilo más brillante para ____.',
+    ],
+    paper: [
+      '¿Quién llama a la ventana iluminada?',
+      'Con lápiz y papel, dibuja un pueblito con seis ventanas. Sombrea alrededor de una para que parezca brillar e inventa una fiesta dentro.',
+      'La visita sorpresa en mi ventana brillante es ____.',
+    ],
+  },
   eyebrow: 'LÍNEAS ELÉCTRICAS',
   name: 'Ilumina un pueblo a 100 km',
   tagline: 'Envía la misma potencia con diez veces más voltaje, y el cable desperdicia cien veces menos.',

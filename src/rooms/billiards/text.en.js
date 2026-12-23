@@ -1,5 +1,37 @@
 /* The table that forgets · visitor-facing words (English). */
 Wonderlattice.defineText('billiards', 'en', {
+  invitations: {
+    lace: [
+      'Let a billiard ball make you some lace.',
+      'Turn on Long exposure, then drag on either table to shoot. Let the trails build and choose a patch you would sew onto something you own.',
+      'I would stitch this lace onto my ____.',
+    ],
+    caller: [
+      'The crowd goes wild, very quietly.',
+      'Choose “Shoot from a focus.” On the ellipse, drag from the white spot to aim. Whisper the grand finale as the ball approaches the pocket.',
+      'My signature shot deserves a victory ____.',
+    ],
+    fingers: [
+      'Your two fingers are heading for a breakup.',
+      'Choose Twin shots and lower Speed. Follow the stadium ball and its twin with two fingers, just above the screen, as their journeys separate.',
+      'When my fingers part ways, their little dance becomes ____.',
+    ],
+    garden: [
+      'Plant a garden the ball will miss',
+      'Choose “Twin shots.” Turn on “Show the curve the ellipse’s shot never crosses.” Pick a space this shot avoids for a secret garden.',
+      'In the place my ball avoids, I would plant ____.',
+    ],
+    moves: [
+      'Set a beat for the first three bounces',
+      'Press “New shot.” Tap once for each of the stadium ball’s first three bounces. Repeat that rhythm and add an ending the ball never played.',
+      'My final beat sounds like ____.',
+    ],
+    sock: [
+      'A rolled sock takes the scenic route.',
+      'Sit near a clear wall and gently roll a balled-up sock into it. Try a few angles, then decide where a pretend pocket belongs.',
+      'My sock scores a bonus point for reaching ____.',
+    ],
+  },
   eyebrow: 'CHAOS · GEOMETRY',
   name: 'The table that forgets',
   tagline: 'The same shot, twice, on two billiard tables. One table remembers it; the other forgets in seconds.',

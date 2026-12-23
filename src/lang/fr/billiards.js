@@ -1,5 +1,37 @@
 /* La table qui oublie · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('billiards', 'fr', {
+  invitations: {
+    lace: [
+      'Laissez une bille de billard vous faire de la dentelle.',
+      'Activez « Pose longue », puis faites glisser sur l’une des tables pour tirer. Laissez les traces s’accumuler et choisissez un morceau à coudre sur un objet à vous.',
+      'Chez moi, je coudrais cette dentelle sur ____.',
+    ],
+    caller: [
+      'La foule est en délire, tout bas.',
+      'Choisissez « Tirer depuis un foyer ». Sur l’ellipse, faites glisser depuis le point blanc pour viser. Commentez à voix basse le grand final pendant que la bille approche de la poche.',
+      'Mon coup fétiche mérite ____ de la victoire.',
+    ],
+    fingers: [
+      'Entre vos deux doigts, la rupture approche.',
+      'Choisissez « Coups jumeaux » et baissez la « Vitesse ». Suivez la bille du stade et sa jumelle avec deux doigts, juste au-dessus de l’écran, pendant que leurs chemins se séparent.',
+      'Quand mes doigts se quittent, leur petite danse devient ____.',
+    ],
+    garden: [
+      'Plantez un jardin que la bille ne verra jamais',
+      'Choisissez « Coups jumeaux ». Activez « Montrer la courbe que le coup de l’ellipse ne traverse jamais ». Réservez à un jardin secret un coin que ce coup évite.',
+      'Là où ma bille ne va jamais, je planterais ____.',
+    ],
+    moves: [
+      'Donnez le tempo aux trois premiers rebonds',
+      'Appuyez sur « Nouveau coup ». Tapez une fois pour chacun des trois premiers rebonds de la bille du stade. Répétez ce rythme et ajoutez une fin que la bille n’a jamais jouée.',
+      'Mon dernier battement fait ____.',
+    ],
+    sock: [
+      'Une chaussette en boule prend le chemin des écoliers.',
+      'Installez-vous près d’un mur dégagé et faites-y rouler doucement une chaussette en boule. Essayez quelques angles, puis décidez où placer une poche imaginaire.',
+      'Ma chaussette gagne un point bonus si elle atteint ____.',
+    ],
+  },
   eyebrow: 'CHAOS · GÉOMÉTRIE',
   name: 'La table qui oublie',
   tagline:

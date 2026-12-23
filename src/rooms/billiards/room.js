@@ -751,6 +751,18 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'weather' },
 
+    awayIdeas: ['sock'],
+    invitationStart: (s) =>
+      [
+        t.legendBall + ' ' + s.aim.toLocaleString(W.numberLocale) + '°',
+        t.flat + ' ' + s.flat + '%',
+        t.speed + ' ' + s.speed.toLocaleString(W.numberLocale, { maximumFractionDigits: 2 }) + '×',
+        s.pocket && t.pocket,
+        s.exposure && t.exposure,
+        s.caustic && t.caustic,
+      ]
+        .filter(Boolean)
+        .join('\n'),
     defaults: { sx: -0.5, sy: -0.75, aim: 9, flat: 100, speed: 1, pocket: false, exposure: true, caustic: false },
     ranges: { sx: [-1, 1], sy: [-1, 1], aim: [-360, 360], flat: [0, 200, 'integer'], speed: [0.25, 4] },
     defaultPreset: 0,
