@@ -668,6 +668,13 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'waves' },
 
+    awayIdeas: ['lift'],
+    invitationStart: (s) =>
+      [
+        t.how + ' ' + t.modes[s.mode],
+        t.bell + ' ' + s.bell.toLocaleString(W.numberLocale),
+        t.speed + ' ' + s.speed.toLocaleString(W.numberLocale),
+      ].join('\n'),
     defaults: { mode: STEPS, bell: 8, speed: 2.5, volume: 20 },
     ranges: { mode: [STEPS, GLIDE, 'integer'], bell: [1, 8], speed: [0.5, 4], volume: [0, 50] },
     defaultPreset: 0,

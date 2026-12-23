@@ -519,6 +519,16 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'sudoku' },
 
+    awayIdeas: ['socks'],
+    invitationStart: (s) =>
+      [
+        t.mode + ' ' + t.modes[s.mode],
+        ...(s.mode === 1
+          ? t.compareLabels(C.MOVES[s.a].name, C.MOVES[s.b].name)
+          : [t.sequence(C.notation(sequenceOf(s))), s.seq ? t.times(s.repeats) : '', s.highlight ? t.highlight : '']),
+      ]
+        .filter(Boolean)
+        .join('\n'),
     defaults: { mode: 0, seq: C.encode([R, U]), repeats: 1, a: R, b: U, highlight: false },
     ranges: {
       mode: [0, 1, 'integer'],

@@ -1,5 +1,37 @@
 /* Inside the puzzle cube · visitor-facing words (English). */
 Wonderlattice.defineText('cube', 'en', {
+  invitations: {
+    dance: [
+      'Teach your hands a two-move dance',
+      'Choose “Back where it started.” Give R and U a hand gesture each. Try them in order every time you press “Repeat it.”',
+      'My gesture for U starts with ____.',
+    ],
+    stars: [
+      'Hide almost everything. What sparkles?',
+      'Choose “Only a few pieces move.” Make sure “Show only what moved” is on. Turn the view and connect the bright pieces into a constellation on paper.',
+      'The brightest piece marks the ____ of my constellation.',
+    ],
+    socks: [
+      'Socks first. Shoes second. Rebel?',
+      'Mime putting on socks and shoes, then undo those moves backward. Invent another two-step routine where swapping the order creates a wonderfully silly result.',
+      "The everyday order I'm tempted to flip is ____.",
+    ],
+    fork: [
+      'Which sticker takes a different trip?',
+      'Choose “Compare two orders” and pick two faces that touch. Press “Turn them.” Find a sticker with two destinations and draw its two routes.',
+      'My sticker takes a detour via ____.',
+    ],
+    trip: [
+      'Invent a homecoming ritual',
+      'Choose “Back where it started” and press “Repeat until home.” Design a short welcome for the instant the last sticker returns.',
+      'As the last face turns, I’ll ____.',
+    ],
+    flag: [
+      'Raise a flag from a twisty cube.',
+      'Choose “One cube” and press “Clear.” Try a few moves until one face looks like a flag. Use “Undo” to get a favorite version back.',
+      'I would raise this flag whenever ____.',
+    ],
+  },
   eyebrow: 'MOVES · GROUPS',
   name: 'Inside the puzzle cube',
   tagline: 'Two turns in a different order, a move that needs 105 repeats to come home, and pieces that barely budge.',

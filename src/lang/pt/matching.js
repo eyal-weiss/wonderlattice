@@ -1,5 +1,37 @@
 /* Quem pede ganha · palavras para o visitante (pt). */
 Wonderlattice.defineText('matching', 'pt', {
+  invitations: {
+    wishes: [
+      'Luva perdida procura uma segunda vida',
+      'No papel, forme pares entre três coisas perdidas e três novos donos. Dê a cada um uma lista de desejos. Trace uma linha quando uma coisa e um dono prefeririam ficar um com o outro.',
+      'Minha luva quer alguém que ____.',
+    ],
+    plot: [
+      'Uma linha vermelha invade a feira dos clubes.',
+      'Toque num aluno e depois num clube para formar um par. Continue formando pares até aparecer uma linha vermelha. Encene a conversa entre as duas pontas dela.',
+      'Eu largaria um clube bem legal por um que oferecesse ____.',
+    ],
+    cheer: [
+      'Quem pede troca de lado. Viva ou suspiro solidário?',
+      'Escolha “Desejos opostos”. Acompanhe um aluno numa troca de quem pede. Invente um mini grito de torcida ou um suspiro para cada clube onde ele for parar.',
+      'Vou saudar o segundo clube com ____.',
+    ],
+    thumbs: [
+      'Plantão urgente na feira dos clubes',
+      'Escolha “Um ranking comum”. Pressione “Trocar quem pede” e veja os pares se acertarem de novo. Escreva a manchete de amanhã sobre o grande não acontecimento.',
+      'Minha manchete começa com “Seis clubes, ____”.',
+    ],
+    diary: [
+      'Um aluno. Duas vidas de clube possíveis.',
+      'Escolha “Desejos emaranhados”. Ative “Marcar todos os parceiros estáveis”. Ache um aluno com dois clubes possíveis e comece uma página de diário para cada um.',
+      'As duas versões do meu diário começam com ____.',
+    ],
+    hunch: [
+      'Faça um distintivo para um clube que não existe',
+      'Pressione “Novos desejos”. Escolha a forma de um clube e desenhe um distintivo em volta dela. O que esse clube poderia oferecer para atrair um aluno que o deixa em último lugar?',
+      'O distintivo promete ____.',
+    ],
+  },
   eyebrow: 'PARES JUSTOS',
   name: 'Quem pede ganha',
   tagline:

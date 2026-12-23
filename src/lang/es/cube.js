@@ -1,4 +1,36 @@
 Wonderlattice.defineText('cube', 'es', {
+  invitations: {
+    dance: [
+      'Enseña a tus manos un baile de dos pasos',
+      'Elige «De vuelta al inicio». Inventa un gesto con la mano para R y otro para U. Hazlos en orden cada vez que presiones «Repetirlo».',
+      'Mi gesto para U empieza con ____.',
+    ],
+    stars: [
+      'Esconde casi todo. ¿Qué brilla?',
+      'Elige el ejemplo en el que solo se mueven unas pocas piezas. Comprueba que «Mostrar solo lo que se movió» esté activado. Gira la vista y une las piezas brillantes en una constelación sobre papel.',
+      'La pieza más brillante marca ____ de mi constelación.',
+    ],
+    socks: [
+      'Primero calcetines, luego zapatos. ¿Rebelión?',
+      'Haz la mímica de ponerte calcetines y zapatos, y luego deshaz esos movimientos al revés. Inventa otra rutina de dos pasos en la que cambiar el orden dé un resultado maravillosamente absurdo.',
+      'El orden cotidiano que me tienta invertir es ____.',
+    ],
+    fork: [
+      '¿Qué adhesivo hace un viaje distinto?',
+      'Elige «Comparar dos órdenes» y escoge dos caras que se toquen. Presiona «Girarlos». Busca un adhesivo con dos destinos y dibuja sus dos rutas.',
+      'Mi adhesivo da un rodeo por ____.',
+    ],
+    trip: [
+      'Invéntate un ritual de bienvenida',
+      'Elige «De vuelta al inicio» y presiona «Repetir hasta volver». Diseña una breve bienvenida para el instante en que regrese el último adhesivo.',
+      'Mientras gira la última cara, voy a ____.',
+    ],
+    flag: [
+      'Iza una bandera salida de un cubo mágico.',
+      'Elige «Un cubo» y presiona «Borrar». Prueba algunos movimientos hasta que una cara parezca una bandera. Usa «Deshacer» para recuperar tu versión favorita.',
+      'Izaría esta bandera cada vez que ____.',
+    ],
+  },
   eyebrow: 'MOVIMIENTOS · GRUPOS',
   name: 'Dentro del cubo mágico',
   tagline:

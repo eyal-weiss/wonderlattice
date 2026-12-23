@@ -1,5 +1,37 @@
 /* Qui demande gagne · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('matching', 'fr', {
+  invitations: {
+    wishes: [
+      'Moufle perdue cherche seconde vie',
+      'Sur papier, associez trois objets perdus à trois propriétaires. Donnez une liste de souhaits à tout ce petit monde. Tracez un trait quand un objet et un ou une propriétaire préféreraient tous deux changer pour aller ensemble.',
+      'Ma moufle cherche une personne qui ____.',
+    ],
+    plot: [
+      'Une ligne rouge s’invite à la fête des clubs.',
+      'Touchez un élève, puis un club, pour former une paire. Continuez jusqu’à voir apparaître une ligne rouge. Jouez la conversation entre ses deux bouts.',
+      'Je quitterais un club très sympa pour un club qui propose ____.',
+    ],
+    cheer: [
+      'Les demandes s’inversent. Hourra ou soupir compatissant ?',
+      'Choisissez « Souhaits opposés ». Suivez un élève quand les rôles s’inversent. Inventez un petit hourra ou un soupir pour chacun de ses clubs d’arrivée.',
+      'Le second club aura droit à ____.',
+    ],
+    thumbs: [
+      'Flash spécial à la fête des clubs',
+      'Choisissez « Un même classement ». Appuyez sur « Inverser les rôles » et regardez les paires se reformer. Écrivez le gros titre de demain sur ce grand non-événement.',
+      'Mon gros titre commence par « Six clubs, ____ ».',
+    ],
+    diary: [
+      'Un élève. Deux vies de club possibles.',
+      'Choisissez « Souhaits emmêlés ». Activez « Marquer tous les partenaires stables ». Trouvez un élève avec deux clubs possibles et commencez une page de journal intime pour chacun de ces clubs.',
+      'Les deux versions de mon journal commencent par ____.',
+    ],
+    hunch: [
+      'Créez l’écusson d’un club qui n’existe pas',
+      'Appuyez sur « Nouveaux souhaits ». Choisissez une forme de club et dessinez un écusson autour. Que pourrait offrir ce club pour attirer un élève qui le classe dernier ?',
+      'L’écusson promet ____.',
+    ],
+  },
   eyebrow: 'PAIRES ÉQUITABLES',
   name: 'Qui demande gagne',
   tagline:

@@ -1128,6 +1128,20 @@
     connection: { ...t.connection, go: 'plane' },
 
     // The pins (latitude and longitude), the map, the stickers, and where the copy of Greenland is.
+    awayIdeas: ['string'],
+    invitationStart: (s) => {
+      const f = new Intl.NumberFormat(W.numberLocale, { maximumFractionDigits: 1 });
+      return [
+        t.viewLabel + ' ' + t.views[s.view],
+        ...[
+          [s.aLat, s.aLon],
+          [s.bLat, s.bLon],
+        ].map(
+          ([lat, lon], i) =>
+            t.pin(i + 1) + ' ' + (lat < 0 ? t.south : t.north)(f.format(Math.abs(lat))) + ', ' + f.format(lon) + '°',
+        ),
+      ].join('\n');
+    },
     defaults: { ...presetSettings[0], view: MERCATOR },
     ranges: {
       aLat: [-PIN_LAT, PIN_LAT],

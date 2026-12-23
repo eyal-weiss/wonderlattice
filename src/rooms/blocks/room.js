@@ -426,6 +426,8 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'floor' },
 
+    awayIdeas: ['coaster'],
+    invitationStart: (s) => t.status(s.centres.length, overhang(s.centres)),
     defaults: { centres: [-0.5, -0.5, -0.5, -0.5], blocks: 4 },
     ranges: { blocks: [0, 50, 'integer'] },
     defaultPreset: -1, // the straight opening stack isn't one of the presets
@@ -572,6 +574,7 @@
         // Clamp: block can't go further left than 0.5 past left canvas edge in model coords
         const maxRight = maxCentreAt(s.centres, dragIndex);
         s.centres[dragIndex] = Math.min(rawX, maxRight);
+        stage.sync();
         stage.draw();
       },
 
@@ -617,6 +620,7 @@
         const raw = s.centres[n - 1] + dx * step;
         const maxRight = maxCentreAt(s.centres, n - 1);
         s.centres[n - 1] = Math.min(raw, maxRight);
+        stage.sync();
         stage.draw();
       },
 

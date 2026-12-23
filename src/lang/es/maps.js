@@ -1,5 +1,37 @@
 /* El camino recto que parece torcido · palabras para el visitante (es). */
 Wonderlattice.defineText('maps', 'es', {
+  invitations: {
+    postcard: [
+      'Mismos marcadores. Dos vacaciones distintas.',
+      'Elige «De Madrid a Pekín» y dibuja las dos rutas en una postal. Dale a la ruta brillante y a la discontinua paisajes, tentempiés y sorpresas diferentes.',
+      'Ojalá estuvieras aquí, pero antes deberías saber lo de ____.',
+    ],
+    sticker: [
+      'Manda un adhesivo al norte y míralo inflarse.',
+      'Elige el mapa de Mercator. Toca cerca del ecuador para pegar un adhesivo. Arrástralo al norte. Dibuja una ciudad donde los objetos cotidianos crecen así camino a los barrios de arriba.',
+      'Por una tarde, haría gigante mi ____.',
+    ],
+    string: [
+      'Un cordón de zapato sale a explorar.',
+      'Pon dos trocitos de cinta adhesiva en una pelota. Estira un cordón entre ellos sobre la superficie. Añade una tercera parada que haga que el desvío valga la pena.',
+      'Con gusto tomaría el camino largo si pasara por ____.',
+    ],
+    ocean: [
+      'Haz de un océano todo tu horizonte.',
+      'Cambia al globo terráqueo y arrastra hasta tener delante casi puro océano. Pon los marcadores en orillas distintas, presiona «Repetir la carrera» e inventa una isla en el camino.',
+      'Mi primera mañana en esa isla empieza con ____.',
+    ],
+    arm: [
+      'Dibuja una curva gigante. Luego cambia de mapa.',
+      'Elige «De Nueva York a Tokio» y traza la ruta brillante en el aire. Cambia al mapa gnomónico. Usa los dos gestos para dirigir una orquesta diminuta.',
+      'La música cambia cuando mi mano ____.',
+    ],
+    split: [
+      '¿Dónde se separan los dos caminos?',
+      'Mueve los marcadores hasta que las dos rutas casi se superpongan. Vuelve a mover uno. Dibuja una isla imaginaria dentro del hueco y ponle un puerto.',
+      'El puerto de mi isla mira hacia ____.',
+    ],
+  },
   eyebrow: 'MAPAS',
   name: 'El camino recto que parece torcido',
   tagline:

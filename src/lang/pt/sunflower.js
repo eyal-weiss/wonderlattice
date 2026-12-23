@@ -1,5 +1,37 @@
 /* O ângulo secreto do girassol · palavras para o visitante (pt). */
 Wonderlattice.defineText('sunflower', 'pt', {
+  invitations: {
+    brooch: [
+      'Um broche com uma fresta de um décimo de grau',
+      'Alterne entre “Um girassol” e “Um décimo de grau a mais”. Desenhe um broche com um miolo bem compacto e vãos entre os braços de fora.',
+      'Eu deixaria o tecido aparecer pelas frestas em forma de ____.',
+    ],
+    rays: [
+      'Uma rosa dos ventos com oito rumos novos',
+      'Escolha “Três oitavos de volta”. Trace os oito raios no ar. Troque norte, sul e os outros rumos por lugares que deixam saudade.',
+      'O raio do alto aponta para ____.',
+    ],
+    bet: [
+      'Dê duas vozes à flor',
+      'Ative “Mostrar os braços e contá-los”. Toque perto da borda e perto do centro. Faça duas contagens diferentes virarem a duração de dois rufos de tambor.',
+      'Vou marcar a passagem de um rufo para o outro com ____.',
+    ],
+    plate: [
+      'Prato de jantar, conheça o girassol.',
+      'Coloque bolinhas de papel num prato. Gire o prato um pouco mais de um terço de volta a cada vez, pondo cada bolinha mais longe do centro.',
+      'A flor do meu prato precisa de ____ no miolo.',
+    ],
+    storm: [
+      'Tempestade na previsão das sementes',
+      'Escolha “Três oitavos de volta”. Pressione “+0,01°” dez vezes. Narre as mudanças no desenho como se fossem o tempo numa cidade bem pequena.',
+      'A previsão para hoje à noite indica grandes chances de ____.',
+    ],
+    wall: [
+      'Um padrão que transborda da parede',
+      'Arraste “Giro entre sementes” até achar um padrão de papel de parede. Desenhe um cantinho dele. Que partes continuariam pelo teto?',
+      'Eu deixaria ____ subir até o teto.',
+    ],
+  },
   eyebrow: 'ÂNGULO DE OURO',
   name: 'O ângulo secreto do girassol',
   tagline: 'Gire um pouco, solte uma semente, repita. Só um ângulo faz um girassol.',

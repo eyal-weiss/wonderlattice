@@ -1,5 +1,37 @@
 /* La escalera del sonido · palabras para el visitante (es). */
 Wonderlattice.defineText('stairs', 'es', {
+  invitations: {
+    lift: [
+      'Tus dedos acaban de subir a un ascensor sin fin.',
+      'En silencio, haz caminar dos dedos por un tramo corto de mesa. Esconde su regreso tras la otra mano y repite para que solo se vea la subida.',
+      'Cuando por fin se abran las puertas del ascensor, espero encontrar ____.',
+    ],
+    ghost: [
+      'Sin sonido. ¿Y sigue subiendo?',
+      'Deja el sonido apagado y elige «La escalera sin fin». Sigue con el dedo un punto que sube y salta a otro cuando el tuyo se desvanezca.',
+      'Mi escalera silenciosa tiene un aire de ____.',
+    ],
+    slide: [
+      'Diseña un tobogán sin último piso',
+      'Elige «La rampa sin fin». Sigue el movimiento alrededor del círculo sin sonido o a bajo volumen. Dibuja un tobogán de parque en bucle que esconda el viaje de vuelta arriba.',
+      'La subida de regreso desaparece tras ____.',
+    ],
+    pair: [
+      'Un viaje, dos sentidos',
+      'Escoge notas opuestas en el círculo. Traza dos caminos entre ellas. Inventa un letrero que diga «sube» hacia un lado y «baja» hacia el otro.',
+      'Mi letrero cambia de sentido cuando ____.',
+    ],
+    drop: [
+      'Sorprende a la escalera perdiendo su disfraz.',
+      'Elige «Quita el truco». Sigue el punto brillante con la mirada. Inventa un gesto para atraparlo cuando vuelva a caer. El sonido es opcional.',
+      'Atrapo la nota que cae con ____.',
+    ],
+    knock: [
+      'Dale a cada regreso un gesto secreto.',
+      'Elige «La escalera sin fin» y baja los «Escalones por segundo». Date golpecitos en la rodilla cuando cambien las notas en pantalla y añade un adorno cuando vuelva la nota inicial.',
+      'Mi adorno secreto de bienvenida significa ____.',
+    ],
+  },
   eyebrow: 'SONIDO · ILUSIÓN',
   name: 'La escalera del sonido',
   tagline: 'Una escala que sube escalón tras escalón, y nunca llega más alto.',

@@ -1,5 +1,37 @@
 /* A escada do som · palavras para o visitante (pt). */
 Wonderlattice.defineText('stairs', 'pt', {
+  invitations: {
+    lift: [
+      'Seus dedos acabam de entrar num elevador sem fim.',
+      'Em silêncio, faça dois dedos subirem andando um trechinho da mesa. Esconda a volta deles com a outra mão e repita, para que só a subida pareça visível.',
+      'Quando as portas do elevador enfim se abrirem, espero encontrar ____.',
+    ],
+    ghost: [
+      'Sem som. Ainda está subindo?',
+      'Deixe o som desligado e escolha “A escada sem fim”. Siga com o dedo um ponto que sobe e passe para outro sempre que o seu sumir de vista.',
+      'Minha escada silenciosa tem um clima de ____.',
+    ],
+    slide: [
+      'Crie um escorregador sem andar final',
+      'Escolha “O glissando sem fim”. Acompanhe o movimento em volta do círculo com o som desligado ou baixo. Desenhe um escorregador de parquinho em looping que esconda o caminho de volta para o alto.',
+      'A subida de volta desaparece atrás de ____.',
+    ],
+    pair: [
+      'Uma viagem, dois sentidos',
+      'Escolha notas opostas no círculo. Trace dois caminhos entre elas. Invente uma placa que diga “sobe” para um lado e “desce” para o outro.',
+      'Minha placa muda de sentido quando ____.',
+    ],
+    drop: [
+      'Flagre a escada perdendo o disfarce.',
+      'Escolha “Tirar o truque”. Siga o ponto brilhante com os olhos. Invente um gesto para apanhá-lo quando ele cair de volta. O som é opcional.',
+      'Eu apanho a nota que cai com ____.',
+    ],
+    knock: [
+      'Dê a cada volta para casa um gesto secreto.',
+      'Escolha “A escada sem fim” e diminua os “Degraus por segundo”. Dê tapinhas no joelho quando as notas mudarem na tela e faça um floreio quando a nota inicial voltar.',
+      'Meu floreio secreto de volta para casa quer dizer ____.',
+    ],
+  },
   eyebrow: 'SOM · ILUSÃO',
   name: 'A escada do som',
   tagline: 'Uma escala que sobe degrau após degrau, e nunca fica mais aguda.',

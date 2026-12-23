@@ -1,5 +1,37 @@
 /* Who asks wins · visitor-facing words (English). */
 Wonderlattice.defineText('matching', 'en', {
+  invitations: {
+    wishes: [
+      'Lost mitten seeks a second life',
+      'Pair three lost things with three new owners on paper. Give each a wish list. Draw a line where a thing and owner would both rather swap.',
+      'My mitten wants an owner who ____.',
+    ],
+    plot: [
+      'A red line crashes the club fair.',
+      'Tap a student and then a club to make a pair. Keep pairing until a red line appears. Act out the conversation at its two ends.',
+      'I would leave a perfectly nice club for one offering ____.',
+    ],
+    cheer: [
+      'The asking flips. Cheer or sympathetic sigh?',
+      'Choose “Opposite wishes.” Follow one student through a swap of who asks. Invent a tiny cheer or sigh for each club they land in.',
+      'I’ll greet the second club with ____.',
+    ],
+    thumbs: [
+      'Breaking news at the club fair',
+      'Choose “One shared ranking.” Press “Swap who asks” and watch the pairs settle again. Write tomorrow’s headline about the great non-event.',
+      'My headline begins “Six clubs, ____.”',
+    ],
+    diary: [
+      'One student. Two possible club lives.',
+      'Choose “Tangled wishes.” Turn on “Mark every stable partner.” Find a student with two possible clubs and start a diary entry for each.',
+      'Both versions of my diary begin with ____.',
+    ],
+    hunch: [
+      'Make a badge for a club that doesn’t exist',
+      'Press “New wishes.” Pick a club shape and draw a badge around it. What could it offer to attract a student who ranks it last?',
+      'The badge promises ____.',
+    ],
+  },
   eyebrow: 'FAIR PAIRS',
   name: 'Who asks wins',
   tagline:

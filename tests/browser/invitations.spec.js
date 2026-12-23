@@ -13,6 +13,12 @@ const rooms = [
   'dragon',
   'fireflies',
   'arch',
+  'sunflower',
+  'cube',
+  'maps',
+  'matching',
+  'stairs',
+  'blocks',
 ];
 
 test('draw a full round before repeating, look back, and leave other rooms alone', async ({ page }) => {
@@ -137,6 +143,12 @@ test('instructions stay with the experiment on a phone and can be dismissed', as
     dragon: 'dance',
     fireflies: 'rebel',
     arch: 'doorway',
+    sunflower: 'brooch',
+    cube: 'dance',
+    maps: 'postcard',
+    matching: 'plot',
+    stairs: 'ghost',
+    blocks: 'skyline',
   })) {
     await page.goto('/#room=' + id + '&idea=' + key);
     await expect(page.locator('body')).toHaveAttribute('data-room', id);
@@ -224,4 +236,15 @@ test('switching the wave view refreshes settings without erasing the choice', as
   expect(await page.evaluate(() => window.__clipboard.at(-1))).toBe(
     'my silent mark\n\n' + (await preview.textContent()),
   );
+});
+
+test('moving the top block updates the overhang in the prompt settings', async ({ page }) => {
+  await page.goto('/?lang=en#room=blocks&idea=skyline');
+  await page.locator('#invite-explore').click();
+  await page.locator('#invite-ai').click();
+  const preview = page.locator('#invite-settings');
+  await expect(preview).toBeVisible();
+  const before = await preview.innerText();
+  await page.locator('#scene-canvas').press('ArrowRight');
+  await expect(preview).not.toHaveText(before);
 });
