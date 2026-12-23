@@ -544,6 +544,11 @@
     connection: { html: t.connection.html, go: 'waves', label: t.connection.label },
 
     // storm is a percentage; top and bottom hold the picture (see model.pack); seed picks the storm.
+    awayIdeas: ['copies'],
+    invitationStart: (s) =>
+      [t.codeLabel + ' ' + t.codes[s.code], t.stormLabel + ' ' + s.storm.toLocaleString(W.numberLocale) + '%'].join(
+        '\n',
+      ),
     defaults: { storm: 4, code: 0, seed: 8, ...model.pack(PICTURES.heart) },
     ranges: {
       storm: [0, 20],

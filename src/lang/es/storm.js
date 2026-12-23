@@ -1,4 +1,36 @@
 Wonderlattice.defineText('storm', 'es', {
+  invitations: {
+    postage: [
+      '¿Puede una estampilla sobrevivir a una tormenta?',
+      'Elige «Borrar» y dibuja una estampilla diminuta. Selecciona «El truco de Hamming» y presiona «Enviar de nuevo». Rediseña un detalle para que tu estampilla se reconozca mejor.',
+      'Lo que mi estampilla tiene que decir sí o sí es ____.',
+    ],
+    mood: [
+      'El clima está retocando tu sonrisa.',
+      'Elige «Sonrisa» y «Sin protección». Sube «Fuerza de la tormenta» poco a poco y caza el momento en que la cara que llega parece cambiar de humor.',
+      'Esa nueva expresión tiene cara de querer ____.',
+    ],
+    alien: [
+      '¿Cómo haría la maleta un marciano?',
+      'Elige «Marciano». Cambia de «Sin protección» a «Repetirlo tres veces». Inspírate en cómo cambia «Bits enviados» para dibujar dos maletas muy distintas.',
+      'Con gusto enviaría bits extra para proteger ____.',
+    ],
+    detective: [
+      'Termina el dibujo que empezó la tormenta',
+      'Elige «Un bit de paridad» y presiona «Enviar de nuevo». Busca un bloque discontinuo. Si no aparece ninguno, sube «Fuerza de la tormenta». Dibuja un reemplazo sorprendente.',
+      'Dentro de ese pedacito voy a esconder ____.',
+    ],
+    compass: [
+      'Deja que una flecha averiada te sugiera tu próximo paso.',
+      'Elige «Borrar», dibuja una flecha y envíala con «Sin protección». Mira hacia dónde apunta al llegar, o hacia dónde parece apuntar, y busca algo interesante por allí.',
+      'Mi brújula tormentosa me invita a ____.',
+    ],
+    copies: [
+      'Tres copias protegen un patrón secreto',
+      'Dibuja tres filas idénticas de puntos y rayas. Cambia una marca. Dale las filas a alguien para que las repare, o esconde un error distinto en cada columna.',
+      'El mensaje que yo guardaría por triplicado es ____.',
+    ],
+  },
   eyebrow: 'CORRECCIÓN DE ERRORES',
   name: 'Un dibujo en medio de la tormenta',
   tagline: 'Unos pocos bits extra, bien pensados, permiten que un dibujo se repare solo.',

@@ -1,5 +1,37 @@
 /* Rodas quadradas, viagem suave · palavras para o visitante (pt). */
 Wonderlattice.defineText('wheels', 'pt', {
+  invitations: {
+    cargo: [
+      'Entrega especial. Um suflê extremamente nervoso.',
+      'Escolha “Rodas quadradas”. Observe os dois copos de água. Rabisque um pacote tão delicado que só um dos carrinhos conseguiria entregar.',
+      'Minha carga é ____, então essa entrega precisa mesmo de uma estrada só dela.',
+    ],
+    flower: [
+      'Uma roda-flor está asfaltando a rota panorâmica.',
+      'Escolha “Sua própria roda” e comece com “Flor”. Arraste um ponto, veja a estrada mudar de forma e decida aonde essa rota diferente deve levar.',
+      'Essa estrada recém-asfaltada vai até ____.',
+    ],
+    breakfast: [
+      'Um ovo sai para um passeio panorâmico',
+      'Escolha “Sua própria roda” e comece com “Ovo”. Trace a estrada com o dedo. Rabisque a marca que ela deixaria numa tira de torrada.',
+      'Vou rechear as baixadas com ____.',
+    ],
+    rebel: [
+      'Um ponto rebelde muda a estrada toda',
+      'Escolha “Sua própria roda” e comece com “Círculo”. Arraste um ponto para fora. Crie uma placa de estrada para a lombada que você acabou de fazer.',
+      'Ao lado dessa lombada esquisita eu colocaria ____.',
+    ],
+    palm: [
+      'Toque a estrada com a palma da mão',
+      'Aperte “Outra roda” e trace a estrada dela no ar. Transforme as curvas numa dança das mãos ou numa melodia. Tente de novo com outra roda.',
+      'Para marcar o ponto mais alto, eu vou ____.',
+    ],
+    sock: [
+      'Agora o carrinho de entregas é você',
+      'Equilibre uma meia dobrada nas costas da mão. Faça o cotovelo subir e descer, mas mantenha o pacote nivelado. Invente um caminho de volta com mais solavancos.',
+      'Meu pacote de meia bamboleante esconde em segredo ____.',
+    ],
+  },
   eyebrow: 'ESTRADAS E RODAS',
   name: 'Rodas quadradas, viagem suave',
   tagline:

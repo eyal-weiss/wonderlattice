@@ -1,4 +1,36 @@
 Wonderlattice.defineText('heart', 'fr', {
+  invitations: {
+    duet: [
+      'Deux petits coups lancent un duo',
+      'Désactivez « Stimulateur dans le coin ». Quand la nappe s’est calmée, touchez deux endroits coup sur coup. Donnez à chaque onde un geste de la main et laissez-les se rencontrer.',
+      'Au point de rencontre, mon duo a besoin de ____.',
+    ],
+    twirl: [
+      'Votre onde part dans une vrille théâtrale.',
+      'Glissez à travers une onde en route pour la briser. Suivez du poignet un bord qui s’enroule et inventez un pas de danse à partir de son trajet.',
+      'Ce pas est fait pour une soirée ____.',
+    ],
+    nap: [
+      'Une pause qui se joue',
+      'Désactivez « Stimulateur dans le coin » et allongez « Temps de récupération ». Touchez un même endroit à des intervalles différents. Faites un rythme avec les pauses qui laissent passer de nouveaux anneaux.',
+      'Entre deux petits coups, je vais ____.',
+    ],
+    garden: [
+      'Plantez quelque chose là où les ondes se percutent.',
+      'Désactivez « Stimulateur dans le coin » et touchez les trois sommets d’un triangle. Regardez les anneaux se rencontrer, puis imaginez un jardin le long de leurs lignes de collision.',
+      'La première chose qui pousse dans mon jardin d’ondes, c’est ____.',
+    ],
+    knock: [
+      'Toc, toc. L’onde a une livraison.',
+      'Désactivez « Stimulateur dans le coin ». Touchez près d’un bord. Écrivez un message de quatre mots capable de traverser la nappe avant que l’onde atteigne l’autre côté.',
+      'Le premier mot de mon message est ____.',
+    ],
+    shoulder: [
+      'Envoyez une vaguelette paresseuse le long du bras.',
+      'Bougez l’épaule, puis le coude, le poignet et les doigts, en laissant chacun se reposer après son tour. Essayez avec l’autre bras ou passez le mouvement à quelqu’un.',
+      'Ma prochaine ondulation de tout le corps partira de ____.',
+    ],
+  },
   eyebrow: 'MILIEUX EXCITABLES',
   name: 'Un battement qui voyage',
   tagline: 'Touchez une nappe de cellules et une onde s’élance. Brisez-la, et elle s’enroule en spirale.',

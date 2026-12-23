@@ -126,6 +126,18 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'motion' },
 
+    awayIdeas: ['souvenir'],
+    invitationStart: (s) =>
+      [
+        t.twists + ' ' + t.twistOptions[s.twists],
+        t.width + ' ' + s.width.toLocaleString(W.numberLocale),
+        t.zoom + ' ' + s.zoom.toLocaleString(W.numberLocale) + '×',
+        s.spin && t.spin,
+        s.walk && t.walk,
+        s.edges && t.edges,
+      ]
+        .filter(Boolean)
+        .join('\n'),
     defaults: { twists: 1, width: 0.46, spin: true, edges: false, walk: true, zoom: 1 },
     ranges: { twists: [0, 2, 'integer'], width: [0.2, 0.65], zoom: [0.75, 1.3] },
     defaultPreset: 1,

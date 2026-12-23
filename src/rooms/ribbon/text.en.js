@@ -1,5 +1,37 @@
 /* Where is the other side? · visitor-facing words (English). */
 Wonderlattice.defineText('ribbon', 'en', {
+  invitations: {
+    trail: [
+      'A breadcrumb trail with no end',
+      'Choose “One half-twist” and turn on “Highlight the edges.” Trace the edge in the air, pausing wherever your traveler deserves a treat.',
+      'At the most surprising bend, my traveler finds ____.',
+    ],
+    scarf: [
+      'Skinny scarf or enormous parade banner?',
+      'Choose “One half-twist” and adjust “Ribbon width.” Sketch a costume that uses the twist to hide a color until you turn around.',
+      'The hidden color appears when I ____.',
+    ],
+    hideout: [
+      'Where would you tuck a tiny secret?',
+      'Compare “No twist” with “A full twist.” Turn each view until you find a hiding place. Draw a treasure map from the other side.',
+      'I’m hiding ____ just beyond that curve.',
+    ],
+    slide: [
+      'One change of angle opens a water park.',
+      'Use “Look closer” and drag the ribbon around. Find a view that resembles a marvelous slide, then plan your imaginary ride with one fingertip.',
+      'At the bottom of my slide is ____.',
+    ],
+    dance: [
+      'Give each edge its own dance move',
+      'Choose “A full twist” and turn on “Highlight the edges.” Let each hand follow one edge in a slow air dance.',
+      'My two-handed dance would be perfect for ____.',
+    ],
+    souvenir: [
+      'Mail a letter to the other side',
+      'Give a paper strip half a twist and tape the ends together. Draw a trail down the middle until it meets itself. Add a mailbox halfway.',
+      'The first letter in that mailbox says ____.',
+    ],
+  },
   concept: 'Möbius strip',
   playQuestion: 'How many sides can a strip of paper have?',
   eyebrow: 'TOPOLOGY · 3D',

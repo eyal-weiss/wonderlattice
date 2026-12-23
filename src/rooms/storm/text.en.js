@@ -1,5 +1,37 @@
 /* Visitor-facing English for the storm room. Other languages: text.<lang>.js (docs/TRANSLATING.md). */
 Wonderlattice.defineText('storm', 'en', {
+  invitations: {
+    postage: [
+      'Can a stamp survive a storm?',
+      'Choose “Clear” and draw a tiny postage stamp. Select “Hamming’s trick” and press “Send again.” Redesign one detail to make your stamp easier to recognize.',
+      'The one thing my stamp absolutely has to say is ____.',
+    ],
+    mood: [
+      'The weather is editing your smile.',
+      'Pick “Smile” and “No protection.” Raise “Storm strength” a little at a time, watching for the moment the arriving face seems to change its mood.',
+      'That new expression looks ready to ____.',
+    ],
+    alien: [
+      'How would an alien pack for the trip?',
+      'Pick “Alien.” Switch from “No protection” to “Say it three times.” Use the change in “Bits sent” to sketch two very different suitcases.',
+      'I’d happily send extra bits to protect ____.',
+    ],
+    detective: [
+      'Finish the picture the storm started',
+      'Choose “One parity bit” and press “Send again.” Look for a dashed patch. If none appear, raise “Storm strength.” Sketch a surprising replacement.',
+      'Inside that little patch I’ll hide ____.',
+    ],
+    compass: [
+      'Let a damaged arrow suggest your next move.',
+      'Choose “Clear,” draw an arrow, and send it with “No protection.” Look where the arrival points, or where it seems to point, and seek something interesting there.',
+      'My stormy compass is inviting me to ____.',
+    ],
+    copies: [
+      'Three copies guard a secret pattern',
+      'Draw three identical rows of dots and dashes. Change one mark. Give the rows to someone to repair, or hide a different mistake in each column.',
+      'The message I’d keep in triplicate is ____.',
+    ],
+  },
   eyebrow: 'ERROR CORRECTION',
   name: 'Send a picture through a storm',
   tagline: 'A few clever extra bits let a picture repair itself.',

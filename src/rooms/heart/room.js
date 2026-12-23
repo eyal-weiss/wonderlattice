@@ -235,6 +235,11 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'fingerprint' },
 
+    awayIdeas: ['shoulder'],
+    invitationStart: (s) =>
+      [t.recovery + ' ' + s.recovery.toLocaleString(W.numberLocale) + '×', s.pacemaker && t.pacemaker]
+        .filter(Boolean)
+        .join('\n'),
     defaults: { start: 0, recovery: 1, pacemaker: true },
     ranges: { start: [0, 2, 'integer'], recovery: [0.6, 1.6] },
     defaultPreset: 0,

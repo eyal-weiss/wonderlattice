@@ -1,4 +1,36 @@
 Wonderlattice.defineText('ribbon', 'fr', {
+  invitations: {
+    trail: [
+      'Une piste de miettes sans fin',
+      'Choisissez « Une demi-torsion » et activez « Surligner les bords ». Suivez le bord du doigt dans les airs, en faisant une pause partout où votre voyageur mérite une friandise.',
+      'Au virage le plus surprenant, mon voyageur trouve ____.',
+    ],
+    scarf: [
+      'Écharpe toute fine ou immense banderole de défilé ?',
+      'Choisissez « Une demi-torsion » et réglez « Largeur du ruban ». Dessinez un costume qui profite de la torsion pour cacher une couleur jusqu’à ce que vous fassiez demi-tour.',
+      'La couleur cachée apparaît quand je ____.',
+    ],
+    hideout: [
+      'Où glisseriez-vous un minuscule secret ?',
+      'Comparez « Sans torsion » et « Une torsion complète ». Tournez chaque vue jusqu’à trouver une cachette. Dessinez une carte au trésor vue de l’autre côté.',
+      'Je cache ____ juste après ce virage.',
+    ],
+    slide: [
+      'Changez d’angle, et un parc aquatique ouvre ses portes.',
+      'Utilisez « Regarder de plus près » et faites glisser le ruban. Trouvez une vue qui ressemble à un toboggan fabuleux, puis offrez-vous une descente imaginaire du bout du doigt.',
+      'En bas de mon toboggan, il y a ____.',
+    ],
+    dance: [
+      'À chaque bord son pas de danse',
+      'Choisissez « Une torsion complète » et activez « Surligner les bords ». Faites suivre un bord à chaque main dans une lente danse aérienne.',
+      'Ma danse à deux mains serait parfaite pour ____.',
+    ],
+    souvenir: [
+      'Postez une lettre de l’autre côté',
+      'Donnez une demi-torsion à une bande de papier et scotchez les deux bouts ensemble. Tracez un chemin au milieu jusqu’à ce qu’il se rejoigne. Ajoutez une boîte aux lettres à mi-parcours.',
+      'La première lettre dans cette boîte dit ____.',
+    ],
+  },
   concept: 'Ruban de Möbius',
   playQuestion: 'Combien de faces une bande de papier peut-elle avoir ?',
   eyebrow: 'TOPOLOGIE · 3D',

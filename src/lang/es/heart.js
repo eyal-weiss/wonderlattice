@@ -1,4 +1,36 @@
 Wonderlattice.defineText('heart', 'es', {
+  invitations: {
+    duet: [
+      'Dos toques arrancan un dúo',
+      'Desactiva «Marcapasos en la esquina». Cuando la lámina se calme, toca dos puntos, uno justo después del otro. Dale a cada onda un gesto con la mano y deja que se encuentren.',
+      'En el punto de encuentro, mi dúo necesita ____.',
+    ],
+    twirl: [
+      'A tu onda le salió un giro de lo más dramático.',
+      'Arrastra a través de una onda en movimiento para romperla. Sigue con la muñeca un borde que se enrosca e inventa un paso de baile con su recorrido.',
+      'Este paso pide una fiesta de ____.',
+    ],
+    nap: [
+      'Una pausa que puedes tocar como música',
+      'Desactiva «Marcapasos en la esquina» y alarga «Tiempo de recuperación». Toca un mismo punto a distintos intervalos. Convierte en ritmo las pausas que dejan pasar nuevos anillos.',
+      'Entre toque y toque voy a ____.',
+    ],
+    garden: [
+      'Planta algo donde chocan las ondas.',
+      'Desactiva «Marcapasos en la esquina» y toca las tres puntas de un triángulo. Mira cómo se encuentran los anillos e imagina un jardín a lo largo de las líneas donde chocan.',
+      'Lo primero que crece en mi jardín de ondas es ____.',
+    ],
+    knock: [
+      'Toc, toc. La onda trae un envío.',
+      'Desactiva «Marcapasos en la esquina». Toca cerca de un borde. Escribe un mensaje de cuatro palabras que logre cruzar la lámina antes de que la onda llegue al otro lado.',
+      'La primera palabra de mi mensaje es ____.',
+    ],
+    shoulder: [
+      'Manda una onda perezosa por tu brazo.',
+      'Mueve el hombro, luego el codo, la muñeca y los dedos, dejando que cada parte descanse después de su turno. Prueba con el otro brazo o pásale el movimiento a alguien más.',
+      'Mi próxima onda de cuerpo entero empezará en mi ____.',
+    ],
+  },
   eyebrow: 'MEDIOS EXCITABLES',
   name: 'Un latido que viaja',
   tagline: 'Toca una lámina de células y sale una onda. Rómpela y se enrosca en una espiral.',

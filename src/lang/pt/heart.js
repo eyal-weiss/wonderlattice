@@ -1,4 +1,36 @@
 Wonderlattice.defineText('heart', 'pt', {
+  invitations: {
+    duet: [
+      'Dois toques começam um dueto',
+      'Desative “Marca-passo no canto”. Quando a folha se acalmar, toque em dois pontos, um logo depois do outro. Dê um gesto de mão a cada onda e deixe que se encontrem.',
+      'No ponto de encontro, meu dueto precisa de ____.',
+    ],
+    twirl: [
+      'Sua onda ganhou uma reviravolta dramática.',
+      'Arraste através de uma onda viajante para quebrá-la. Acompanhe com o punho uma ponta que se enrola e invente um passo de dança com o caminho que ela faz.',
+      'Esse passo nasceu para uma festa de ____.',
+    ],
+    nap: [
+      'Uma pausa que dá para tocar',
+      'Desative “Marca-passo no canto” e aumente “Tempo de recuperação”. Toque num mesmo ponto em intervalos diferentes. Transforme em ritmo as pausas que deixam novos anéis passarem.',
+      'Entre um toque e outro eu vou ____.',
+    ],
+    garden: [
+      'Plante algo onde as ondinhas colidem.',
+      'Desative “Marca-passo no canto” e toque em três pontos que formem um triângulo. Veja os anéis se encontrarem e imagine um jardim ao longo das linhas de colisão.',
+      'A primeira coisa que brota no meu jardim de ondinhas é ____.',
+    ],
+    knock: [
+      'Toc, toc. A onda tem uma entrega.',
+      'Desative “Marca-passo no canto”. Toque perto de uma beirada. Escreva uma mensagem de quatro palavras que consiga atravessar a folha antes que a onda chegue ao outro lado.',
+      'A primeira palavra da minha mensagem é ____.',
+    ],
+    shoulder: [
+      'Mande uma onda preguiçosa braço abaixo.',
+      'Mexa o ombro, depois o cotovelo, o punho e os dedos, deixando cada parte relaxar depois da sua vez. Tente com o outro braço ou passe o movimento para alguém.',
+      'Minha próxima onda de corpo inteiro vai começar por ____.',
+    ],
+  },
   eyebrow: 'MEIOS EXCITÁVEIS',
   name: 'Um batimento que viaja',
   tagline: 'Toque numa folha de células e uma onda se espalha. Quebre-a, e ela se enrola numa espiral.',

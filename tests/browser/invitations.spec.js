@@ -1,25 +1,32 @@
 import { test, expect } from './helpers.js';
 
-const rooms = [
-  'motion',
-  'flock',
-  'rhythm',
-  'loom',
-  'dice',
-  'traffic',
-  'tiles',
-  'cake',
-  'waves',
-  'dragon',
-  'fireflies',
-  'arch',
-  'sunflower',
-  'cube',
-  'maps',
-  'matching',
-  'stairs',
-  'blocks',
-];
+const examples = {
+  flock: 'orchestra',
+  motion: 'emblem',
+  loom: 'signature',
+  rhythm: 'duet',
+  traffic: 'neighbors',
+  dice: 'reversal',
+  tiles: 'crowd',
+  cake: 'handoff',
+  waves: 'signature',
+  dragon: 'dance',
+  fireflies: 'rebel',
+  arch: 'doorway',
+  sunflower: 'brooch',
+  cube: 'dance',
+  maps: 'postcard',
+  matching: 'plot',
+  stairs: 'ghost',
+  blocks: 'skyline',
+  galton: 'dunes',
+  storm: 'postage',
+  ribbon: 'trail',
+  heart: 'duet',
+  flavours: 'supper',
+  wheels: 'cargo',
+};
+const rooms = Object.keys(examples);
 
 test('draw a full round before repeating, look back, and leave other rooms alone', async ({ page }) => {
   await page.goto('/#room=flock');
@@ -128,43 +135,29 @@ for (const lang of ['en', 'he', 'ar', 'es', 'fr', 'pt']) {
   });
 }
 
-test('instructions stay with the experiment on a phone and can be dismissed', async ({ page }) => {
-  await page.setViewportSize({ width: 375, height: 785 });
-  for (const [id, key] of Object.entries({
-    flock: 'orchestra',
-    motion: 'emblem',
-    loom: 'signature',
-    rhythm: 'duet',
-    traffic: 'neighbors',
-    dice: 'reversal',
-    tiles: 'crowd',
-    cake: 'handoff',
-    waves: 'signature',
-    dragon: 'dance',
-    fireflies: 'rebel',
-    arch: 'doorway',
-    sunflower: 'brooch',
-    cube: 'dance',
-    maps: 'postcard',
-    matching: 'plot',
-    stairs: 'ghost',
-    blocks: 'skyline',
-  })) {
-    await page.goto('/#room=' + id + '&idea=' + key);
-    await expect(page.locator('body')).toHaveAttribute('data-room', id);
-    await page.locator('#invite-explore').press('Enter');
-    await expect(page.locator('dialog[open]')).toHaveCount(0);
-    await expect(page.locator('#invite-choice')).toBeVisible();
-    await expect(page.locator('#invite-prompt')).toBeHidden();
-    await page.locator('#invite-try').press('Enter');
-    await expect(page.locator('#invite-reminder')).toBeFocused();
-    await expect(page.locator('#invite-reminder')).toBeInViewport();
-    await expect(page.locator('main:visible .drawing canvas')).toBeInViewport();
-    await page.locator('#invite-close').click();
-    await expect(page.locator('#invite-guide')).toBeHidden();
-    await expect(page.locator('#invite-activity')).toBeVisible();
-  }
-});
+// Keep the phone checks short as more rooms gain invitations.
+for (let start = 0; start < rooms.length; start += 12) {
+  const group = rooms.slice(start, start + 12);
+  test('instructions stay with the drawing and can be dismissed on a phone, from ' + group[0], async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 785 });
+    for (const id of group) {
+      const key = examples[id];
+      await page.goto('/#room=' + id + '&idea=' + key);
+      await expect(page.locator('body')).toHaveAttribute('data-room', id);
+      await page.locator('#invite-explore').press('Enter');
+      await expect(page.locator('dialog[open]')).toHaveCount(0);
+      await expect(page.locator('#invite-choice')).toBeVisible();
+      await expect(page.locator('#invite-prompt')).toBeHidden();
+      await page.locator('#invite-try').press('Enter');
+      await expect(page.locator('#invite-reminder')).toBeFocused();
+      await expect(page.locator('#invite-reminder')).toBeInViewport();
+      await expect(page.locator('main:visible .drawing canvas')).toBeInViewport();
+      await page.locator('#invite-close').click();
+      await expect(page.locator('#invite-guide')).toBeHidden();
+      await expect(page.locator('#invite-activity')).toBeVisible();
+    }
+  });
+}
 
 test('paper activities stay in place and a draft lasts through a second draw', async ({ page }) => {
   await page.goto('/#room=flock&idea=chorus');
@@ -247,4 +240,19 @@ test('moving the top block updates the overhang in the prompt settings', async (
   const before = await preview.innerText();
   await page.locator('#scene-canvas').press('ArrowRight');
   await expect(preview).not.toHaveText(before);
+});
+
+test('settings follow the selected Galton experiment without changing the visitor’s text', async ({ page }) => {
+  await page.goto('/?lang=en#room=galton&idea=sled');
+  await page.locator('#invite-explore').click();
+  await page.locator('#invite-ai').click();
+  const preview = page.locator('#invite-settings');
+  await expect(preview).toContainText('Rows of pegs');
+  await page.locator('#invite-prompt').fill('a moonlit hill');
+  await page.locator('#scene-controls [data-view="1"]').click();
+  await expect(preview).toContainText('Throws in each average');
+  await page.locator('#scene-controls [data-view="2"]').click();
+  await expect(preview).toContainText('Spins in each average');
+  await expect(preview).not.toContainText('Rows of pegs');
+  await expect(page.locator('#invite-prompt')).toHaveValue('a moonlit hill');
 });

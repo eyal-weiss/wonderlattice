@@ -1,5 +1,37 @@
 /* Roues carrées, trajet en douceur · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('wheels', 'fr', {
+  invitations: {
+    cargo: [
+      'Livraison spéciale. Un soufflé extrêmement nerveux.',
+      'Choisissez « Roues carrées ». Observez les deux verres d’eau. Dessinez un colis si fragile qu’un seul des deux chariots pourrait le livrer.',
+      'Je transporte ____, alors cette livraison exige absolument sa propre route.',
+    ],
+    flower: [
+      'Une roue fleur pave la route touristique.',
+      'Choisissez « Votre propre roue » et partez de « Fleur ». Faites glisser un point et regardez la route changer de forme, puis décidez où mènera cet itinéraire insolite.',
+      'Cette route fraîchement pavée file vers ____.',
+    ],
+    breakfast: [
+      'Un œuf prend le chemin des écoliers',
+      'Choisissez « Votre propre roue » et partez de « Œuf ». Suivez la route du doigt. Dessinez le motif qu’elle laisserait sur une tartine grillée.',
+      'Je remplirai les creux avec ____.',
+    ],
+    rebel: [
+      'Un point rebelle change toute la route',
+      'Choisissez « Votre propre roue » et partez de « Cercle ». Tirez un point vers l’extérieur. Imaginez un panneau pour la bosse que vous venez de créer.',
+      'À côté de cette drôle de bosse, je mettrais ____.',
+    ],
+    palm: [
+      'Jouez la route avec la paume',
+      'Appuyez sur « Une autre roue » et tracez sa route dans les airs. Transformez les courbes en danse des mains ou en petit air de musique. Recommencez avec une autre roue.',
+      'Je marquerai le point le plus haut en ____.',
+    ],
+    sock: [
+      'Le chariot de livraison, c’est vous',
+      'Posez une chaussette pliée en équilibre sur le dos de la main. Faites monter et descendre le coude tout en gardant le colis bien à plat. Inventez un trajet retour plus cahoteux.',
+      'Mon colis-chaussette tout branlant contient en secret ____.',
+    ],
+  },
   eyebrow: 'ROUTES ET ROUES',
   name: 'Roues carrées, trajet en douceur',
   tagline:

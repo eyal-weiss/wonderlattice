@@ -831,6 +831,8 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'compress' },
 
+    awayIdeas: ['palette'],
+    invitationStart: (s) => t.blanks + ' ' + s.blanks + '%',
     defaults: { ...DEFAULTS },
     ranges: { seed: [1, 999999, 'integer'], blanks: [0, 90, 'integer'], likes: [0, 3 ** M.FOODS - 1, 'integer'] },
     defaultPreset: 0,

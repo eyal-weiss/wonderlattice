@@ -1,5 +1,37 @@
 /* A máquina que descobriu os sabores · palavras para o visitante (pt). */
 Wonderlattice.defineText('flavours', 'pt', {
+  invitations: {
+    supper: [
+      'Cozinhe para uma visita que nunca existiu',
+      'Invente alguém para jantar e toque nas comidas para mostrar do que essa pessoa gosta ou não. Monte o jantar em torno de uma escolha de “Sugestões para você”.',
+      'O toque final inesperado da minha visita é ____.',
+    ],
+    bridge: [
+      'Duas comidas distantes vão dividir seu piquenique.',
+      'Aperte “Mostrar os traços plantados”. Escolha duas comidas bem distantes no mapa e imagine um prato ou uma dobradinha de piquenique que possa aproximar as duas.',
+      'A ponte deliciosa entre elas é ____.',
+    ],
+    mystery: [
+      'Um cardápio com um prato secreto',
+      'Deslize “Células em branco” em direção a 90%. Ache duas comidas que agora estão juntas no mapa e escreva uma dica de cardápio que sirva para qualquer uma delas.',
+      'Meu cardápio promete um gostinho de ____.',
+    ],
+    rumor: [
+      'Uma comida favorita espalha uma fofoca deliciosa',
+      'Escolha “Paixão por doce”. Marque mais um gosto e veja o que acontece em “Sugestões para você”. Transforme uma sugestão numa surpresa de piquenique.',
+      'O curinga que vai ao meu piquenique é ____.',
+    ],
+    rescue: [
+      'Dê uma segunda chance a uma comida rejeitada.',
+      'Marque duas comidas com “não é para mim” e veja onde ficam no mapa. Invente um preparo diferente que possa animar você a provar uma delas de novo.',
+      'Eu talvez mudasse de ideia se viesse com ____.',
+    ],
+    palette: [
+      'Boas-vindas à Praça da Pipoca',
+      'Desenhe no papel pipoca e mais quatro comidas. Deixe perto umas das outras as que você comeria juntas. Invente um nome para o bairro entre suas duas favoritas.',
+      'Na minha cidade dos petiscos, ____ mora ao lado da pipoca.',
+    ],
+  },
   eyebrow: 'RECOMENDAÇÕES',
   name: 'A máquina que descobriu os sabores',
   tagline: 'Ninguém disse a ela quais comidas são doces. Ela descobriu isso vendo quem gostava do quê.',

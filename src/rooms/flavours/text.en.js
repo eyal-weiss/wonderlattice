@@ -1,5 +1,37 @@
 /* The machine that found flavours · visitor-facing words (English). */
 Wonderlattice.defineText('flavours', 'en', {
+  invitations: {
+    supper: [
+      'Cook for a guest who has never existed',
+      'Invent a dinner guest and tap foods to show their likes and dislikes. Build their supper around a pick from “Suggested for you.”',
+      'My guest’s unexpected finishing touch is ____.',
+    ],
+    bridge: [
+      'Two distant foods are sharing your picnic.',
+      'Press “Show the planted traits.” Choose two foods far apart on the map, then imagine a dish or picnic pairing that could bring them together.',
+      'The delicious bridge between them is ____.',
+    ],
+    mystery: [
+      'A menu with a secret course',
+      'Slide “Blank cells” toward 90%. Find two foods that now sit together on the map and write a menu hint that could mean either one.',
+      'My menu promises a taste of ____.',
+    ],
+    rumor: [
+      'One favorite starts a delicious rumor',
+      'Choose “A sweet tooth.” Try one more like and see what happens under “Suggested for you.” Turn one recommendation into a picnic surprise.',
+      'The wild card coming to my picnic is ____.',
+    ],
+    rescue: [
+      'Give a rejected food a second audition.',
+      'Mark two foods “not for me,” then inspect where they sit on the map. Invent a different preparation that might tempt you to try one again.',
+      'I might reconsider if it arrived with ____.',
+    ],
+    palette: [
+      'Welcome to Popcorn Plaza',
+      'Draw popcorn and four other foods on paper. Put foods you would eat together close to each other. Invent a name for the neighborhood between your two favorites.',
+      'In my snack town, ____ lives next door to popcorn.',
+    ],
+  },
   eyebrow: 'RECOMMENDATIONS',
   name: 'The machine that found flavours',
   tagline: 'Nobody told it which foods are sweet. It worked that out from who liked what.',
