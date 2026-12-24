@@ -25,6 +25,12 @@ const examples = {
   heart: 'duet',
   flavours: 'supper',
   wheels: 'cargo',
+  plane: 'kite',
+  treasure: 'museum',
+  billiards: 'lace',
+  handshakes: 'relay',
+  julia: 'coast',
+  voltage: 'festival',
 };
 const rooms = Object.keys(examples);
 
@@ -255,4 +261,18 @@ test('settings follow the selected Galton experiment without changing the visito
   await expect(preview).toContainText('Spins in each average');
   await expect(preview).not.toContainText('Rows of pegs');
   await expect(page.locator('#invite-prompt')).toHaveValue('a moonlit hill');
+});
+
+test('moving the Julia seed updates the prompt settings and preserves an edit', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/?lang=en#room=julia&idea=coast');
+  await page.locator('#invite-explore').click();
+  await page.locator('#invite-ai').click();
+  const preview = page.locator('#invite-settings');
+  await expect(preview).toContainText('0.745');
+  const draft = page.locator('#invite-prompt');
+  await draft.fill('two editions');
+  await page.locator('#c-cy').press('ArrowUp');
+  await expect(preview).toContainText('0.746');
+  await expect(draft).toHaveValue('two editions');
 });

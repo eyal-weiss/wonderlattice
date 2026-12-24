@@ -1,5 +1,37 @@
 /* A seed for an infinite landscape · visitor-facing words (English). */
 Wonderlattice.defineText('julia', 'en', {
+  invitations: {
+    coast: [
+      'Two editions of an island field guide',
+      'Choose “Rabbit.” Sketch one bit of coastline. Nudge “Seed, up” and sketch it again. Mark a landing spot for each version of the island.',
+      'My field guide tells visitors to bring ____ to the curliest shore.',
+    ],
+    camp: [
+      'Track a wandering point',
+      'Turn on “Show one point’s journey” and tap the big picture. Follow the path with a finger. Draw a trail sign for the next traveler.',
+      'My sign warns travelers about ____.',
+    ],
+    weather: [
+      "Tonight's forecast is scattered island dust.",
+      'Choose Dust and look closely at the specks. Wiggle your fingers like local weather, then sketch or imagine an umbrella for a tiny visitor.',
+      'My island-dust umbrella has a secret ____.',
+    ],
+    dance: [
+      'Let a coastline choreograph your eyebrows.',
+      'Press Walk the edge and let your eyebrows or one hand copy the changing curves. Borrow any move you like, without trying to keep up.',
+      'I will save this coastline move for ____.',
+    ],
+    fork: [
+      'A tree that grows a little differently',
+      'Choose “Dendrite.” Copy a branch onto paper. At a fork, draw what would happen if one branch decided to curl back toward its twin.',
+      'Where the branches almost meet, I’ll tuck ____.',
+    ],
+    doodle: [
+      'One wobbly loop wants to become an island.',
+      'On paper, draw a loop with three bumps. Add smaller bumps onto each one, repeating until your island looks ready for visitors.',
+      'The first boat to my island carries ____.',
+    ],
+  },
   eyebrow: 'FRACTALS',
   name: 'A seed for an infinite landscape',
   tagline: 'One rule, repeated, draws endless coastlines. Move the seed and watch them change.',

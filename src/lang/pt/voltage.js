@@ -1,5 +1,37 @@
 /* Ilumine uma cidade a 100 km · palavras para o visitante (pt). */
 Wonderlattice.defineText('voltage', 'pt', {
+  invitations: {
+    festival: [
+      'Cada janela acesa entra no seu festival',
+      'Escolha “Metade se perde”. Deslize a tensão para um valor mais alto. Conforme as janelas se acendem, acrescente barracas, música ou cantinhos aconchegantes a um festival noturno imaginário.',
+      'Quando a cidade inteira chegar, meu festival vai abrir com ____.',
+    ],
+    mayor: [
+      'Mais metal ou mais tensão, Excelência?',
+      'Compare “Só mais metal” com “Como a rede principal”. Escolha um plano para sua cidade de faz de conta e comemore cortando uma fita invisível.',
+      'Meu discurso na prefeitura começa assim, “Nesta noite escolhemos ____.”',
+    ],
+    tune: [
+      'Dê ao fio brilhante uma trilha sonora secreta.',
+      'Arraste pela escala de tensão. Se quiser, aperte “Ligar o som”, ou fique em silêncio e observe o brilho. Invente uma melodia suave ou uma dança de dedos.',
+      'O show do meu fio brilhante seria perfeito para ____.',
+    ],
+    story: [
+      'Uma janela tem uma história para dormir',
+      'Escolha “CC, anos 1880” e pegue uma casa na cidade escura. Mude para “CA” e aumente a tensão. Conte a história da primeira luz.',
+      'Até a luz chegar, quem mora ao lado na minha história está ____.',
+    ],
+    soften: [
+      'Um céu noturno bordado em duas cores',
+      'Escolha “Metade se perde”. Desenhe a linha brilhante e as janelas em duas cores. Aumente a tensão e decida onde as cores devem trocar de lugar.',
+      'Vou guardar o fio mais brilhante para ____.',
+    ],
+    paper: [
+      'Quem está batendo à janela iluminada?',
+      'Com lápis e papel, desenhe uma cidadezinha com seis janelas. Sombreie em volta de uma delas para que pareça brilhar e depois invente uma festa lá dentro.',
+      'A visita surpresa na minha janela iluminada é ____.',
+    ],
+  },
   eyebrow: 'ALTA TENSÃO',
   name: 'Ilumine uma cidade a 100 km',
   tagline: 'Envie a mesma potência com dez vezes a tensão, e o fio desperdiça cem vezes menos.',

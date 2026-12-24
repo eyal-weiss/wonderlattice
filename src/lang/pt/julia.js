@@ -1,4 +1,36 @@
 Wonderlattice.defineText('julia', 'pt', {
+  invitations: {
+    coast: [
+      'Duas edições do guia de campo de uma ilha',
+      'Escolha “Coelho”. Desenhe um pedacinho do litoral. Dê um empurrãozinho em “Semente, na vertical” e desenhe de novo. Marque um ponto de desembarque em cada versão da ilha.',
+      'Meu guia de campo recomenda levar ____ à praia mais encaracolada.',
+    ],
+    camp: [
+      'Siga a trilha de um ponto andarilho',
+      'Ligue “Mostrar a viagem de um ponto” e toque na imagem grande. Siga o caminho com o dedo. Desenhe uma placa de trilha para quem vier depois.',
+      'Minha placa alerta quem passa sobre ____.',
+    ],
+    weather: [
+      'A previsão para hoje é de poeira de ilhas em pontos isolados.',
+      'Escolha “Poeira” e olhe os grãozinhos bem de perto. Mexa os dedos como o clima local e depois desenhe ou imagine um guarda-chuva para alguém minúsculo que veio visitar.',
+      'Em segredo, meu guarda-chuva antipoeira de ilhas tem ____.',
+    ],
+    dance: [
+      'Deixe um litoral coreografar suas sobrancelhas.',
+      'Aperte “Percorrer a borda” e deixe as sobrancelhas ou uma das mãos imitarem as curvas que mudam. Pegue o passo que quiser, sem tentar acompanhar tudo.',
+      'Vou guardar esse passinho do litoral para ____.',
+    ],
+    fork: [
+      'Uma árvore que cresce um pouquinho diferente',
+      'Escolha “Dendrito”. Copie um galho no papel. Numa bifurcação, desenhe o que aconteceria se um galho resolvesse se enrolar de volta na direção do seu gêmeo.',
+      'Onde os galhos quase se encontram, vou aninhar ____.',
+    ],
+    doodle: [
+      'Um rabisco cheio de voltas quer virar ilha.',
+      'No papel, desenhe uma volta fechada com três calombos. Ponha calombos menores em cada um e repita até sua ilha parecer pronta para receber visitas.',
+      'O primeiro barco para minha ilha leva ____.',
+    ],
+  },
   eyebrow: 'FRACTAIS',
   name: 'Uma semente para uma paisagem infinita',
   tagline: 'Uma regra, repetida, desenha litorais sem fim. Mova a semente e veja como eles mudam.',

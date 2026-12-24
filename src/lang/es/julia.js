@@ -1,4 +1,36 @@
 Wonderlattice.defineText('julia', 'es', {
+  invitations: {
+    coast: [
+      'Dos ediciones de la guía de campo de una isla',
+      'Elige «Conejo». Boceta un trocito de costa. Mueve un pelín «Semilla, en vertical» y dibújalo otra vez. Marca un lugar para desembarcar en cada versión de la isla.',
+      'Mi guía aconseja llevar ____ a la orilla más rizada.',
+    ],
+    camp: [
+      'Sigue la pista a un punto errante',
+      'Activa «Mostrar el viaje de un punto» y toca la imagen grande. Sigue el camino con un dedo. Dibuja una señal de sendero para quien venga después.',
+      'Mi señal pone sobre aviso acerca de ____.',
+    ],
+    weather: [
+      'El pronóstico de esta noche anuncia polvo de isla disperso.',
+      'Elige «Polvo» y mira de cerca las motas. Menea los dedos como si fueran el tiempo local y luego boceta o imagina un paraguas para una visita diminuta.',
+      'Mi paraguas para polvo de isla esconde ____ en secreto.',
+    ],
+    dance: [
+      'Deja que una costa ponga coreografía a tus cejas.',
+      'Pulsa «Recorrer el borde» y deja que tus cejas o una mano copien las curvas cambiantes. Toma prestado el movimiento que quieras, sin intentar seguirle el ritmo.',
+      'Guardaré este paso costero para ____.',
+    ],
+    fork: [
+      'Un árbol que crece un poquito distinto',
+      'Elige «Dendrita». Copia una rama en un papel. En una bifurcación, dibuja qué pasaría si una rama decidiera rizarse hacia su gemela.',
+      'Donde las ramas casi se tocan, esconderé ____.',
+    ],
+    doodle: [
+      'Un garabato tembloroso quiere ser isla.',
+      'En un papel, dibuja un lazo con tres bultos. Añade bultitos a cada uno y repite hasta que tu isla parezca lista para recibir visitas.',
+      'El primer barco a mi isla lleva ____.',
+    ],
+  },
   eyebrow: 'FRACTALES',
   name: 'Una semilla para un paisaje infinito',
   tagline: 'Una regla, repetida, dibuja costas sin fin. Mueve la semilla y mira cómo cambian.',

@@ -817,6 +817,20 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'ribbon' },
 
+    awayIdeas: ['spoon'],
+    invitationStart: (s) =>
+      [
+        t.functionLabel + ' ' + t.functions[s.fn],
+        t.pictureLabel + ' ' + t.pictures[s.picture],
+        t.bendLabel + ' ' + s.bend + '%',
+        s.picture === WING && t.thickLabel + ' ' + s.thick.toLocaleString(W.numberLocale),
+        s.picture === WING && t.camberLabel + ' ' + s.camber.toLocaleString(W.numberLocale),
+        s.picture === WING && s.fn === JOUKOWSKI && s.flow && t.flowLabel,
+        s.picture !== GRID && s.grid && t.gridLabel,
+        t.at + ' ' + t.point(round(s.probeX, 2), round(s.probeY, 2)),
+      ]
+        .filter(Boolean)
+        .join('\n'),
     defaults,
     ranges: {
       fn: [0, FUNCTIONS.length - 1, 'integer'],

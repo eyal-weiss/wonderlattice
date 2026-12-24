@@ -1,5 +1,37 @@
 /* The imperfect treasure detector · visitor-facing words (English). */
 Wonderlattice.defineText('treasure', 'en', {
+  invitations: {
+    museum: [
+      'The Museum of False Alarms',
+      'Choose “Rare treasure” and sweep the island. Dig at beeps until you find sand. Turn a nearby object into an exhibit that explains the false alarm.',
+      'The label under my exhibit reads “____.”',
+    ],
+    crew: [
+      'Choose your square, Captain.',
+      'Sweep the island, then have everyone pick a beeping square and invent a reason. Solo, pick for yourself and a grumpy parrot. Now dig.',
+      'If my square is empty, I will cheerfully ____.',
+    ],
+    quiet: [
+      'What if something never makes a peep?',
+      'Sweep the island and choose a square without a beep. Imagine something the detector missed there, then whisper or write its tiny message.',
+      'My quiet square is keeping ____ safe.',
+    ],
+    partner: [
+      'A second opinion changes the flag',
+      'Choose “Ask a second detector” and sweep. Draw a flag for a square where both detectors beep. Dig, then change one detail to tell the story.',
+      'The symbol that stays on my flag is ____.',
+    ],
+    mystery: [
+      'Two holes, one very short mystery.',
+      'Choose “Treasure everywhere,” sweep and press “Dig every beep.” Pick two dug squares. Connect what you found in a mystery just two sentences long.',
+      'My mystery ends when someone discovers ____.',
+    ],
+    cups: [
+      'One button, three cups and a dubious clue',
+      'Hide a button under a cup and shuffle three cups. Before peeking, write two clues about the hiding place. Make one sound terribly convincing.',
+      'My most suspicious clue begins with ____.',
+    ],
+  },
   eyebrow: 'PROBABILITY',
   name: 'The imperfect treasure detector',
   tagline: 'A detector that is right 95% of the time beeps. Is there treasure? Usually not.',

@@ -1,5 +1,37 @@
 /* Seis apretones de manos · palabras para el visitante (es). */
 Wonderlattice.defineText('handshakes', 'es', {
+  invitations: {
+    relay: [
+      'Pasa un testigo invisible por el anillo',
+      'Elige «Cinco desconocidos se conocen». Traza una carrera de relevos por el anillo y a través de uno de los enlaces largos. Inventa una forma distinta de pasar el testigo en cada tipo de conexión.',
+      'En el atajo, mi equipo de relevos debe ____.',
+    ],
+    news: [
+      '¿Qué pequeña buena noticia merece una gira mundial?',
+      'Escribe una buena noticia en tres palabras. Activa «Difundir un rumor desde ti» y síguelo por el anillo. Añade una palabra cada vez que la noticia llegue a un grupo nuevo.',
+      'Cuando mi noticia llega al otro lado, lleva consigo ____.',
+    ],
+    stars: [
+      'Cose una constelación con amistades improbables.',
+      'Mueve «Atajos a través del círculo» hasta que las líneas sugieran un dibujo. Repasa una figura con el dedo y dale un lugar en tu cielo imaginario.',
+      'Buscaría esta constelación cada vez que me toque ____.',
+    ],
+    detour: [
+      'Un atajo que vale la pena saltarse',
+      'Pon los atajos en cero y toca a alguien que esté lejos. Recorre el anillo caminando con dos dedos. Añade un atajo y planea un desvío para hacer turismo.',
+      'Incluso con un atajo, tomaría el camino largo por ____.',
+    ],
+    party: [
+      'Un juego de fiesta que viaja',
+      'Elige «Cinco desconocidos se conocen». Escoge un enlace largo. Inventa un juego de palmas o gestos que esas dos amistades puedan enseñar a su vecindario y pruébalo.',
+      'La primera regla sorpresa que se suma a mi juego es ____.',
+    ],
+    thanks: [
+      '¿Cuántas manos ayudaron a que esto llegara hasta ti?',
+      'Elige un objeto cotidiano que tengas cerca. Levanta un dedo por cada ayuda que imagines entre su origen y tú, y escoge una para darle las gracias.',
+      'Enviaría mi agradecimiento imaginario a quien ____.',
+    ],
+  },
   eyebrow: 'MUNDOS PEQUEÑOS',
   name: 'Seis apretones de manos',
   tagline:

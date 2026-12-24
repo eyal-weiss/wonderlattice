@@ -1,4 +1,36 @@
 Wonderlattice.defineText('julia', 'fr', {
+  invitations: {
+    coast: [
+      'Deux éditions d’un guide de l’île',
+      'Choisissez « Lapin ». Dessinez un petit bout de côte. Déplacez à peine « Graine, à la verticale » vers le haut et redessinez-le. Marquez un lieu de débarquement pour chaque version de l’île.',
+      'Mon guide conseille d’apporter ____ sur la côte la plus frisée.',
+    ],
+    camp: [
+      'Suivez un point vagabond',
+      'Activez « Montrer le voyage d’un point » et touchez la grande image. Suivez le parcours du doigt. Dessinez un panneau de randonnée pour la prochaine personne qui passera.',
+      'Mon panneau met en garde contre ____.',
+    ],
+    weather: [
+      'Météo de ce soir, poussière d’îles éparses.',
+      'Choisissez « Poussière » et regardez les grains de près. Agitez les doigts comme une météo locale, puis dessinez ou imaginez un parapluie pour quelqu’un de minuscule en visite.',
+      'Mon parapluie à poussière d’îles cache en secret ____.',
+    ],
+    dance: [
+      'Laissez une côte faire danser vos sourcils.',
+      'Appuyez sur « Longer le bord » et laissez vos sourcils ou une main imiter les courbes qui changent. Piquez le mouvement qui vous plaît, sans chercher à tout suivre.',
+      'Je garde ce pas côtier pour ____.',
+    ],
+    fork: [
+      'Un arbre qui pousse un peu autrement',
+      'Choisissez « Dendrite ». Recopiez une branche sur du papier. À une fourche, dessinez ce qui arriverait si une branche décidait de revenir en boucle vers sa jumelle.',
+      'Là où les branches se touchent presque, je glisserai ____.',
+    ],
+    doodle: [
+      'Une boucle toute bancale veut devenir une île.',
+      'Sur du papier, dessinez une boucle à trois bosses. Ajoutez de petites bosses sur chacune, encore et encore, jusqu’à ce que votre île semble prête à accueillir du monde.',
+      'Le premier bateau vers mon île transporte ____.',
+    ],
+  },
   eyebrow: 'FRACTALES',
   name: 'Une graine pour un paysage infini',
   tagline: 'Une règle, répétée, dessine des côtes sans fin. Déplacez la graine et regardez-les changer.',

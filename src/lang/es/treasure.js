@@ -1,4 +1,36 @@
 Wonderlattice.defineText('treasure', 'es', {
+  invitations: {
+    museum: [
+      'El Museo de las Falsas Alarmas',
+      'Elige «Tesoro escaso» y pulsa «Recorrer la isla». Cava donde pite hasta dar con arena. Convierte un objeto cercano en una pieza de museo que explique la falsa alarma.',
+      'Bajo mi pieza, el cartel dice «____».',
+    ],
+    crew: [
+      'Tú capitaneas. Elige tu casilla.',
+      'Recorre la isla y que cada cual elija una casilla que pite y se invente una razón. Si vas por tu cuenta, elige por ti y por un loro gruñón. ¡A cavar!',
+      'Si mi casilla está vacía, me pondré a ____ tan feliz.',
+    ],
+    quiet: [
+      '¿Y si algo nunca dice ni pío?',
+      'Recorre la isla y elige una casilla sin pitido. Imagina algo que se le haya escapado ahí al detector y susurra o escribe su mensajito.',
+      'Mi casilla calladita guarda ____ a buen recaudo.',
+    ],
+    partner: [
+      'Una segunda opinión cambia la bandera',
+      'Elige «Un segundo detector» y recorre la isla. Dibuja una bandera para una casilla donde piten los dos detectores. Cava y luego cambia un detalle para contar lo que pasó.',
+      'El símbolo que se queda en mi bandera es ____.',
+    ],
+    mystery: [
+      'Dos hoyos y un misterio cortísimo.',
+      'Elige «Tesoro por todas partes», recorre la isla y pulsa «Cavar en cada pitido». Escoge dos casillas cavadas. Une lo que encontraste en un misterio de solo dos frases.',
+      'Mi misterio termina cuando alguien descubre ____.',
+    ],
+    cups: [
+      'Un botón, tres vasos y una pista sospechosa',
+      'Esconde un botón bajo un vaso y revuelve tres vasos. Antes de mirar, escribe dos pistas sobre el escondite. Haz que una suene convincente a más no poder.',
+      'Mi pista más sospechosa empieza con ____.',
+    ],
+  },
   eyebrow: 'PROBABILIDAD',
   name: 'El detector de tesoros imperfecto',
   tagline: 'Un detector que acierta el 95% de las veces pita. ¿Hay tesoro? Normalmente no.',

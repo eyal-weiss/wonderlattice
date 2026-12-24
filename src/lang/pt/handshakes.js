@@ -1,5 +1,37 @@
 /* Seis apertos de mão · palavras para o visitante (pt). */
 Wonderlattice.defineText('handshakes', 'pt', {
+  invitations: {
+    relay: [
+      'Passe um bastão invisível pela roda',
+      'Escolha “Cinco encontros”. Trace um revezamento pela roda e por uma das ligações longas. Invente uma passagem de bastão diferente para cada tipo de ligação.',
+      'No atalho, minha equipe de revezamento precisa ____.',
+    ],
+    news: [
+      'Que boa notícia pequenina merece uma volta ao mundo?',
+      'Escreva uma boa notícia em três palavras. Ligue “Espalhar um boato a partir de você” e siga o boato pela roda. Acrescente uma palavra sempre que a notícia chegar a um novo grupo.',
+      'Quando minha notícia chega do outro lado, ela leva ____.',
+    ],
+    stars: [
+      'Costure uma constelação com amizades improváveis.',
+      'Mova “Atalhos cruzando o círculo” até as linhas sugerirem uma imagem. Trace uma forma com o dedo e dê a ela um lugar no seu céu imaginário.',
+      'Eu procuraria essa constelação sempre que ____.',
+    ],
+    detour: [
+      'Um atalho que vale a pena pular',
+      'Zere os atalhos e toque em alguém bem longe. Faça dois dedos caminharem pela roda. Acrescente um atalho e planeje um desvio turístico.',
+      'Mesmo com um atalho, eu pegaria o caminho mais longo por causa de ____.',
+    ],
+    party: [
+      'Uma brincadeira de festa que viaja',
+      'Escolha “Cinco encontros”. Pegue uma ligação longa. Invente uma brincadeira de palmas ou gestos que essa dupla possa ensinar à vizinhança e depois experimente.',
+      'A primeira regra surpresa que entra na minha brincadeira é ____.',
+    ],
+    thanks: [
+      'Quantas mãos ajudaram isto a chegar até você?',
+      'Escolha um objeto do dia a dia por perto. Levante um dedo para cada ajudante que você imaginar entre a origem dele e você, depois escolha um para agradecer.',
+      'Eu mandaria meu agradecimento imaginário para quem ____.',
+    ],
+  },
   eyebrow: 'MUNDOS PEQUENOS',
   name: 'Seis apertos de mão',
   tagline:

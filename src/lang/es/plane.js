@@ -1,4 +1,36 @@
 Wonderlattice.defineText('plane', 'es', {
+  invitations: {
+    kite: [
+      'Un círculo intenta volar',
+      'Elige «Hacer un ala». Ajusta «Grosor» y «Curvatura». Traza el contorno en el aire y conviértelo en una cometa con su propia cola.',
+      'Mi cometa llevará una ristra de ____.',
+    ],
+    mask: [
+      '¿Quién se esconde del revés?',
+      'En «Imagen», elige «Una cara», y usa la función «Del revés · 1/z». Mueve «Cuánto se deforma» hasta dar con un gesto que lucirías en una fiesta rarísima.',
+      'Llevaría esta cara a ____ y me negaría a explicarlo.',
+    ],
+    morph: [
+      'Para el pez a medio camino de algo rarísimo.',
+      'Elige «Un pez al cuadrado» y mueve «Cuánto se deforma» de un lado a otro. Congela tu criatura intermedia favorita y copia su curva con todo el brazo.',
+      'Dejaría que mi criatura a medias viviera en ____.',
+    ],
+    calm: [
+      'Diseña un sello que casi no se estire',
+      'Elige «Enrollarlo». Arrastra la brújula hasta que el estiramiento ronde 1×. Boceta un sello tan pequeño que quepa ahí.',
+      'Mi sello conmemora ____.',
+    ],
+    breeze: [
+      'Súbete a una línea de aire',
+      'Elige «Hacer un ala». Con «Mostrar el aire que pasa» activado, sigue uno de los recorridos. Cambia la «Curvatura» y ofrece a alguien diminuto el viaje de su vida.',
+      'A bordo viaja ____ con las mejores vistas.',
+    ],
+    spoon: [
+      'En tu cuchara te espera una casa de los espejos.',
+      'Mira tu reflejo en el dorso de una cuchara limpia y luego por delante. Inclínala despacio y encuentra tu retrato más extraño.',
+      'Si este retrato pudiera colgarse en cualquier sitio, elegiría ____.',
+    ],
+  },
   eyebrow: 'NÚMEROS COMPLEJOS',
   name: 'Deforma el plano',
   tagline: 'Deforma una imagen sin romperla; un círculo se convierte en un ala.',

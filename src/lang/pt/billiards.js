@@ -1,5 +1,37 @@
 /* A mesa que esquece · palavras para o visitante (pt). */
 Wonderlattice.defineText('billiards', 'pt', {
+  invitations: {
+    lace: [
+      'Deixe uma bola de bilhar tecer uma renda para você.',
+      'Ligue “Longa exposição” e arraste em qualquer uma das mesas para dar a tacada. Deixe os rastros se acumularem e escolha um pedaço que você costuraria em algo seu.',
+      'Eu costuraria essa renda em ____.',
+    ],
+    caller: [
+      'A torcida vai à loucura, bem baixinho.',
+      'Escolha “Tacada de um foco”. Na elipse, arraste a partir do ponto branco para mirar. Narre aos sussurros o grande final enquanto a bola chega perto da caçapa.',
+      'Minha tacada especial merece ____ da vitória.',
+    ],
+    fingers: [
+      'Seus dois dedos estão prestes a terminar o namoro.',
+      'Escolha “Tacadas gêmeas” e diminua a “Velocidade”. Siga a bola do estádio e sua gêmea com dois dedos, logo acima da tela, enquanto os caminhos se separam.',
+      'Quando meus dedos se separam, a dancinha deles vira ____.',
+    ],
+    garden: [
+      'Plante um jardim que a bola nunca vai visitar',
+      'Escolha “Tacadas gêmeas”. Ligue “Mostrar a curva que a tacada da elipse nunca cruza”. Escolha um espaço que essa tacada evita para fazer um jardim secreto.',
+      'No lugar que minha bola evita, eu plantaria ____.',
+    ],
+    moves: [
+      'Marque o ritmo das três primeiras batidas',
+      'Aperte “Nova tacada”. Dê um toque para cada uma das três primeiras batidas da bola do estádio. Repita esse ritmo e invente um final que a bola nunca tocou.',
+      'Minha batida final soa como ____.',
+    ],
+    sock: [
+      'Uma bolinha de meia vai pelo caminho panorâmico.',
+      'Sente-se perto de uma parede livre e role de leve uma bolinha de meia até ela. Teste alguns ângulos e decida onde ficaria uma caçapa de faz de conta.',
+      'Minha meia ganha um ponto extra se chegar a ____.',
+    ],
+  },
   eyebrow: 'CAOS · GEOMETRIA',
   name: 'A mesa que esquece',
   tagline: 'A mesma tacada, duas vezes, em duas mesas de bilhar. Uma mesa se lembra dela; a outra esquece em segundos.',

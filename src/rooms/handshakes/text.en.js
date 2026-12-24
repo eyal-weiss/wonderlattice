@@ -1,5 +1,37 @@
 /* Six handshakes · visitor-facing words (English). */
 Wonderlattice.defineText('handshakes', 'en', {
+  invitations: {
+    relay: [
+      'Pass an invisible baton across the ring',
+      'Choose “Five strangers meet.” Trace a relay along the ring and across one of the long links. Invent a different handoff for each kind of connection.',
+      'At the shortcut, my relay team must ____.',
+    ],
+    news: [
+      'What tiny good news deserves a world tour?',
+      'Write good news in three words. Turn on the rumor and follow it across the ring. Add a word whenever the news reaches a new group.',
+      'When my news reaches the far side, it brings ____.',
+    ],
+    stars: [
+      'Stitch a constellation from unlikely friendships.',
+      'Move Shortcuts across the circle until the lines suggest a picture. Trace one shape with your finger and give it a place in your imaginary sky.',
+      'I would look for this constellation whenever I ____.',
+    ],
+    detour: [
+      'A shortcut worth skipping',
+      'Set the shortcuts to zero and tap someone far away. Walk two fingers along the ring. Add a shortcut and plan a sightseeing detour.',
+      'Even with a shortcut, I would take the long way for ____.',
+    ],
+    party: [
+      'A party game that travels',
+      'Choose “Five strangers meet.” Pick one long link. Invent a clapping or gesture game the two friends can teach their neighbors, then try it.',
+      'The first surprise rule added to my game is ____.',
+    ],
+    thanks: [
+      'How many hands helped this thing reach you?',
+      'Pick an everyday object nearby. Raise one finger for each imagined helper between its beginning and you, then choose one to thank.',
+      'I would send my imaginary thank-you to whoever ____.',
+    ],
+  },
   eyebrow: 'SMALL WORLDS',
   name: 'Six handshakes',
   tagline: 'Two hundred friends in a ring are 25 handshakes apart. Five random friendships nearly halve that.',

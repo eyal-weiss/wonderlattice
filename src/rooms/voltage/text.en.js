@@ -1,5 +1,37 @@
 /* Light a town 100 km away · visitor-facing words (English). */
 Wonderlattice.defineText('voltage', 'en', {
+  invitations: {
+    festival: [
+      'Every lit window joins your festival',
+      'Choose “Half of it lost.” Slide the voltage toward a higher number. As windows light up, add stalls, music or cozy corners to an imaginary night festival.',
+      'When the whole town arrives, my festival opens with ____.',
+    ],
+    mayor: [
+      'More metal or more voltage, Mayor?',
+      'Compare Just add metal with Like a main grid line. Pick a plan for your pretend town, then celebrate with an invisible ribbon cutting.',
+      'My town hall speech begins, "Tonight we choose ____."',
+    ],
+    tune: [
+      'Give the glowing wire a secret soundtrack.',
+      'Drag the voltage scale. Turn sound on if you wish, or stay silent and watch the glow. Invent a soft tune or finger dance.',
+      'My glowing-wire performance would be perfect for ____.',
+    ],
+    story: [
+      'One window has a bedtime story',
+      'Choose “DC, 1880s” and pick a house in the dark town. Switch to AC and increase the voltage. Tell the story of the first light.',
+      'Until the light arrives, my storybook neighbor is ____.',
+    ],
+    soften: [
+      'A night sky stitched in two colors',
+      'Choose “Half of it lost.” Sketch the glowing line and windows in two colors. Raise the voltage and decide where the colors should trade places.',
+      'I’ll save the brightest thread for ____.',
+    ],
+    paper: [
+      'Who is knocking at the glowing window?',
+      'With pencil and paper, draw a tiny town with six windows. Shade around one so it seems to glow, then invent a party inside.',
+      'The surprise guest at my glowing window is ____.',
+    ],
+  },
   eyebrow: 'POWER LINES',
   name: 'Light a town 100 km away',
   tagline: 'Send the same power at ten times the voltage, and the wire wastes a hundred times less.',

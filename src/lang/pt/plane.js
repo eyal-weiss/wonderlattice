@@ -1,4 +1,36 @@
 Wonderlattice.defineText('plane', 'pt', {
+  invitations: {
+    kite: [
+      'Um círculo está tentando voar',
+      'Escolha “Fazer uma asa”. Ajuste “Espessura” e “Arqueamento”. Trace o contorno no ar e transforme-o numa pipa com uma rabiola só sua.',
+      'Minha pipa vai arrastar uma rabiola de ____.',
+    ],
+    mask: [
+      'Quem se esconde do avesso?',
+      'Em “Imagem”, escolha “Um rosto” e depois a função “Do avesso”. Mova “Quanto deformar” até achar uma cara que você usaria numa festa muito esquisita.',
+      'Eu usaria essa cara para ____ e me recusaria a explicar.',
+    ],
+    morph: [
+      'Pare o peixe no meio do caminho para um lugar estranho.',
+      'Escolha “Um peixe ao quadrado” e mova “Quanto deformar” para lá e para cá. Congele sua criatura intermediária favorita e copie a curva dela com o braço inteiro.',
+      'Eu deixaria minha criatura do meio do caminho morar em ____.',
+    ],
+    calm: [
+      'Crie um selo postal que quase não estica',
+      'Escolha “Enrolar”. Arraste a bússola até “Quanto estica aqui” ficar perto de 1×. Desenhe um selo pequeno o bastante para caber ali.',
+      'Meu selo homenageia ____.',
+    ],
+    breeze: [
+      'Pegue carona num fio de ar',
+      'Escolha “Fazer uma asa”. Com “Mostrar o ar passando” ligado, siga um dos caminhos com o dedo. Mude o “Arqueamento” e ofereça a um serzinho minúsculo a viagem da vida.',
+      'Quem viaja comigo é ____, com direito à melhor vista.',
+    ],
+    spoon: [
+      'Sua colher esconde uma casa de espelhos.',
+      'Veja seu reflexo nas costas de uma colher limpa e depois na frente. Incline devagar e encontre seu retrato mais esquisito.',
+      'Se esse retrato pudesse ficar em qualquer lugar, eu escolheria ____.',
+    ],
+  },
   eyebrow: 'NÚMEROS COMPLEXOS',
   name: 'Entorte o plano',
   tagline: 'Deforme uma imagem sem rasgar; um círculo vira uma asa.',

@@ -1,4 +1,36 @@
 Wonderlattice.defineText('treasure', 'fr', {
+  invitations: {
+    museum: [
+      'Le musée des fausses alertes',
+      'Choisissez « Un trésor rare » et balayez l’île. Creusez aux bips jusqu’à tomber sur du sable. Faites d’un objet à portée de main une pièce de musée qui explique la fausse alerte.',
+      'Sous mon chef-d’œuvre, on peut lire « ____ ».',
+    ],
+    crew: [
+      'Choisissez votre case, Capitaine.',
+      'Balayez l’île, puis chaque personne choisit une case qui bipe et invente une raison. En solo, choisissez pour vous et pour un perroquet grognon. Maintenant, creusez.',
+      'Si ma case est vide, je vais joyeusement ____.',
+    ],
+    quiet: [
+      'Et si quelque chose ne faisait jamais bip ?',
+      'Balayez l’île et choisissez une case sans bip. Imaginez que le détecteur y a raté quelque chose, puis chuchotez ou écrivez son minuscule message.',
+      'Ma case silencieuse garde ____ à l’abri.',
+    ],
+    partner: [
+      'Un deuxième avis change le drapeau',
+      'Choisissez « Un second détecteur » et balayez. Dessinez un drapeau pour une case où les deux détecteurs bipent. Creusez, puis changez un détail pour raconter l’histoire.',
+      'Le symbole qui reste sur mon drapeau, c’est ____.',
+    ],
+    mystery: [
+      'Deux trous, un tout petit mystère.',
+      'Choisissez « Des trésors partout », balayez et appuyez sur « Creuser à chaque bip ». Prenez deux cases creusées. Reliez vos trouvailles dans une énigme de deux phrases, pas plus.',
+      'Mon mystère se termine quand quelqu’un découvre ____.',
+    ],
+    cups: [
+      'Un bouton, trois gobelets et un indice louche',
+      'Cachez un bouton sous un gobelet et mélangez les trois gobelets. Avant de regarder, écrivez deux indices sur la cachette. Rendez-en un terriblement convaincant.',
+      'Mon indice le plus louche commence par ____.',
+    ],
+  },
   eyebrow: 'PROBABILITÉS',
   name: 'Le détecteur de trésor imparfait',
   tagline: 'Un détecteur qui a raison 95 % du temps bipe. Y a-t-il un trésor ? En général, non.',

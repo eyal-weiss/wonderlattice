@@ -1,5 +1,37 @@
 /* Six poignées de main · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('handshakes', 'fr', {
+  invitations: {
+    relay: [
+      'Passez un témoin invisible autour du cercle',
+      'Choisissez « Cinq rencontres ». Suivez du doigt un relais le long du cercle et à travers l’un des longs liens. Inventez une façon différente de passer le témoin pour chaque type de lien.',
+      'Au raccourci, mon équipe de relais doit ____.',
+    ],
+    news: [
+      'Quelle mini bonne nouvelle mérite un tour du monde ?',
+      'Écrivez une bonne nouvelle en trois mots. Activez « Lancer une rumeur depuis vous » et suivez-la à travers le cercle. Ajoutez un mot chaque fois que la nouvelle atteint un nouveau groupe.',
+      'Quand ma nouvelle arrive de l’autre côté, elle apporte ____.',
+    ],
+    stars: [
+      'Brodez une constellation d’amitiés improbables.',
+      'Faites varier « Raccourcis à travers le cercle » jusqu’à ce que les lignes évoquent une image. Tracez une forme du doigt et donnez-lui une place dans votre ciel imaginaire.',
+      'Je chercherais cette constellation chaque fois que je ____.',
+    ],
+    detour: [
+      'Un raccourci qu’on peut bien bouder',
+      'Mettez les raccourcis à zéro et touchez quelqu’un au loin. Faites marcher deux doigts le long du cercle. Ajoutez un raccourci et prévoyez un détour touristique.',
+      'Même avec un raccourci, je prendrais le chemin le plus long pour ____.',
+    ],
+    party: [
+      'Un jeu de fête qui voyage',
+      'Choisissez « Cinq rencontres ». Prenez un long lien. Inventez un jeu de mains ou de gestes que les deux amis pourront apprendre à leurs voisins, puis essayez-le.',
+      'La première règle surprise ajoutée à mon jeu, c’est ____.',
+    ],
+    thanks: [
+      'Combien de mains ont aidé cet objet à vous parvenir ?',
+      'Choisissez un objet du quotidien près de vous. Levez un doigt pour chaque coup de main imaginé entre sa création et vous, puis choisissez-en un à remercier.',
+      'J’enverrais mon merci imaginaire à la personne qui ____.',
+    ],
+  },
   eyebrow: 'PETITS MONDES',
   name: 'Six poignées de main',
   tagline:
