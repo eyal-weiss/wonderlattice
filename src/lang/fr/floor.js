@@ -1,4 +1,6 @@
 Wonderlattice.defineText('floor', 'fr', {
+  invitationContext:
+    'Chaque domino couvre une case claire et une case foncée. Le retrait de deux coins de la même couleur rompt cet équilibre.',
   invitations: {
     rug: [
       'Un tapis avec vue secrète',

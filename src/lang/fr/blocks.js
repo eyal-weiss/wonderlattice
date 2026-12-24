@@ -1,5 +1,7 @@
 /* La tour penchée de blocs · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('blocks', 'fr', {
+  invitationContext:
+    'Une pile peut dépasser du bord d’une table si, à chaque joint, l’ensemble des blocs situés au-dessus tient en équilibre sur le bloc du dessous.',
   invitations: {
     skyline: [
       'Des gratte-ciel au bord du vide',

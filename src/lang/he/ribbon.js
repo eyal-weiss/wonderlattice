@@ -1,4 +1,5 @@
 Wonderlattice.defineText('ribbon', 'he', {
+  invitationContext: 'חיבור הקצוות של רצועת נייר עם חצי פיתול יוצר משטח עם צד אחד ושפה רציפה אחת.',
   invitations: {
     trail: [
       'שביל פירורים בלי סוף',

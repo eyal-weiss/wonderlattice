@@ -1,5 +1,6 @@
 /* A mind of many · visitor-facing words (English). */
 Wonderlattice.defineText('flock', 'en', {
+  invitationContext: 'Each bird steers by watching nearby birds. A whole flock can turn together without a leader.',
   invitations: {
     orchestra: [
       'What would a flock sound like if each bird played a note?',
@@ -36,7 +37,7 @@ Wonderlattice.defineText('flock', 'en', {
   birdCount: '{n} birds',
   invitationPrompts: {
     orchestra: [
-      'I’m making music from a moving flock in Wonderlattice. Each bird follows nearby birds. I want to invent a sound for the bird inside the circle.',
+      'I want to invent a sound for the bird inside the circle as it moves with the flock.',
       'If I left the line blank, ask me what the bird could do to change the sound and wait. Otherwise, help me try my rule with my voice or by tapping. Give me one change to test and let me decide which version I like.',
     ],
   },

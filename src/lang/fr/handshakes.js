@@ -1,5 +1,7 @@
 /* Six poignées de main · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('handshakes', 'fr', {
+  invitationContext:
+    'Des personnes placées en cercle connaissent leurs plus proches voisins. Quelques amitiés à longue distance peuvent raccourcir nettement les chemins qui les relient.',
   invitations: {
     relay: [
       'Passez un témoin invisible autour du cercle',

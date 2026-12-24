@@ -3,6 +3,8 @@
 // «درجة» (degree) are feminine: جولة واحدة، جولتان، 3 جولات، 11 جولة. «شخص» (person) and «طعام» (food) are masculine:
 // 40 شخصًا، طعامان، 3 أطعمة. Rounds, percentages and angles arrive as plain whole numbers (rounds up to 1500).
 Wonderlattice.defineText('flavours', 'ar', {
+  invitationContext:
+    'جدول لتقييمات الأطعمة فيه فراغات. وتستخدم التجربة أوجه التشابه بين أذواق الناس لتقترح أطعمة قد تعجبهم.',
   invitations: {
     supper: [
       'اطبخوا لضيف لم يوجد قط',

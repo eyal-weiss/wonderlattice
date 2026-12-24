@@ -1,5 +1,7 @@
 /* Random jumps, perfect triangle · visitor-facing words (he). */
 Wonderlattice.defineText('chaos', 'he', {
+  invitationContext:
+    'נקודה קופצת שוב ושוב חצי מהדרך לעבר פינה של משולש שנבחרה באקראי. השובל שלה חושף משולשים בתוך משולשים.',
   invitations: {
     window: [
       'מה מחכה מעבר לחור שנוצר במקרה?',

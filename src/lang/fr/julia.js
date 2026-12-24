@@ -1,4 +1,6 @@
 Wonderlattice.defineText('julia', 'fr', {
+  invitationContext:
+    'Chaque point est le départ d’une suite de nombres complexes. L’élévation au carré et l’ajout de la même graine, répétés, révèlent quelles suites restent bornées.',
   invitations: {
     coast: [
       'Deux éditions d’un guide de l’île',

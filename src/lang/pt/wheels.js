@@ -1,5 +1,7 @@
 /* Rodas quadradas, viagem suave · palavras para o visitante (pt). */
 Wonderlattice.defineText('wheels', 'pt', {
+  invitationContext:
+    'Rodas quadradas rodam suavemente sobre uma estrada moldada para manter o centro de cada roda sempre na mesma altura.',
   invitations: {
     cargo: [
       'Entrega especial. Um suflê extremamente nervoso.',

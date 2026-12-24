@@ -1,5 +1,7 @@
 /* Hear the shape · visitor-facing words (ar). */
 Wonderlattice.defineText('waves', 'ar', {
+  invitationContext:
+    'موجتان بترددين مختلفين قليلًا تتوافقان في الطور ثم تتخالفان تدريجيًا، فتنبض الموجة الناتجة من جمعهما.',
   invitations: {
     signature: [
       'وقّعوا بأسمائكم دون أي صوت',

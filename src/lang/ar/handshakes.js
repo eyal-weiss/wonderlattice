@@ -3,6 +3,8 @@
 // «صديق» (friend) and «رابط» (link) masculine: اختصار واحد، اختصاران، 3 اختصارات، 11 اختصارًا، 100 اختصار.
 // The average distance is a decimal ('13.7'), so it takes the singular: 13.7 مصافحة.
 Wonderlattice.defineText('handshakes', 'ar', {
+  invitationContext:
+    'أشخاص في حلقة يعرف كل منهم أقرب جيرانه. ويمكن لبضع صداقات بعيدة المدى أن تقصّر المسارات بين الناس كثيرًا.',
   invitations: {
     relay: [
       'مرّروا عصا تتابع خفيّة عبر الحلقة',

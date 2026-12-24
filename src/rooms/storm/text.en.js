@@ -1,5 +1,7 @@
 /* Visitor-facing English for the storm room. Other languages: text.<lang>.js (docs/TRANSLATING.md). */
 Wonderlattice.defineText('storm', 'en', {
+  invitationContext:
+    'A picture travels through a storm that flips dots at random. Extra check bits can help repair the damage.',
   invitations: {
     postage: [
       'Can a stamp survive a storm?',

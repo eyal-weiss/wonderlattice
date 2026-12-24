@@ -1,5 +1,7 @@
 /* The shower that never settles · visitor-facing words (ar). */
 Wonderlattice.defineText('shower', 'ar', {
+  invitationContext:
+    'يستغرق الماء وقتًا ليصعد في الأنبوب. وإدارة الحنفية من جديد قبل وصول أثر التغيير السابق قد تجعل الحرارة تتأرجح.',
   invitations: {
     echo: [
       'وصلت الرسالة إلى أكتافكم متأخرة',

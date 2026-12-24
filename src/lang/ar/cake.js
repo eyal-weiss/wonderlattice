@@ -3,6 +3,8 @@
 // is «حصّة», a piece of the cake «قطعة», a bit of a share «جزء», and what Ben trims off «القُصاصة». Cutting is «تقسيم»
 // or, counted, «قَطعات», so that it is never read as «قِطَع» (pieces). «سكين» is feminine.
 Wonderlattice.defineText('cake', 'ar', {
+  invitationContext:
+    'في هذا المثال، تختلف أذواق ثلاثة أشخاص إلى حدّ أن كلًّا منهم يمكن أن يحصل على قطعة تساوي في نظره أكثر من نصف الكعكة.',
   invitations: {
     snack: [
       'ابتكروا أكلة خفيفة تستحق التفاوض',

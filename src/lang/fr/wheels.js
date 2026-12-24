@@ -1,5 +1,7 @@
 /* Roues carrées, trajet en douceur · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('wheels', 'fr', {
+  invitationContext:
+    'Des roues carrées roulent sans à-coups sur une route dont la forme maintient le centre de chaque roue à la même hauteur.',
   invitations: {
     cargo: [
       'Livraison spéciale. Un soufflé extrêmement nerveux.',

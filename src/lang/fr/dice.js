@@ -1,4 +1,6 @@
 Wonderlattice.defineText('dice', 'fr', {
+  invitationContext:
+    'Ces dés l’emportent les uns sur les autres en boucle. Quel que soit le premier dé choisi, un autre a de meilleures chances de gagner.',
   invitations: {
     fair: [
       'Qu’est-ce qui vous donnerait envie de choisir en premier ?',

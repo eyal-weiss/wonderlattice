@@ -1,5 +1,7 @@
 /* A seed for an infinite landscape · visitor-facing words (ar). */
 Wonderlattice.defineText('julia', 'ar', {
+  invitationContext:
+    'كل نقطة تبدأ متتالية من الأعداد المركّبة. وبتكرار التربيع وإضافة البذرة نفسها يتبيّن أيّ المتتاليات تبقى محدودة.',
   invitations: {
     coast: [
       'طبعتان من دليل سياحي لجزيرة',

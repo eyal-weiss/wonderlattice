@@ -1,5 +1,7 @@
 /* Weather twins · visitor-facing words (English). */
 Wonderlattice.defineText('weather', 'en', {
+  invitationContext:
+    'Two simulated weather systems follow the same rules. A tiny difference at the start grows until their paths look unrelated.',
   invitations: {
     twins: [
       'One departure, two travel diaries',

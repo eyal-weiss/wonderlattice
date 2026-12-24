@@ -1,5 +1,7 @@
 /* The mathematical loom · visitor-facing words (English). */
 Wonderlattice.defineText('loom', 'en', {
+  invitationContext:
+    'A grid shows which threads lift as each row is woven. Changing a square changes the pattern in the cloth.',
   invitations: {
     signature: [
       'Hide your mark in the cloth.',

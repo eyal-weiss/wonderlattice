@@ -1,5 +1,7 @@
 /* A máquina que descobriu os sabores · palavras para o visitante (pt). */
 Wonderlattice.defineText('flavours', 'pt', {
+  invitationContext:
+    'Uma tabela de notas dadas a comidas tem lacunas. O experimento usa semelhanças entre os gostos das pessoas para sugerir comidas de que elas talvez gostem.',
   invitations: {
     supper: [
       'Cozinhe para uma visita que nunca existiu',

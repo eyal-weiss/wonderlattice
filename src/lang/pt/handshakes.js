@@ -1,5 +1,7 @@
 /* Seis apertos de mão · palavras para o visitante (pt). */
 Wonderlattice.defineText('handshakes', 'pt', {
+  invitationContext:
+    'Pessoas em roda conhecem seus vizinhos mais próximos. Algumas amizades de longa distância podem encurtar muito os caminhos entre as pessoas.',
   invitations: {
     relay: [
       'Passe um bastão invisível pela roda',

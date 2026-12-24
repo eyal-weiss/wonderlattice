@@ -1,5 +1,7 @@
 /* A forma escondida no acaso · palavras para o visitante (pt). */
 Wonderlattice.defineText('galton', 'pt', {
+  invitationContext:
+    'Bolinhas quicam para a esquerda ou para a direita em cada pino. Com desvios igualmente prováveis, muito mais caminhos levam ao meio do que às bordas.',
   invitations: {
     dunes: [
       'Para onde o vento levou sua barraca?',

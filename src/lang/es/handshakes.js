@@ -1,5 +1,7 @@
 /* Seis apretones de manos · palabras para el visitante (es). */
 Wonderlattice.defineText('handshakes', 'es', {
+  invitationContext:
+    'Las personas de un anillo conocen a sus vecinos más cercanos. Unas pocas amistades a larga distancia pueden acortar mucho los caminos entre la gente.',
   invitations: {
     relay: [
       'Pasa un testigo invisible por el anillo',

@@ -1,5 +1,7 @@
 /* Where is the other side? · visitor-facing words (English). */
 Wonderlattice.defineText('ribbon', 'en', {
+  invitationContext:
+    'Joining the ends of a paper strip with a half twist makes a surface with one side and one continuous edge.',
   invitations: {
     trail: [
       'A breadcrumb trail with no end',

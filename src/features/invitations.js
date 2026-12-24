@@ -103,8 +103,13 @@
       $('invite-choice').textContent = choice;
       $('invite-previous').disabled = !past.length;
       const custom = t.invitationPrompts?.[key];
-      const intro = custom?.[0] ?? [ui.intro.replace('{room}', t.name), question, action].join('\n');
-      input.value = drafts.get(key) ?? [intro, choice, custom?.[1] ?? ui.prompt].join('\n\n');
+      const intro = [ui.intro.replace('{room}', t.name), t.invitationContext ?? t.subtitle ?? t.tagline].join('\n');
+      const activity = [ui.tryIdea, custom?.[0] ?? [question, action].join('\n')].join('\n');
+      // The editable public link must work from offline files and never include visitor settings.
+      const lang = encodeURIComponent(W.lang);
+      const roomId = encodeURIComponent(room.id);
+      const url = `https://wonderlattice.com/room/${roomId}/?lang=${lang}#room=${roomId}&idea=${encodeURIComponent(key)}`;
+      input.value = drafts.get(key) ?? [intro, activity, choice, custom?.[1] ?? ui.prompt, url].join('\n\n');
       expand(false);
     }
 

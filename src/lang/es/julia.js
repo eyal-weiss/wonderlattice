@@ -1,4 +1,6 @@
 Wonderlattice.defineText('julia', 'es', {
+  invitationContext:
+    'Cada punto inicia una sucesión de números complejos. Elevar al cuadrado y sumar la misma semilla repetidamente revela qué sucesiones permanecen acotadas.',
   invitations: {
     coast: [
       'Dos ediciones de la guía de campo de una isla',

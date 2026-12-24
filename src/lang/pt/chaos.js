@@ -1,5 +1,7 @@
 /* Saltos ao acaso, triângulo perfeito · palavras para o visitante (pt). */
 Wonderlattice.defineText('chaos', 'pt', {
+  invitationContext:
+    'A cada salto, um ponto percorre metade do caminho até um dos vértices de um triângulo, escolhido ao acaso. Seu rastro revela triângulos dentro de triângulos.',
   invitations: {
     window: [
       'O que há além de um buraco feito ao acaso?',

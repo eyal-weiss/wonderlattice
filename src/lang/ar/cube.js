@@ -1,5 +1,6 @@
 /* Inside the puzzle cube · visitor-facing words (ar). */
 Wonderlattice.defineText('cube', 'ar', {
+  invitationContext: 'تكرار تدوير الوجهين نفسيهما يخلط مكعّب الألغاز، ثم يعيد في النهاية كل قطعة إلى موضعها الأول.',
   invitations: {
     dance: [
       'علّموا أيديكم رقصة من حركتين',

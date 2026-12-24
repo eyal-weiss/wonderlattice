@@ -1,4 +1,6 @@
 Wonderlattice.defineText('fireflies', 'pt', {
+  invitationContext:
+    'Cada vaga-lume tem seu próprio ritmo. Ao reagir aos flashes dos outros, o grupo inteiro pode entrar em sincronia.',
   invitations: {
     rebel: [
       'O campo achou um ritmo. Você vai entrar?',

@@ -1,5 +1,7 @@
 /* L’escalier sonore · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('stairs', 'fr', {
+  invitationContext:
+    'Des couches de sons espacées d’une octave apparaissent et s’effacent en fondu, si bien qu’une gamme répétée semble monter sans fin.',
   invitations: {
     lift: [
       'Vos doigts viennent d’embarquer dans un ascenseur sans fin.',

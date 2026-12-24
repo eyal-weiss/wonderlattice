@@ -1,5 +1,7 @@
 /* Six handshakes · visitor-facing words (he). */
 Wonderlattice.defineText('handshakes', 'he', {
+  invitationContext:
+    'אנשים במעגל מכירים את השכנים הקרובים אליהם. כמה חברויות למרחקים ארוכים יכולות לקצר מאוד את המסלולים בין אנשים.',
   invitations: {
     relay: [
       'העבירו מקל שליחים בלתי נראה לאורך המעגל',

@@ -2,6 +2,8 @@
 // עדה and קליאו are women and בן is a man, so “envies” takes its form from the name before it. A person’s share is
 // «חלק», a piece of the cake «חתיכה», and what Ben trims off «השארית».
 Wonderlattice.defineText('cake', 'he', {
+  invitationContext:
+    'בדוגמה הזאת הטעמים של שלושה אנשים שונים כל כך, שכל אחד מהם יכול לקבל פרוסה ששווה בעיניו יותר מחצי מהעוגה.',
   invitations: {
     snack: [
       'המציאו נשנוש ששווה לנהל עליו משא ומתן',

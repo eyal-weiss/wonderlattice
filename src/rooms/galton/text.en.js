@@ -1,5 +1,7 @@
 /* The shape hiding inside randomness · visitor-facing words (English). */
 Wonderlattice.defineText('galton', 'en', {
+  invitationContext:
+    'Balls bounce left or right at each peg. With equally likely turns, many more paths lead to the middle than the edges.',
   invitations: {
     dunes: [
       'Where did the wind move your tent?',

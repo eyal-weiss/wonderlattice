@@ -1,5 +1,6 @@
 /* The hotel that is always full · visitor-facing words (he). */
 Wonderlattice.defineText('hotel', 'he', {
+  invitationContext: 'מלון אינסופי יכול לפנות מקום גם כשכל החדרים תפוסים. כשכל אורח עובר דלת אחת הלאה, חדר 1 מתפנה.',
   invitations: {
     bell: [
       'דינג אחד, ומהר לנעלי הבית.',

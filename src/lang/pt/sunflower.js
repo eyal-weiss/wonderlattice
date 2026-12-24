@@ -1,5 +1,7 @@
 /* O ângulo secreto do girassol · palavras para o visitante (pt). */
 Wonderlattice.defineText('sunflower', 'pt', {
+  invitationContext:
+    'Cada nova semente fica mais longe do centro e é girada pelo mesmo ângulo. Uma mudança minúscula nesse ângulo reorganiza as espirais.',
   invitations: {
     brooch: [
       'Um broche com uma fresta de um décimo de grau',

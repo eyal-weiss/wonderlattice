@@ -1,4 +1,6 @@
 Wonderlattice.defineText('dice', 'es', {
+  invitationContext:
+    'Estos dados se ganan unos a otros en ciclo. Sea cual sea el primero que se elija, hay otro con más probabilidades de ganar.',
   invitations: {
     fair: [
       '¿Qué te animaría a elegir primero?',

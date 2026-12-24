@@ -1,5 +1,7 @@
 /* A heartbeat travels · visitor-facing words (English). */
 Wonderlattice.defineText('heart', 'en', {
+  invitationContext:
+    'A wave travels across a sheet of cells that fire and then rest. A break in the wave can start a spiral.',
   invitations: {
     duet: [
       'Two taps begin a duet',

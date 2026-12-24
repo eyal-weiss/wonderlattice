@@ -1,5 +1,7 @@
 /* The dice that beat each other · visitor-facing words (ar). */
 Wonderlattice.defineText('dice', 'ar', {
+  invitationContext:
+    'أحجار النرد هذه يغلب بعضها بعضًا في حلقة. فأيًّا كان الاختيار الأول، يوجد نرد آخر احتمال فوزه عليه أكبر.',
   invitations: {
     fair: [
       'ما الذي يجعلكم تتطوّعون للاختيار أولًا؟',

@@ -3,6 +3,8 @@
 // «ثقب» (hole) and «سرخس» (fern) masculine: ثلاثة رؤوس، ثلاث قواعد. The corners of a square region are «أركان».
 // The words on the picture follow the page's right-to-left direction.
 Wonderlattice.defineText('chaos', 'ar', {
+  invitationContext:
+    'تقفز نقطة مرة بعد مرة نصف المسافة نحو رأس يُختار عشوائيًا من رؤوس مثلث. ويكشف أثرها عن مثلثات داخل مثلثات.',
   invitations: {
     window: [
       'ماذا ينتظر خلف ثقب صنعته الصدفة؟',

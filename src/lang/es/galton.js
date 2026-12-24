@@ -1,5 +1,7 @@
 /* La forma escondida en el azar · palabras para el visitante (es). */
 Wonderlattice.defineText('galton', 'es', {
+  invitationContext:
+    'Las bolas rebotan a izquierda o derecha en cada clavija. Cuando ambos lados son igual de probables, hay muchos más caminos que llevan al centro que a los extremos.',
   invitations: {
     dunes: [
       '¿Adónde se llevó el viento tu carpa?',

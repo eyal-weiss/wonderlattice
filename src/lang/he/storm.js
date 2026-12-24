@@ -1,4 +1,5 @@
 Wonderlattice.defineText('storm', 'he', {
+  invitationContext: 'תמונה עוברת דרך סערה שהופכת נקודות באקראי. ביטי בדיקה נוספים יכולים לעזור לתקן את הנזק.',
   invitations: {
     postage: [
       'האם בול דואר ישרוד סערה?',

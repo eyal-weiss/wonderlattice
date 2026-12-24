@@ -4,6 +4,8 @@
 // The words above the picture follow the page's right-to-left direction; only the number tags on the bars read left
 // to right.
 Wonderlattice.defineText('truss', 'ar', {
+  invitationContext:
+    'القضبان القطرية تحوّل المربعات إلى مثلثات تحافظ على شكلها. وتكشف شاحنة لعبة متحركة أيّ القضبان تُشدّ وأيّها تُضغط.',
   invitations: {
     parade: [
       'شاحنة لعبة واحدة. وموكب في غاية البطء.',

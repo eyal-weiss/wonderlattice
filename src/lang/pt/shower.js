@@ -1,5 +1,7 @@
 /* O chuveiro que nunca sossega · palavras para o visitante (pt). */
 Wonderlattice.defineText('shower', 'pt', {
+  invitationContext:
+    'A água leva um tempo para subir pelo cano. Mexer de novo na torneira antes que a última mudança chegue pode fazer a temperatura oscilar.',
   invitations: {
     echo: [
       'Seus ombros receberam o recado atrasado',

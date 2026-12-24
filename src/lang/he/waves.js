@@ -1,4 +1,5 @@
 Wonderlattice.defineText('waves', 'he', {
+  invitationContext: 'שני גלים בתדרים מעט שונים נכנסים לתיאום ויוצאים ממנו, וכך הגל המשולב שלהם פועם.',
   invitations: {
     signature: [
       'חתמו את שמכם בלי להשמיע צליל',

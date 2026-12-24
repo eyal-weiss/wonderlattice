@@ -1,5 +1,7 @@
 /* Ilumine uma cidade a 100 km · palavras para o visitante (pt). */
 Wonderlattice.defineText('voltage', 'pt', {
+  invitationContext:
+    'Uma linha de energia abastece uma cidade a 100 km. Enviar a mesma potência com tensão mais alta desperdiça menos energia no aquecimento do fio.',
   invitations: {
     festival: [
       'Cada janela acesa entra no seu festival',

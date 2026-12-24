@@ -1,5 +1,7 @@
 /* A seed for an infinite landscape · visitor-facing words (English). */
 Wonderlattice.defineText('julia', 'en', {
+  invitationContext:
+    'Each point starts a sequence of complex numbers. Repeatedly squaring and adding the same seed reveals which sequences stay bounded.',
   invitations: {
     coast: [
       'Two editions of an island field guide',

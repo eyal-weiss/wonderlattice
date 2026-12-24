@@ -1,5 +1,7 @@
 /* El hotel que siempre está lleno · palabras para el visitante (es). */
 Wonderlattice.defineText('hotel', 'es', {
+  invitationContext:
+    'Un hotel sin fin puede hacer sitio incluso con todas las habitaciones ocupadas. Si cada huésped avanza una puerta, la habitación 1 queda libre.',
   invitations: {
     bell: [
       'Un tilín significa que toca ponerse las pantuflas.',

@@ -1,4 +1,6 @@
 Wonderlattice.defineText('tiles', 'pt', {
+  invitationContext:
+    'Dobrar um lado também muda o lado que faz par com ele, então as cópias do ladrilho continuam se encaixando sem buracos.',
   invitations: {
     crowd: [
       'O que essa turma toda sabe?',

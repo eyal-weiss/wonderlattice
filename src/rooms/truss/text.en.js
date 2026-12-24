@@ -1,5 +1,7 @@
 /* The stubborn triangle · visitor-facing words (English). */
 Wonderlattice.defineText('truss', 'en', {
+  invitationContext:
+    'Diagonal bars turn squares into triangles that hold their shape. A moving toy truck reveals which bars stretch and which compress.',
   invitations: {
     parade: [
       'One toy truck. One extremely slow parade.',

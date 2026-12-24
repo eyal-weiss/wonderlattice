@@ -1,5 +1,7 @@
 /* Hear the shape · visitor-facing words (English). */
 Wonderlattice.defineText('waves', 'en', {
+  invitationContext:
+    'Two waves with slightly different frequencies drift in and out of step, making their combined wave pulse.',
   invitations: {
     signature: [
       'Sign your name without making a sound',

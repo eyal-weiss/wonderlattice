@@ -1,4 +1,6 @@
 Wonderlattice.defineText('heart', 'pt', {
+  invitationContext:
+    'Uma onda atravessa uma folha de células que disparam e depois descansam. Uma quebra na onda pode dar origem a uma espiral.',
   invitations: {
     duet: [
       'Dois toques começam um dueto',

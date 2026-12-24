@@ -1,5 +1,6 @@
 /* Send a picture through a storm · visitor-facing words (ar). */
 Wonderlattice.defineText('storm', 'ar', {
+  invitationContext: 'تعبر صورة عاصفة تقلب بعض نقاطها عشوائيًا. ويمكن لبِتّات تحقّق إضافية أن تساعد على إصلاح الضرر.',
   invitations: {
     postage: [
       'هل ينجو طابع بريد من العاصفة؟',

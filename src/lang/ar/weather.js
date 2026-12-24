@@ -1,5 +1,6 @@
 /* Weather twins · visitor-facing words (ar). */
 Wonderlattice.defineText('weather', 'ar', {
+  invitationContext: 'يتبع نظاما طقس محاكيان القواعد نفسها. ويكبر فرق ضئيل في البداية حتى يبدو مساراهما بلا أي صلة.',
   invitations: {
     twins: [
       'انطلاقة واحدة، ودفترا رحلات',

@@ -3,6 +3,8 @@
 // «نرد» (die), «مسار» (path) and «جرس» (bell) masculine: كرة واحدة، كرتان، 3 كرات، 11 كرة، 2,000 كرة. The words in
 // the picture follow the page's right-to-left direction; only the spinner's axis numbers are drawn left to right.
 Wonderlattice.defineText('galton', 'ar', {
+  invitationContext:
+    'ترتدّ الكرات يسارًا أو يمينًا عند كل وتد. وحين يتساوى احتمال الاتجاهين، تكون المسارات المؤدية إلى الوسط أكثر بكثير من المؤدية إلى الطرفين.',
   invitations: {
     dunes: [
       'إلى أين نقلت الريح خيمتكم؟',

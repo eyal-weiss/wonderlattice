@@ -1,4 +1,6 @@
 Wonderlattice.defineText('traffic', 'pt', {
+  invitationContext:
+    'Cada motorista escolhe o trajeto mais rápido. Abrir um atalho pode mudar essas escolhas a ponto de deixar todos mais lentos.',
   invitations: {
     sign: [
       'O que diria uma placa sobre o atalho?',

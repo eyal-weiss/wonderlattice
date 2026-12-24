@@ -1,5 +1,7 @@
 /* O hotel sempre lotado · palavras para o visitante (pt). */
 Wonderlattice.defineText('hotel', 'pt', {
+  invitationContext:
+    'Um hotel sem fim pode abrir vaga mesmo com todos os quartos ocupados. Mudar cada hóspede para o quarto seguinte libera o quarto 1.',
   invitations: {
     bell: [
       'Um plim quer dizer calce as pantufas.',

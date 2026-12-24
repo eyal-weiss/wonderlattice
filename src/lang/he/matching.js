@@ -1,5 +1,7 @@
 /* Who asks wins · visitor-facing words (he). */
 Wonderlattice.defineText('matching', 'he', {
+  invitationContext:
+    'שישה תלמידים ושישה חוגים מדרגים אלה את אלה. זהות הצד שמציע את ההצעות יכולה לשנות אילו זוגות ייווצרו בסוף.',
   invitations: {
     wishes: [
       'כפפה אבודה מחפשת פרק ב׳',

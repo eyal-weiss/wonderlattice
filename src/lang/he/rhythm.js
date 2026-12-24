@@ -1,5 +1,6 @@
 /* Rhythms from Euclid · visitor-facing words (he). */
 Wonderlattice.defineText('rhythm', 'he', {
+  invitationContext: 'הניסוי מפזר מספר נבחר של פעימות באופן אחיד ככל האפשר סביב מעגל צעדים שחוזר על עצמו.',
   invitations: {
     knock: [
       'איזו נקישה סודית הדלת שלכם תזהה?',

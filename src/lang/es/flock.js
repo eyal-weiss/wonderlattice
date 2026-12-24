@@ -1,4 +1,6 @@
 Wonderlattice.defineText('flock', 'es', {
+  invitationContext:
+    'Cada ave se orienta observando a las aves cercanas. Toda una bandada puede girar a la vez sin un líder.',
   invitations: {
     orchestra: [
       '¿Cómo sonaría una bandada si cada ave tocara una nota?',
@@ -35,7 +37,7 @@ Wonderlattice.defineText('flock', 'es', {
   birdCount: '{n} aves',
   invitationPrompts: {
     orchestra: [
-      'Estoy creando música con una bandada en movimiento en Wonderlattice. Cada ave sigue a las que tiene cerca. Quiero inventar un sonido para el ave dentro del círculo.',
+      'Quiero inventar un sonido para el ave que está dentro del círculo mientras se mueve con la bandada.',
       'Si dejé el espacio en blanco, pregúntame qué podría hacer el ave para cambiar el sonido y espera. Si ya contesté, ayúdame a probar mi regla con la voz o dando golpecitos. Sugiere un cambio para probar y deja que decida qué versión me gusta.',
     ],
   },

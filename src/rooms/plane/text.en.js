@@ -1,5 +1,7 @@
 /* Bend the plane · visitor-facing words (English). Other languages: text.<lang>.js (docs/TRANSLATING.md). */
 Wonderlattice.defineText('plane', 'en', {
+  invitationContext:
+    'A mathematical rule moves every point in a picture. One rule can bend a circle into the outline of a wing.',
   invitations: {
     kite: [
       'A circle is trying to fly',

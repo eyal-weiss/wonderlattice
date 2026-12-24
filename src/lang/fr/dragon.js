@@ -1,5 +1,7 @@
 /* Plier un dragon · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('dragon', 'fr', {
+  invitationContext:
+    'Une bande de papier se plie en deux, encore et encore. L’ouverture de chaque pli à angle droit fait apparaître une courbe du dragon.',
   invitations: {
     dance: [
       'Apprenez à vos doigts le pas du dragon',

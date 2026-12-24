@@ -1,4 +1,6 @@
 Wonderlattice.defineText('cube', 'fr', {
+  invitationContext:
+    'La répétition des deux mêmes rotations de faces mélange un cube casse-tête et finit par ramener chaque pièce à sa place de départ.',
   invitations: {
     dance: [
       'Apprenez à vos mains une danse à deux temps',

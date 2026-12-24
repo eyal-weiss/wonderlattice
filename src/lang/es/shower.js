@@ -1,5 +1,7 @@
 /* La ducha que nunca se estabiliza · palabras para el visitante (es). */
 Wonderlattice.defineText('shower', 'es', {
+  invitationContext:
+    'El agua tarda en subir por una tubería. Volver a girar el grifo antes de que llegue el último cambio puede hacer que la temperatura oscile.',
   invitations: {
     echo: [
       'A tus hombros les llega tarde el recado',

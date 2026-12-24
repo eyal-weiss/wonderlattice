@@ -1,5 +1,7 @@
 /* Dobla un dragón · palabras para el visitante (es). */
 Wonderlattice.defineText('dragon', 'es', {
+  invitationContext:
+    'Una tira de papel se dobla por la mitad una y otra vez. Al abrir cada pliegue en ángulo recto aparece una curva del dragón.',
   invitations: {
     dance: [
       'Enseña a tus dedos el meneo del dragón',

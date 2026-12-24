@@ -2,6 +2,8 @@
 // Lo que recibe cada persona es su «parte»; un «trozo» es un tramo entero del pastel, un «pedazo» es un trocito de una
 // parte, y lo que Ben quita de su trozo es «el recorte».
 Wonderlattice.defineText('cake', 'es', {
+  invitationContext:
+    'En este ejemplo, tres personas tienen gustos tan distintos que cada una puede recibir un trozo que para ella vale más de la mitad del pastel.',
   invitations: {
     snack: [
       'Inventa una merienda digna de negociación',

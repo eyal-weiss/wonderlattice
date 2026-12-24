@@ -1,5 +1,6 @@
 /* Bend the plane · visitor-facing words (ar). */
 Wonderlattice.defineText('plane', 'ar', {
+  invitationContext: 'قاعدة رياضية تحرّك كل نقطة في صورة. ويمكن لإحدى هذه القواعد أن تثني دائرة لتصير محيط جناح.',
   invitations: {
     kite: [
       'دائرة تحاول الطيران',

@@ -1,5 +1,6 @@
 /* Square wheels, smooth ride · visitor-facing words (he). */
 Wonderlattice.defineText('wheels', 'he', {
+  invitationContext: 'גלגלים מרובעים מתגלגלים בצורה חלקה על כביש שצורתו מותאמת כך שמרכז כל גלגל נשאר באותו גובה.',
   invitations: {
     cargo: [
       'משלוח מיוחד. סופלה אחד לחוץ במיוחד.',

@@ -1,5 +1,7 @@
 /* La route droite qui paraît courbe · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('maps', 'fr', {
+  invitationContext:
+    'Deux avions volent à la même vitesse. Sur une carte plate, l’itinéraire le plus court autour de la Terre peut ressembler à un détour.',
   invitations: {
     postcard: [
       'Mêmes épingles. Deux vacances différentes.',

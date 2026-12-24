@@ -1,5 +1,7 @@
 /* La douche qui ne se stabilise jamais · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('shower', 'fr', {
+  invitationContext:
+    'L’eau met du temps à monter dans un tuyau. Un nouveau tour de robinet avant que le précédent ait fait effet peut faire osciller la température.',
   invitations: {
     echo: [
       'Vos épaules ont reçu le message en retard',

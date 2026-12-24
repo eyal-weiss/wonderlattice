@@ -1,5 +1,6 @@
 /* The tempting shortcut · visitor-facing words (ar). */
 Wonderlattice.defineText('traffic', 'ar', {
+  invitationContext: 'يختار كل سائق أسرع طريق. وقد يغيّر فتح اختصار هذه الاختيارات بما يكفي لإبطاء الجميع.',
   invitations: {
     sign: [
       'ماذا تكتبون على لافتة فوق الاختصار؟',

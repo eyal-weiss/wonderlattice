@@ -1,4 +1,5 @@
 Wonderlattice.defineText('tiles', 'he', {
+  invitationContext: 'כיפוף של צלע אחת משנה גם את בת הזוג שלה, כך שעותקים של האריח עדיין משתלבים בלי רווחים.',
   invitations: {
     crowd: [
       'מה כל הקהל הזה יודע?',

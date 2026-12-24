@@ -111,9 +111,19 @@ for (const lang of ['en', 'he', 'ar', 'es', 'fr', 'pt']) {
           const text = (id) => document.getElementById(id).innerText;
           const choice = text('invite-choice');
           const card = document.getElementById('invitation');
+          const W = window.Wonderlattice;
+          const id = document.body.dataset.room;
+          const words = W.text(id);
+          const draft = document.getElementById('invite-prompt').value;
+          const url =
+            'https://wonderlattice.com/room/' + id + '/?lang=' + W.lang + '#room=' + id + '&idea=' + W.invitations.key;
           if (
             !choice.includes('____') ||
-            !document.getElementById('invite-prompt').value.includes(choice) ||
+            !draft.includes(choice) ||
+            !draft.includes(words.name) ||
+            !words.invitationContext ||
+            !draft.includes(words.invitationContext) ||
+            !draft.endsWith(url) ||
             !text('invite-action') ||
             card.scrollWidth > card.clientWidth + 1 ||
             document.documentElement.scrollWidth > innerWidth + 1
@@ -294,4 +304,22 @@ test('changing the floor tool refreshes the prompt without replacing an edit', a
   await page.locator('#scene-controls [data-mode="1"]').click();
   await expect(preview).toContainText('Remove squares');
   await expect(draft).toHaveValue('a secret view');
+});
+
+test('a copied prompt explains the experiment and links only to the activity', async ({ page }) => {
+  await page.goto('/?lang=en#room=chaos&idea=window&jump=65');
+  await page.locator('#invite-explore').click();
+  await page.locator('#invite-ai').click();
+  await page.locator('#invite-include').uncheck();
+  await page.locator('#invite-copy').click();
+  const copied = await page.evaluate(() => window.__clipboard.at(-1));
+  expect(copied).toContain('“Random jumps, perfect triangle” on wonderlattice.com');
+  expect(copied).toContain('halfway toward a randomly chosen corner');
+  expect(copied).toContain('Outside my tiny triangular window is ____');
+  const url = 'https://wonderlattice.com/room/chaos/?lang=en#room=chaos&idea=window';
+  expect(copied.endsWith(url)).toBe(true);
+  expect(copied).not.toContain('65');
+  await page.locator('#invite-prompt').fill(copied.replace(url, '').trim());
+  await page.locator('#invite-copy').click();
+  expect(await page.evaluate(() => window.__clipboard.at(-1))).not.toContain('https://');
 });

@@ -1,5 +1,7 @@
 /* The table that forgets · visitor-facing words (English). */
 Wonderlattice.defineText('billiards', 'en', {
+  invitationContext:
+    'Two balls start on almost identical paths. The shape of the table determines how quickly their paths can separate.',
   invitations: {
     lace: [
       'Let a billiard ball make you some lace.',

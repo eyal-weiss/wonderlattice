@@ -1,4 +1,6 @@
 Wonderlattice.defineText('tiles', 'es', {
+  invitationContext:
+    'Al doblar un lado también cambia el lado que encaja con él, así que las copias de la baldosa siguen ajustándose sin huecos.',
   invitations: {
     crowd: [
       '¿Qué sabe toda esta multitud?',

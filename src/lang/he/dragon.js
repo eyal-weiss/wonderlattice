@@ -1,5 +1,6 @@
 /* Fold a dragon · visitor-facing words (he). */
 Wonderlattice.defineText('dragon', 'he', {
+  invitationContext: 'רצועת נייר מתקפלת לשניים שוב ושוב. כשפותחים כל קפל לזווית ישרה, מתגלה עקומת הדרקון.',
   invitations: {
     dance: [
       'למדו את האצבעות את ריקוד הדרקון',

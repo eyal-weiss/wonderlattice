@@ -1,5 +1,7 @@
 /* The hotel that is always full · visitor-facing words (English). */
 Wonderlattice.defineText('hotel', 'en', {
+  invitationContext:
+    'An endless hotel can make room even when every room is full. Moving each guest one door along frees room 1.',
   invitations: {
     bell: [
       'One ding means grab your slippers.',

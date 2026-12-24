@@ -1,4 +1,5 @@
 Wonderlattice.defineText('fireflies', 'he', {
+  invitationContext: 'לכל גחלילית יש קצב משלה. כשהן מגיבות להבזקים זו של זו, כל הקבוצה יכולה להבהב יחד.',
   invitations: {
     rebel: [
       'האחו מצא קצב. מצטרפים?',
