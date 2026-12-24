@@ -1,5 +1,7 @@
 /* Gana quien pide · palabras para el visitante (es). */
 Wonderlattice.defineText('matching', 'es', {
+  concept: 'Algoritmo de Gale–Shapley',
+  playQuestion: '¿Se pueden formar parejas de manera justa?',
   invitationContext:
     'Seis alumnos y seis clubes se ordenan mutuamente según sus preferencias. Que las propuestas partan de unos u otros puede cambiar qué parejas terminan juntas.',
   invitations: {

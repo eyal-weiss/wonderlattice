@@ -1,4 +1,6 @@
 Wonderlattice.defineText('weather', 'es', {
+  concept: 'Efecto mariposa',
+  playQuestion: '¿Puede una diferencia diminuta cambiar el tiempo que hará?',
   invitationContext:
     'Dos sistemas meteorológicos simulados siguen las mismas reglas. Una diferencia diminuta al principio crece hasta que sus trayectorias parecen no tener relación.',
   invitations: {

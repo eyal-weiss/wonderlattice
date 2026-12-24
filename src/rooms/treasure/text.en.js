@@ -1,5 +1,7 @@
 /* The imperfect treasure detector · visitor-facing words (English). */
 Wonderlattice.defineText('treasure', 'en', {
+  concept: 'Base rate fallacy',
+  playQuestion: 'Why does a good test raise so many false alarms?',
   invitationContext:
     'A detector sometimes beeps over empty sand. When treasure is rare, even an accurate detector can give mostly false alarms.',
   invitations: {

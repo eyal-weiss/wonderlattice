@@ -1,5 +1,7 @@
 /* The staircase of sound · visitor-facing words (English). */
 Wonderlattice.defineText('stairs', 'en', {
+  concept: 'Shepard tone',
+  playQuestion: 'Can a sound keep rising forever?',
   invitationContext: 'Layers of sound an octave apart fade in and out, making a repeating scale seem to climb forever.',
   invitations: {
     lift: [

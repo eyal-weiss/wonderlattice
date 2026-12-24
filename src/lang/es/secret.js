@@ -1,4 +1,6 @@
 Wonderlattice.defineText('secret', 'es', {
+  concept: 'Intercambio de claves de Diffie–Hellman',
+  playQuestion: '¿Cómo se crea una clave secreta en público?',
   eyebrow: 'TEORÍA DE NÚMEROS',
   name: 'Un secreto gritado de un lado a otro',
   tagline: 'Dos personas acuerdan un secreto mientras todos escuchan, y quienes escuchan siguen sin descubrirlo.',

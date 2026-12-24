@@ -1,5 +1,11 @@
 import { test, expect, ROOMS, PUBLISHED, expectRoom } from './helpers.js';
 
+// The rooms with a full page of their own in English and Spanish (those with a `concept` in their words).
+const REFERENCE = [
+  ...['traffic', 'shots', 'hotel', 'ribbon', 'galton', 'cheaters', 'weather', 'secret', 'handshakes', 'chaos'],
+  ...['stopping', 'treasure', 'matching', 'arch', 'stairs'],
+];
+
 // Each room has a share page (/room/<id>/) with its own link preview, made by the build. Only the built
 // site (SERVE_DIR=dist, as in CI) has them.
 test.beforeEach(() => test.skip(process.env.SERVE_DIR !== 'dist', 'share pages are made by the build'));
@@ -48,9 +54,7 @@ test('search engines get robots.txt and a sitemap of the published rooms', async
   expect(listed).toEqual([
     '/',
     ...PUBLISHED.map((id) => `/room/${id}/`),
-    ...PUBLISHED.filter((id) => ['hotel', 'galton', 'ribbon', 'traffic', 'shots'].includes(id)).map(
-      (id) => `/es/room/${id}/`,
-    ),
+    ...PUBLISHED.filter((id) => REFERENCE.includes(id)).map((id) => `/es/room/${id}/`),
   ]);
   for (const path of listed) expect((await request.get(path)).status(), path).toBe(200);
 });
@@ -85,12 +89,12 @@ test('each language has its own home page for search engines', async ({ request,
   await expect(page.locator('html')).toHaveAttribute('lang', 'he');
 });
 
-test('reference pages have readable sources before scripting and open the experiment in place', async ({
-  request,
-  page,
-}) => {
-  for (const lang of ['en', 'es'])
-    for (const id of ['traffic', 'shots', 'hotel', 'ribbon', 'galton']) {
+for (const id of REFERENCE)
+  test(`the reference page of ${id} has readable sources before scripting and opens in place`, async ({
+    request,
+    page,
+  }) => {
+    for (const lang of ['en', 'es']) {
       const path = (lang === 'es' ? '/es' : '') + '/room/' + id + '/';
       const html = await (await request.get(path)).text();
       expect(html).toContain('hreflang="es"');
@@ -104,7 +108,8 @@ test('reference pages have readable sources before scripting and open the experi
       expect(destinations.length).toBeGreaterThanOrEqual(2);
       await expect(related).toHaveCount(destinations.length);
       for (const [i, to] of destinations.entries()) {
-        await expect(related.nth(i)).toHaveAttribute('href', new RegExp('/room/' + to + '/\\?lang=' + lang + '$'));
+        const place = lang === 'es' && REFERENCE.includes(to) ? '/es/room/' : '/room/';
+        await expect(related.nth(i)).toHaveAttribute('href', `${place}${to}/?lang=${lang}`);
         await expect(related.nth(i)).toHaveText(
           await page.evaluate((id) => globalThis.Wonderlattice.room(id).name, to),
         );
@@ -113,6 +118,11 @@ test('reference pages have readable sources before scripting and open the experi
       await expect(page.locator('html')).toHaveAttribute('lang', lang);
       await expect(page.locator('#scene-status')).not.toBeEmpty();
     }
+  });
+
+test('leaving a reference page and coming back, and opening it in another language', async ({ page }) => {
+  await page.goto('/es/room/galton/');
+  await expectRoom(page, 'galton');
   await page.locator('#room-home').click();
   await expectRoom(page, 'home');
   await page.goBack();

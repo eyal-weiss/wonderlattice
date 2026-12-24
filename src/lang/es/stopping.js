@@ -1,5 +1,7 @@
 /* Detente en el 37% · palabras para el visitante (es). */
 Wonderlattice.defineText('stopping', 'es', {
+  concept: 'Problema de la secretaria',
+  playQuestion: '¿Cuándo conviene elegir y dejar de buscar?',
   eyebrow: 'PARADA ÓPTIMA',
   name: 'Detente en el 37%',
   tagline:

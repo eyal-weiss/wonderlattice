@@ -1,4 +1,6 @@
 Wonderlattice.defineText('treasure', 'es', {
+  concept: 'Falacia de la tasa base',
+  playQuestion: '¿Por qué una buena prueba da tantas falsas alarmas?',
   invitationContext:
     'A veces un detector pita sobre arena sin nada debajo. Cuando los tesoros son escasos, incluso un detector preciso puede dar sobre todo falsas alarmas.',
   invitations: {
