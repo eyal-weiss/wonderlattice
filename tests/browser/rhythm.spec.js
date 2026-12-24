@@ -151,3 +151,55 @@ test('rhythm room: with three rings, the last row of boxes stays inside a squari
     expect(await page.evaluate(() => window.__lowest), `${width} × ${height}`).toBeLessThanOrEqual(1.0001);
   }
 });
+
+test('rhythm room: a four-step ring can be opened on the loom, in a tab of its own', async ({ page }) => {
+  test.slow();
+  await page.goto('/?lang=en#room=rhythm&idea=fabric');
+  await page.locator('#invite-explore').click();
+  await page.locator('#invite-ai').click();
+  await page.locator('#invite-prompt').fill('private scarf idea');
+  const weave = page.locator('#rhythm-weave');
+  await expect(weave).toBeHidden();
+  await setRange(page, '#c-steps', 4);
+  await expect(weave).toBeVisible();
+  await expect(weave).toHaveAttribute('rel', 'noopener');
+  await setRange(page, '#c-beats', 1);
+  await setRange(page, '#c-start', 1);
+  // ...x, then x..., .x.. and ..x.
+  await expect(weave).toHaveAttribute('href', /tieup=16920(&|$)/);
+
+  // Following it stops the sound and leaves the rhythm as it was.
+  const sound = page.locator('#scene-action');
+  await sound.click();
+  await expect(sound).not.toHaveText('Turn sound on');
+  const opened = page.context().waitForEvent('page');
+  await weave.click();
+  const loom = await opened;
+  await expect(loom).toHaveURL(/tieup=16920(&|$)/);
+  expect(await loom.evaluate(() => window.opener)).toBeNull();
+  await expect(loom.locator('body')).toHaveAttribute('data-room', 'loom');
+  await expect(loom.locator('.loom-cell[aria-pressed="true"]')).toHaveCount(4);
+  const corner = loom.locator('.loom-cell[data-treadle="0"][data-shaft="3"]');
+  await expect(corner).toHaveAttribute('aria-pressed', 'true');
+  await corner.click();
+  await expect(corner).toHaveAttribute('aria-pressed', 'false');
+  await loom.close();
+  await expect(page.locator('#invite-prompt')).toHaveValue('private scarf idea');
+  await expect(sound).toHaveText('Turn sound on');
+  await expect(status(page)).toHaveText('1 beat in 4 steps');
+  await expect(page.locator('#c-start')).toHaveValue('1');
+
+  // The link follows the ring being edited, with all four beats or none.
+  await page.locator('[data-rings="1"]').click();
+  await expect(weave).toBeVisible();
+  await page.locator('[data-edit="1"]').click();
+  await expect(weave).toBeHidden();
+  await setRange(page, '#c-stepsb', 4);
+  await setRange(page, '#c-beatsb', 4);
+  await expect(weave).toBeVisible();
+  await expect(weave).toHaveAttribute('href', /tieup=65535(&|$)/);
+  await setRange(page, '#c-beatsb', 0);
+  await expect(weave).toHaveAttribute('href', /tieup=0(&|$)/);
+  await setRange(page, '#c-stepsb', 5);
+  await expect(weave).toBeHidden();
+});

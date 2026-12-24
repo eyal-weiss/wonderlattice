@@ -1,5 +1,6 @@
 /* Les rythmes d’Euclide · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('rhythm', 'fr', {
+  weave: 'Tissez cet anneau dans un nouvel onglet',
   invitationContext:
     'L’expérience répartit un nombre choisi de coups aussi régulièrement que possible autour d’un cercle de pas qui se répète.',
   invitations: {
@@ -25,7 +26,7 @@ Wonderlattice.defineText('rhythm', 'fr', {
     ],
     fabric: [
       'Tissez un rythme dans une écharpe.',
-      'Créez un rythme de quatre pas. Dessinez quatre cases et coloriez les coups. Répétez la rangée en dessous en la décalant d’une case et en ramenant à l’autre bout la case qui dépasse. Quand changerez-vous de sens ?',
+      'Créez un rythme de quatre pas avec un ou trois coups. Tissez-le avec le lien, réglez « Ordre des pédales » sur « En pointe » et voyez le motif rebrousser chemin. Ou dessinez des rangées décalées sur papier.',
       'Le motif repart en sens inverse quand ____.',
     ],
     echo: [

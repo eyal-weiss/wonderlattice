@@ -18,6 +18,10 @@ This file is a changelog of the site, newest first. How the code fits together i
 
 ## Unreleased
 
+- **Weave a rhythm.** Set a ring to four steps and open it in the mathematical loom in a new tab.
+  The beats become dark threads on the bottom row. Each new row moves them one place to the right.
+  Try one or three beats and switch Pedal order to Point to turn the stripes back.
+
 - **Make a prompt** names the room, explains how its experiment works, and includes an editable link
   to the activity on wonderlattice.com. The link includes the language and leaves out personal edits
   and settings. The explanation works without opening the link, including in the offline edition.

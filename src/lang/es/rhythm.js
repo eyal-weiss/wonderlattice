@@ -1,5 +1,6 @@
 /* Ritmos de Euclides · palabras para el visitante (es). */
 Wonderlattice.defineText('rhythm', 'es', {
+  weave: 'Teje este anillo en una pestaña nueva',
   invitationContext:
     'El experimento reparte un número elegido de golpes de la forma más uniforme posible alrededor de un círculo de pasos que se repite.',
   invitations: {
@@ -25,7 +26,7 @@ Wonderlattice.defineText('rhythm', 'es', {
     ],
     fabric: [
       'Teje un ritmo en una bufanda.',
-      'Crea un ritmo de cuatro pasos. Dibuja cuatro casillas y sombrea los golpes. Repite la fila debajo desplazándola una casilla hacia un lado y pasando la que sale al otro extremo. ¿Cuándo cambiarás de sentido?',
+      'Crea un ritmo de cuatro pasos con uno o tres golpes. Téjelo con el enlace, cambia “Orden de los pedales” a “En punta” y mira cómo da la vuelta el dibujo. O dibuja filas desplazadas en papel.',
       'El dibujo da la vuelta cuando ____.',
     ],
     echo: [

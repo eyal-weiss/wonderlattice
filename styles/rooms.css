@@ -24,6 +24,16 @@
   font-size: 1.375rem;
   margin-top: 2px;
 }
+#rhythm-weave {
+  color: var(--em);
+  text-align: center;
+}
+/* Leave room for the pinned drawing when the link receives keyboard focus. */
+@media (max-width: 760px) and (min-height: 560px) {
+  #rhythm-weave {
+    scroll-margin-block-start: 60svh;
+  }
+}
 .scene-tip:empty {
   display: none;
 }

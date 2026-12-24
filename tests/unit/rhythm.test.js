@@ -156,3 +156,25 @@ test('Euclid’s divisions for 8 and 3, and the greatest common divisor', () => 
   assert.equal(R.greatest(16, 5), 1);
   assert.deepEqual(R.divisions(5, 0), []);
 });
+
+test('a four-step rhythm is the first pass of its cloth, and each later pass moves one place right', () => {
+  const Loom = globalThis.Wonderlattice.models.loom;
+  const straight = Loom.orders[0];
+  for (let k = 0; k <= 4; k++)
+    for (let r = 0; r < 4; r++) {
+      const first = R.pattern(k, 4, r);
+      const cloth = Loom.drawdown(straight, R.loomTieup(k, r), straight, 8, 8);
+      cloth.forEach((row, i) =>
+        assert.deepEqual(
+          row,
+          Array.from({ length: 8 }, (_, j) => first[(j - i + 8) % 4]),
+          `E(${k}, 4) from step ${r}, pass ${i}`,
+        ),
+      );
+    }
+  // Known cloths, and the two that never interlace.
+  assert.equal(R.loomTieup(1, 0), Loom.tieups.thin);
+  assert.equal(R.loomTieup(2, 0), Loom.tieups.plain);
+  assert.equal(R.loomTieup(0, 0), 0);
+  assert.equal(R.loomTieup(4, 0), 65535);
+});

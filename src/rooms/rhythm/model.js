@@ -58,6 +58,16 @@
   /** The ring's pattern: E(k, n) started from step r. */
   const pattern = (k, n, r) => rotate(euclid(k, n), r);
 
+  /** With straight threading and treadling, the first pass across the loom is the four-step ring.
+   * Each later pass shifts it one thread to the right. The loom stores four shaft bits per pedal. */
+  function loomTieup(k, r) {
+    const p = pattern(k, 4, r);
+    let bits = 0;
+    for (let treadle = 0; treadle < 4; treadle++)
+      for (let shaft = 0; shaft < 4; shaft++) if (p[(shaft - treadle + 4) % 4]) bits |= 1 << (4 * treadle + shaft);
+    return bits;
+  }
+
   /** The steps that are beats. */
   const beats = (p) => p.flatMap((on, i) => (on ? [i] : []));
 
@@ -135,6 +145,7 @@
     line,
     lineStart,
     pattern,
+    loomTieup,
     beats,
     gaps,
     spread,
