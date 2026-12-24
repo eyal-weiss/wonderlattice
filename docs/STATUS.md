@@ -35,6 +35,10 @@ This file is a changelog of the site, newest first. How the code fits together i
 - **Every language has its own home page in search.** The home page told search engines that its Hebrew, Spanish,
   French, Portuguese and Arabic versions were copies of the English one. Each now gives its own address, and
   the page lists all six.
+- **Ten more playable pages** in English and Spanish, each with a question, an explanation, sources and related rooms:
+  the prisoner's dilemma, the butterfly effect, Diffie–Hellman key exchange, six degrees of separation, the
+  Sierpiński triangle, the secretary problem, the base rate fallacy, the Gale–Shapley algorithm, the catenary and
+  the Shepard tone. That makes fifteen.
 
 ## 2026-12-14
 

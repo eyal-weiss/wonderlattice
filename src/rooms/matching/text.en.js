@@ -1,5 +1,7 @@
 /* Who asks wins · visitor-facing words (English). */
 Wonderlattice.defineText('matching', 'en', {
+  concept: 'Gale–Shapley algorithm',
+  playQuestion: 'Is there a fair way to match everyone?',
   invitationContext:
     'Six students and six clubs rank each other. Who makes the offers can change which pairs end up together.',
   invitations: {

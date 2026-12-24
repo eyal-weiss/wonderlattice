@@ -1,5 +1,7 @@
 /* Cuélgala, inviértela, constrúyela · palabras para el visitante (es). */
 Wonderlattice.defineText('arch', 'es', {
+  concept: 'Catenaria',
+  playQuestion: '¿Qué forma mantiene en pie un arco?',
   invitationContext:
     'Una cadena cuelga entre dos clavijas. Puesta del revés, su curva muestra cómo unas piedras sueltas pueden formar un arco estable.',
   invitations: {

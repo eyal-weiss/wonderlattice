@@ -1,5 +1,7 @@
 /* Kaleidoscope of cheaters · visitor-facing words (English). */
 Wonderlattice.defineText('cheaters', 'en', {
+  concept: 'Prisoner’s dilemma',
+  playQuestion: 'Can cooperation survive when cheating pays more?',
   eyebrow: 'COOPERATION',
   name: 'Kaleidoscope of cheaters',
   tagline: 'One cheater among cooperators, one simple rule, and a rug of war and peace that keeps changing.',

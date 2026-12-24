@@ -1,5 +1,7 @@
 /* Random jumps, perfect triangle · visitor-facing words (English). */
 Wonderlattice.defineText('chaos', 'en', {
+  concept: 'Sierpiński triangle',
+  playQuestion: 'Can chance create order?',
   invitationContext:
     'A dot keeps jumping halfway toward a randomly chosen corner of a triangle. Its trail reveals triangles inside triangles.',
   invitations: {

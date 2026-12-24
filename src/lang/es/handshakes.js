@@ -1,5 +1,7 @@
 /* Seis apretones de manos · palabras para el visitante (es). */
 Wonderlattice.defineText('handshakes', 'es', {
+  concept: 'Seis grados de separación',
+  playQuestion: '¿Por qué hay tan pocos pasos entre dos desconocidos?',
   invitationContext:
     'Las personas de un anillo conocen a sus vecinos más cercanos. Unas pocas amistades a larga distancia pueden acortar mucho los caminos entre la gente.',
   invitations: {

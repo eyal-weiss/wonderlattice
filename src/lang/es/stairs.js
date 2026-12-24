@@ -1,5 +1,7 @@
 /* La escalera del sonido · palabras para el visitante (es). */
 Wonderlattice.defineText('stairs', 'es', {
+  concept: 'Tono de Shepard',
+  playQuestion: '¿Puede un sonido subir sin fin?',
   invitationContext:
     'Capas de sonido separadas por una octava aparecen y se desvanecen, de modo que una escala que se repite parece subir sin fin.',
   invitations: {

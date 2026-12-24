@@ -1,5 +1,7 @@
 /* A secret shouted across the room · visitor-facing words (English). */
 Wonderlattice.defineText('secret', 'en', {
+  concept: 'Diffie–Hellman key exchange',
+  playQuestion: 'How do you create a secret key in public?',
   eyebrow: 'NUMBER THEORY',
   name: 'A secret shouted across the room',
   tagline: 'Two people agree on a secret while everyone listens, and the listeners still can’t work it out.',

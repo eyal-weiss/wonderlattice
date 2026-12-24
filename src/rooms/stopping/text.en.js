@@ -1,5 +1,7 @@
 /* Stop at 37% · visitor-facing words (English). */
 Wonderlattice.defineText('stopping', 'en', {
+  concept: 'Secretary problem',
+  playQuestion: 'When should you stop looking and choose?',
   eyebrow: 'OPTIMAL STOPPING',
   name: 'Stop at 37%',
   tagline: 'Turn 100 cards one at a time and stop at the biggest. A simple rule wins more than a third of the time.',

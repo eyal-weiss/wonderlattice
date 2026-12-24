@@ -1,5 +1,7 @@
 /* Six handshakes · visitor-facing words (English). */
 Wonderlattice.defineText('handshakes', 'en', {
+  concept: 'Six degrees of separation',
+  playQuestion: 'Why are strangers so few steps apart?',
   invitationContext:
     'People in a ring know their nearest neighbors. A few long-distance friendships can make the paths between people much shorter.',
   invitations: {

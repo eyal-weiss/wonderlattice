@@ -326,7 +326,8 @@ choice, then English. The built site uses `/room/<id>/` before the hash so previ
 and picture. Most share pages forward to the home page with the query and hash intact. From disk the copy
 buttons provide settings instead.
 
-Traffic, shots, ribbon, Galton and hotel have playable pages at both `/room/<id>/` and `/es/room/<id>/`.
+Rooms with a `concept` in their English and Spanish words (fifteen so far, such as traffic, galton and weather) have
+playable pages at both `/room/<id>/` and `/es/room/<id>/`.
 The build uses the room's `concept`, `playQuestion`, explanation, sources and related rooms to include a readable
 article in the HTML. It hides the article when the visitor changes room or language. Keep assets relative on disk
 and use `Wonderlattice.asset(path)` for dynamic requests from nested pages. The build lists published pages

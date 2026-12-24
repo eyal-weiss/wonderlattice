@@ -1,5 +1,7 @@
 /* Weather twins · visitor-facing words (English). */
 Wonderlattice.defineText('weather', 'en', {
+  concept: 'Butterfly effect',
+  playQuestion: 'Can a tiny difference change the weather?',
   invitationContext:
     'Two simulated weather systems follow the same rules. A tiny difference at the start grows until their paths look unrelated.',
   invitations: {

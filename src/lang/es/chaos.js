@@ -1,5 +1,7 @@
 /* Saltos al azar, triángulo perfecto · palabras para el visitante (es). */
 Wonderlattice.defineText('chaos', 'es', {
+  concept: 'Triángulo de Sierpiński',
+  playQuestion: '¿Puede el azar crear orden?',
   invitationContext:
     'Un punto recorre la mitad del camino hacia un vértice del triángulo elegido al azar en cada salto. Su rastro revela triángulos dentro de triángulos.',
   invitations: {

@@ -1,5 +1,7 @@
 /* Caleidoscopio de tramposos · palabras para el visitante (es). */
 Wonderlattice.defineText('cheaters', 'es', {
+  concept: 'Dilema del prisionero',
+  playQuestion: '¿Puede sobrevivir la cooperación si conviene más hacer trampa?',
   eyebrow: 'COOPERACIÓN',
   name: 'Caleidoscopio de tramposos',
   tagline: 'Un tramposo entre cooperadores, una regla sencilla y un tapiz de guerra y paz que no deja de cambiar.',

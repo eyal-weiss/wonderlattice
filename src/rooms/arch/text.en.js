@@ -1,5 +1,7 @@
 /* Hang it, flip it, build it · visitor-facing words (English). */
 Wonderlattice.defineText('arch', 'en', {
+  concept: 'Catenary',
+  playQuestion: 'What shape makes an arch stand?',
   invitationContext:
     'A chain hangs between two pegs. Flipped upside down, its curve shows how loose stones can form a stable arch.',
   invitations: {
