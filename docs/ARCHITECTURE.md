@@ -332,6 +332,9 @@ article in the HTML. It hides the article when the visitor changes room or langu
 and use `Wonderlattice.asset(path)` for dynamic requests from nested pages. The build lists published pages
 in `sitemap.xml` and points to it from `robots.txt`.
 
+The home page is one file in every language (`/` and `/?lang=<code>`). The build puts the list of those addresses in
+its head (`hreflang`) and takes the canonical link out; `src/lang/load.js` adds the one that fits the address.
+
 Links like `#room=motion&k=-5&r=42&p=0&ink=0` and trail exports (`wonderlattice-trail`, version 1) live outside the app.
 Keep existing parameter names (for example `ink`, not `palette`, in drawing links) and accept old values. If a
 format must change, bump the trail `version` and keep reading version 1.

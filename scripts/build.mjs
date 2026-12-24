@@ -213,6 +213,20 @@ for (const id of pilots) await import(pathToFileURL(join(root, `src/lang/es/${id
 // Share controls need to know which URLs have a localized preview.
 const localized = '<meta name="wonderlattice-es-pages" content="' + pilots.join(' ') + '" />';
 published = published.replace('<meta name="twitter:card"', localized + '\n    <meta name="twitter:card"');
+
+// The home page is one file in every language (/?lang=es), so it can't carry one canonical address: src/lang/load.js
+// adds the right one. What the file can carry is the list of its language versions, the same for each of them.
+const homes = [
+  ['en', '/'],
+  ...Object.keys(W.languageFiles ?? {}).map((code) => [code, `/?lang=${code}`]),
+  ['x-default', '/'],
+];
+const homeCanonical = `<link rel="canonical" href="${SITE}/" />`;
+if (!published.includes(homeCanonical)) throw new Error('index.html: the canonical link is missing');
+published = published.replace(
+  homeCanonical,
+  homes.map(([code, path]) => `<link rel="alternate" hreflang="${code}" href="${SITE}${path}" />`).join('\n    '),
+);
 writeFileSync(join(dist, 'index.html'), published);
 
 function referencePage(id, lang, image) {
