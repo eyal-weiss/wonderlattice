@@ -1,5 +1,37 @@
 /* El triángulo testarudo · palabras para el visitante (es). */
 Wonderlattice.defineText('truss', 'es', {
+  invitations: {
+    parade: [
+      'Un camión de juguete. Un desfile lentísimo.',
+      'Elige «Una celosía Pratt». Con «Mostrar lo que soporta cada barra» activado, arrastra el camión de un lado a otro. Ponle al desfile un gesto para cada color de barra.',
+      'El público de la meta aclama con locura a ____.',
+    ],
+    rescue: [
+      'Una barra que sobra estrena dirección',
+      'Elige «Bien contado, pero flojo». Toca una diagonal de un cuadrado que tenga dos cruzadas para quitarla. Toca una diagonal discontinua en un cuadrado sin reforzar. Escribe el titular del día de la mudanza.',
+      'El puente salió en portada porque ____.',
+    ],
+    nap: [
+      'Un puente se arranca con un blues',
+      'Elige «Una celosía Pratt». Con «Mostrar lo que soporta cada barra» activado, arrastra el camión de un lado a otro. Pon notas graves a las barras azules y agudas a las rojas. Tararear es opcional.',
+      'Mi melodía cambia cuando ____.',
+    ],
+    flip: [
+      'Gira una diagonal. ¿Qué cambia de color?',
+      'Elige «Una celosía Pratt» y activa «Mostrar lo que soporta cada barra». Aparca a medio camino, quita una diagonal, añade la diagonal opuesta y compara los colores.',
+      'Estas nuevas rayas quedarían fabulosas en ____.',
+    ],
+    pattern: [
+      'Hazle a tu puente un peinado en zigzag',
+      'Elige «Solo cuadrados». Toca líneas discontinuas para añadir una diagonal a cada cuadrado siguiendo tu propio patrón y luego arrastra el camión de un lado a otro.',
+      'Mi puente en zigzag lleva directamente a ____.',
+    ],
+    spot: [
+      'Hay triángulos escondidos a plena vista.',
+      'Busca tres triángulos a tu alrededor, quizá en el cuadro de una bici, una servilleta doblada o un brazo flexionado. Dibuja tu favorito en el aire.',
+      'Si mi triángulo favorito fuera una puerta, daría a ____.',
+    ],
+  },
   eyebrow: 'ESTRUCTURAS',
   name: 'El triángulo testarudo',
   tagline:

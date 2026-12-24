@@ -1,5 +1,37 @@
 /* Random jumps, perfect triangle · visitor-facing words (English). */
 Wonderlattice.defineText('chaos', 'en', {
+  invitations: {
+    window: [
+      'What waits beyond a hole made by chance?',
+      'Choose Three corners and watch the drawing appear. Frame one empty triangle with your fingers and imagine it as a window into somewhere else.',
+      'Outside my tiny triangular window is ____.',
+    ],
+    lace: [
+      'A skyline made by jumping',
+      'Choose “Three corners.” Slide “How far each jump goes” until the gaps suggest buildings. Trace a skyline and put a tiny light in one window.',
+      'Behind the only lit window, ____.',
+    ],
+    fronds: [
+      'A fern with little ferns tucked inside.',
+      'Turn on Grow Barnsley’s fern instead. Find a small frond resembling the whole plant, then curl your arm into a matching shape.',
+      'My arm would unfurl like this whenever it sensed ____.',
+    ],
+    guess: [
+      'Let a dot write the tune',
+      'Choose “Three corners.” Give each corner a syllable. Press “One jump” five times. Join the syllables of the corners the dot jumps toward into a new word.',
+      'In my language, that word means ____.',
+    ],
+    sail: [
+      'Stretch some dots into your weirdest sail.',
+      'Choose “Three corners.” Drag one corner across the picture. Watch the pattern reshape. Keep stretching until your imaginary boat has just the sail it needs.',
+      'My dotted sail is carrying me toward ____.',
+    ],
+    pencil: [
+      'Hop a pencil halfway to somewhere.',
+      'Draw three corner dots. Start anywhere, pick a corner and mark the halfway point. Repeat from each new mark. Connect a handful of marks into a tiny constellation.',
+      'My constellation helps travelers find ____.',
+    ],
+  },
   eyebrow: 'THE CHAOS GAME',
   name: 'Random jumps, perfect triangle',
   tagline:

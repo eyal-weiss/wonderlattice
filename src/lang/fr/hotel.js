@@ -1,5 +1,37 @@
 /* L’hôtel toujours complet · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('hotel', 'fr', {
+  invitations: {
+    bell: [
+      'Un « ding », et on enfile ses pantoufles.',
+      'Choisissez « Un client de plus » et touchez la carte « +1 ». Inventez un signal pour dire qu’on passe à la chambre d’à côté, un « ding » tout doux ou des doigts qui frétillent en silence.',
+      'Dans cet hôtel, deux « ding » signifient ____.',
+    ],
+    suites: [
+      'Quatre chambres vides. On y met quoi ?',
+      'Choisissez « Un client de plus » et touchez la carte « +5 ». Une fois le nouveau venu entré dans la chambre 1, meublez les chambres vides 2 à 5 en quelques gribouillis dans les airs.',
+      'La chambre à laquelle personne ne s’attend est entièrement remplie de ____.',
+    ],
+    trail: [
+      'Visite de l’hôtel en zigzag, au creux de la main.',
+      'Choisissez « Une infinité de cars » et touchez la carte « Zigzag ». Tracez sur votre paume un parcours d’arrivée en allers-retours, avec une petite fioriture du doigt à chaque virage.',
+      'Au prochain tournant, ma visite de l’hôtel révèle ____.',
+    ],
+    contrary: [
+      'Un toc-toc secret pour le passager oublié',
+      'Choisissez « Le car à pile ou face ». Retournez des pièces sur la diagonale en les touchant. Transformez les cinq premiers lancers du nouveau passager en coups frappés, avec un doigt pour F et deux pour P.',
+      'Mon rythme ferait un excellent toc-toc secret pour ____.',
+    ],
+    wide: [
+      'Un couloir qui joue à saute-porte',
+      'Choisissez « Un client de plus » et touchez la carte « ×2 ». Suivez les anciens clients jusqu’aux portes paires. Inventez une série d’écriteaux pour les portes impaires après la chambre 1.',
+      'Dans mon hôtel, une porte sur deux affiche désormais « ____ ».',
+    ],
+    shoes: [
+      'Tout le monde se pousse. Même la chaussure gauche.',
+      'Alignez plusieurs chaussures ou cuillères. En commençant par le bout, avancez chacune d’une place pour libérer la première. Imaginez une file sans fin.',
+      'À la première place, la nouvelle recrue inattendue est ____.',
+    ],
+  },
   concept: 'Hôtel de Hilbert',
   playQuestion: 'Un hôtel complet peut-il accueillir une infinité de nouveaux clients ?',
   eyebrow: 'INFINI',

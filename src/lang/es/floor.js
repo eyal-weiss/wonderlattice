@@ -1,4 +1,36 @@
 Wonderlattice.defineText('floor', 'es', {
+  invitations: {
+    rug: [
+      'Una alfombra con vistas secretas',
+      'Elige «Un suelo entero» y luego «Quitar casillas». Recorta dos mirillas. Pasa a «Colocar fichas» y remienda la alfombra por parejas. Los huecos que queden serán ventanas extra.',
+      'Por el agujero favorito de mi alfombra puedo ver ____.',
+    ],
+    moat: [
+      'Aísla una casilla. No hace falta agua.',
+      'Elige «Un suelo entero» y luego «Quitar casillas». Recorta todas las vecinas de una casilla hasta convertirla en una isla diminuta.',
+      'En mi isla hay enterrado ____.',
+    ],
+    duel: [
+      'Gana la última ficha. ¿O no?',
+      'Elige «Un suelo entero» y «Colocar fichas». Túrnate con alguien o alterna las manos hasta que no quepa nada más. Inventa una regla que cambie quién gana.',
+      'En mi versión, la última ficha ____.',
+    ],
+    letter: [
+      'Un abecedario hecho de agujeros',
+      'En «Un suelo entero», usa «Quitar casillas» para tallar tu inicial. Pasa a «Colocar fichas» y rodéala. Convierte los huecos rebeldes en una letra nueva.',
+      'Mi nueva letra suena como ____.',
+    ],
+    pinwheel: [
+      'Haz un molinillo que no necesita viento.',
+      'Elige «Un suelo entero» y «Colocar fichas». Imagina un cuadrado de dos por dos en el centro. Pon una ficha junto a cada lado, desplazada una casilla en el sentido de las agujas del reloj.',
+      'Mi suelo giratorio merece estar en un palacio hecho para ____.',
+    ],
+    leftovers: [
+      'Monedas y botones buscan pareja. ¿Quién se queda suelto?',
+      'Reúne más monedas que botones, o al revés. Forma parejas con uno de cada. Monta una escultura con lo que sobre.',
+      'Mi escultura de sobras es un monumento a ____.',
+    ],
+  },
   eyebrow: 'INVARIANTES',
   name: 'El suelo imposible',
   tagline: 'Faltan dos esquinas y no hay manera de embaldosar el suelo. Una mirada a los colores lo demuestra.',

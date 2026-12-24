@@ -101,6 +101,7 @@
     demo.at += dt;
     if (demo.phase === 0 && demo.at >= DEMO_START) {
       play('one', s, stage);
+      W.invitations.refresh('hotel');
       Object.assign(demo, { phase: 1, at: 0 });
     } else if (demo.phase === 1 && corridorDone() && demo.at >= MOVE + ENTER + DEMO_PAUSE) {
       s.level = 1;
@@ -749,6 +750,14 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'floor' },
 
+    awayIdeas: ['shoes'],
+    invitationStart: (s) =>
+      [
+        t.sceneNames[s.level],
+        s.level === level && card && t.panelEyebrow + ' ' + t.cards[card].face + ' · ' + t.cards[card].rule,
+      ]
+        .filter(Boolean)
+        .join('\n'),
     defaults,
     ranges: {
       level: [0, 3, 'integer'],

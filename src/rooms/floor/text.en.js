@@ -1,5 +1,37 @@
 /* The impossible floor · visitor-facing words (English). */
 Wonderlattice.defineText('floor', 'en', {
+  invitations: {
+    rug: [
+      'A rug with a secret view',
+      'Choose “A whole floor,” then “Remove squares.” Cut two peepholes. Switch to “Lay dominoes” and patch the rug in pairs. Leave any gaps as extra windows.',
+      "Through my rug's favorite hole, I can see ____.",
+    ],
+    moat: [
+      'Strand one square. No water required.',
+      'Choose A whole floor, then Remove squares. Cut away all the neighbors around one square until it becomes a tiny island.',
+      'Buried on my island is ____.',
+    ],
+    duel: [
+      'Last domino wins. Or does it?',
+      'Choose “A whole floor” and “Lay dominoes.” Take turns with a friend or alternate hands until nothing fits. Invent a rule that changes who wins.',
+      'In my version, the last domino ____.',
+    ],
+    letter: [
+      'An alphabet made of holes',
+      'On “A whole floor,” use “Remove squares” to carve your initial. Switch to “Lay dominoes” and surround it. Turn stubborn gaps into a new letter.',
+      'My new letter makes the sound of ____.',
+    ],
+    pinwheel: [
+      'Make a pinwheel that needs no wind.',
+      'Choose “A whole floor” and “Lay dominoes.” Imagine a two-by-two square in the middle. Lay a domino along each edge, shifted one square clockwise.',
+      'My swirling floor belongs in a palace made for ____.',
+    ],
+    leftovers: [
+      "Coins and buttons are pairing up. Who's left?",
+      'Gather more coins than buttons, or the reverse. Make pairs with one of each. Arrange the leftovers into a sculpture.',
+      'My leftover sculpture is a monument to ____.',
+    ],
+  },
   eyebrow: 'INVARIANTS',
   name: 'The impossible floor',
   tagline: 'Two missing corners, and no way to tile the floor. One glance at the colours proves it.',

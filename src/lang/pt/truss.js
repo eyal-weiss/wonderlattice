@@ -1,5 +1,37 @@
 /* O triângulo teimoso · palavras para o visitante (pt). */
 Wonderlattice.defineText('truss', 'pt', {
+  invitations: {
+    parade: [
+      'Um caminhão de brinquedo. Um desfile lentíssimo.',
+      'Escolha “Uma treliça Pratt”. Com “Mostrar o que cada barra carrega” marcado, arraste o caminhão até o outro lado. Dê ao desfile um gesto para cada cor de barra.',
+      'Na chegada, a multidão aplaude loucamente ____.',
+    ],
+    rescue: [
+      'Uma barra sobrando ganha endereço novo',
+      'Escolha “Conta certa, mas bamba”. Toque para tirar uma diagonal de um quadrado com duas cruzadas. Toque numa diagonal tracejada de um quadrado sem trava. Escreva a manchete do dia da mudança.',
+      'A ponte saiu na primeira página porque ____.',
+    ],
+    nap: [
+      'Uma ponte toca um blues',
+      'Escolha “Uma treliça Pratt”. Com “Mostrar o que cada barra carrega” marcado, arraste o caminhão até o outro lado. Dê notas graves às barras azuis e agudas às vermelhas. Cantarolar é opcional.',
+      'Minha melodia muda quando ____.',
+    ],
+    flip: [
+      'Inverta uma diagonal. O que muda de cor?',
+      'Escolha “Uma treliça Pratt” e marque “Mostrar o que cada barra carrega”. Pare o caminhão no meio, tire uma diagonal, ponha a diagonal oposta e compare as cores.',
+      'Essas novas listras ficariam um luxo em ____.',
+    ],
+    pattern: [
+      'Dê à sua ponte um penteado em zigue-zague',
+      'Escolha “Só quadrados”. Toque nas linhas tracejadas para pôr uma diagonal em cada quadrado, no padrão que quiser, e depois arraste o caminhão até o outro lado.',
+      'Minha ponte em zigue-zague leva direto a ____.',
+    ],
+    spot: [
+      'Há triângulos escondidos bem à vista.',
+      'Procure três triângulos por aí, talvez num quadro de bicicleta, num guardanapo dobrado ou num braço flexionado. Trace seu favorito no ar.',
+      'Se meu triângulo favorito fosse uma porta, ela se abriria para ____.',
+    ],
+  },
   eyebrow: 'ESTRUTURAS',
   name: 'O triângulo teimoso',
   tagline:

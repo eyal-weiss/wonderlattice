@@ -1,5 +1,37 @@
 /* Le triangle têtu · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('truss', 'fr', {
+  invitations: {
+    parade: [
+      'Un camion jouet. Un défilé au ralenti extrême.',
+      'Choisissez « Un treillis Pratt ». Avec « Montrer ce que porte chaque barre » activé, faites traverser le camion. Accordez au défilé un geste pour chaque couleur de barre.',
+      'À l’arrivée, la foule acclame à tout rompre ____.',
+    ],
+    rescue: [
+      'Une barre en trop change d’adresse',
+      'Choisissez « Le compte y est, mais il plie ». Dans un carré à deux diagonales, touchez-en une pour la retirer. Touchez ensuite une diagonale en pointillé dans un carré qui n’en a pas. Trouvez le gros titre du jour du déménagement.',
+      'Le pont a fait la une parce que ____.',
+    ],
+    nap: [
+      'Le pont a le blues',
+      'Choisissez « Un treillis Pratt ». Avec « Montrer ce que porte chaque barre » activé, faites traverser le camion. Donnez des notes graves aux barres bleues et des notes aiguës aux rouges. Fredonner est facultatif.',
+      'Mon air change quand ____.',
+    ],
+    flip: [
+      'Retournez une diagonale. Qui change de couleur ?',
+      'Choisissez « Un treillis Pratt » et activez « Montrer ce que porte chaque barre ». Garez le camion au milieu, retirez une diagonale, puis posez la diagonale opposée et comparez les couleurs.',
+      'Ces nouvelles rayures iraient à merveille sur ____.',
+    ],
+    pattern: [
+      'Offrez à votre pont une coupe en zigzag',
+      'Choisissez « Rien que des carrés ». Touchez des pointillés pour ajouter une diagonale à chaque carré selon votre propre motif, puis faites traverser le camion.',
+      'Mon pont en zigzag mène tout droit à ____.',
+    ],
+    spot: [
+      'Des triangles se cachent sous votre nez.',
+      'Cherchez trois triangles autour de vous, par exemple dans un cadre de vélo, une serviette pliée ou un bras plié. Tracez votre préféré en l’air.',
+      'Si mon triangle préféré était une porte, elle s’ouvrirait sur ____.',
+    ],
+  },
   eyebrow: 'STRUCTURES',
   name: 'Le triangle têtu',
   tagline:

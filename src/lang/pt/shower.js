@@ -1,5 +1,37 @@
 /* O chuveiro que nunca sossega · palavras para o visitante (pt). */
 Wonderlattice.defineText('shower', 'pt', {
+  invitations: {
+    echo: [
+      'Seus ombros receberam o recado atrasado',
+      'Escolha “Sua mão”. Deslize a torneira da tela para o quente. Vire estátua até a água mudar e então imite a mudança com os ombros. Tente o frio com os cotovelos.',
+      'Minha dança com atraso seria perfeita para ____.',
+    ],
+    mirror: [
+      'Uma mão se afoba. A outra vai com calma.',
+      'Escolha “Dois banhistas”. Encene a temperatura do Afobado com a mão esquerda e a do Paciente com a direita, subindo quando esquenta e descendo quando esfria.',
+      'Juntas, minhas mãos parecem estar regendo ____.',
+    ],
+    swell: [
+      'Surfe uma onda que se recusa a encolher.',
+      'Escolha “No fio da navalha”. Siga a linha que balança com a ponta do nariz. Dê à sua onda uma trilha sonora, cantarolada ou imaginada.',
+      'Surfar essa onda é como viajar de ____.',
+    ],
+    thumb: [
+      'Dê ao vaivém uma letra só dele',
+      'Escolha “Um banhista”. Mude “Comprimento do cano” ou “Impaciência”. Acompanhe a temperatura com o dedo no ar. Transforme a linha numa assinatura.',
+      'Só ____ poderia ter assinado isso.',
+    ],
+    sips: [
+      'Três giros para contar uma história',
+      'Escolha “Sua mão”. Mexa na torneira da tela três vezes, esperando depois de cada mexida. Dê ao banhista uma fala para cada mudança.',
+      'As últimas palavras do banhista antes de subirem os créditos são “____”.',
+    ],
+    steer: [
+      'Desenhe as instruções de ontem',
+      'Trace uma forma com um dedo. Deixe a outra mão copiar cada curva com duas batidas de atraso. Acelere e dê uma função à nova forma que surgir sem querer.',
+      'Meu desenho atrasado também serve como ____.',
+    ],
+  },
   eyebrow: 'REALIMENTAÇÃO',
   name: 'O chuveiro que nunca sossega',
   tagline: 'Frio demais, quente demais, frio demais… e quanto mais você tenta, pior fica.',

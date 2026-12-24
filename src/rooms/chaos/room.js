@@ -572,6 +572,22 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'weather' },
 
+    awayIdeas: ['pencil'],
+    invitationStart: (s) => {
+      const preset = presets.find((p) => Object.keys(p.settings).every((k) => p.settings[k] === s[k]));
+      return [
+        preset ? preset.name : t.yourOwn,
+        ...(s.fern
+          ? [t.fernCaption]
+          : [
+              t.corners + ' ' + s.corners,
+              t.jump + ' ' + s.jump.toLocaleString(W.numberLocale) + '%',
+              s.rule && t.rule,
+            ]),
+      ]
+        .filter(Boolean)
+        .join('\n');
+    },
     defaults,
     ranges: {
       corners: [3, M.CORNERS, 'integer'],

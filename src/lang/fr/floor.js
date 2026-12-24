@@ -1,4 +1,36 @@
 Wonderlattice.defineText('floor', 'fr', {
+  invitations: {
+    rug: [
+      'Un tapis avec vue secrète',
+      'Choisissez « Un sol entier », puis « Retirer des cases ». Découpez deux judas. Passez à « Poser des dominos » et rapiécez le tapis, deux cases à la fois. Les trous restants deviennent des fenêtres en prime.',
+      'Par le plus beau trou de mon tapis, je vois ____.',
+    ],
+    moat: [
+      'Isolez une case. Sans une goutte d’eau.',
+      'Choisissez « Un sol entier », puis « Retirer des cases ». Découpez toutes les voisines d’une case jusqu’à en faire une île minuscule.',
+      'Sur mon île est enterré ____.',
+    ],
+    duel: [
+      'Le dernier domino gagne. Vraiment ?',
+      'Choisissez « Un sol entier » et « Poser des dominos ». Jouez à tour de rôle avec quelqu’un, ou d’une main puis de l’autre, jusqu’à ce que plus rien ne rentre. Inventez une règle qui change qui gagne.',
+      'Dans ma version, le dernier domino ____.',
+    ],
+    letter: [
+      'Un alphabet fait de trous',
+      'Sur « Un sol entier », utilisez « Retirer des cases » pour creuser votre initiale. Passez à « Poser des dominos » et entourez-la. Faites des trous les plus têtus une nouvelle lettre.',
+      'Ma nouvelle lettre fait le bruit de ____.',
+    ],
+    pinwheel: [
+      'Un moulin à vent qui se passe de vent.',
+      'Choisissez « Un sol entier » et « Poser des dominos ». Imaginez un carré de deux cases sur deux au milieu. Posez un domino le long de chaque côté, décalé d’une case dans le sens des aiguilles d’une montre.',
+      'Mon sol tourbillonnant a sa place dans un palais fait pour ____.',
+    ],
+    leftovers: [
+      'Pièces et boutons se mettent en couple. Qui reste seul ?',
+      'Rassemblez plus de pièces que de boutons, ou l’inverse. Formez des paires avec un de chaque. Faites une sculpture avec les laissés-pour-compte.',
+      'Ma sculpture de restes est un monument à la gloire de ____.',
+    ],
+  },
   eyebrow: 'INVARIANTS',
   name: 'Le sol impossible',
   tagline: 'Deux coins en moins, et aucun moyen de carreler le sol. Un coup d’œil aux couleurs le prouve.',

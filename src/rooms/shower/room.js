@@ -976,6 +976,16 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'fireflies' },
 
+    awayIdeas: ['steer'],
+    invitationStart: (s) =>
+      [
+        t.modeLabel + ' ' + t.modes[s.mode],
+        t.pipe + ' ' + plain(s.pipe) + t.seconds,
+        s.mode === ONE && t.impatience + ' ' + plain(s.impatience),
+        s.mode === HANDS && t.hand + ' ' + t.handValue(Math.round(s.hand)),
+      ]
+        .filter(Boolean)
+        .join('\n'),
     defaults: { mode: RACE, pipe: 2, impatience: EAGER, hand: 0 },
     ranges: {
       mode: [0, HANDS, 'integer'],
@@ -1052,6 +1062,7 @@
         if (!dragging || s.mode !== HANDS) return;
         setHand(s, s.hand + (dx / Math.max(200, st.width * 0.6)) * 100);
         st.setChosen(-1);
+        W.invitations.refresh('shower');
         st.draw();
       },
       /** ← → turn the visitor's tap, or otherwise lengthen and shorten the pipe. */

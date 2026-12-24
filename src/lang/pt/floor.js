@@ -1,4 +1,36 @@
 Wonderlattice.defineText('floor', 'pt', {
+  invitations: {
+    rug: [
+      'Um tapete com vista secreta',
+      'Escolha “Um piso inteiro” e depois “Remover casas”. Recorte dois buraquinhos de espiar. Mude para “Colocar peças” e remende o tapete aos pares. Deixe as falhas como janelas extras.',
+      'Pelo buraco favorito do meu tapete, eu vejo ____.',
+    ],
+    moat: [
+      'Deixe uma casa ilhada. Nem precisa de água.',
+      'Escolha “Um piso inteiro” e depois “Remover casas”. Corte todas as vizinhas ao redor de uma casa até ela virar uma ilhota.',
+      'O tesouro enterrado na minha ilha é ____.',
+    ],
+    duel: [
+      'A última peça vence. Será mesmo?',
+      'Escolha “Um piso inteiro” e “Colocar peças”. Jogue em turnos com alguém, ou alterne as mãos, até não caber mais nada. Invente uma regra que mude quem ganha.',
+      'Na minha versão, a última peça ____.',
+    ],
+    letter: [
+      'Um alfabeto feito de buracos',
+      'Em “Um piso inteiro”, use “Remover casas” para entalhar sua inicial. Mude para “Colocar peças” e cerque a letra. Transforme as falhas teimosas numa letra nova.',
+      'Minha letra nova tem som de ____.',
+    ],
+    pinwheel: [
+      'Faça um cata-vento que dispensa vento.',
+      'Escolha “Um piso inteiro” e “Colocar peças”. Imagine um quadrado de duas por duas casas no meio. Ponha uma peça ao longo de cada lado, deslocada uma casa no sentido horário.',
+      'Meu piso rodopiante combina com um palácio feito para ____.',
+    ],
+    leftovers: [
+      'Moedas e botões formam pares. Quem sobra?',
+      'Junte mais moedas que botões, ou o contrário. Forme pares com uma moeda e um botão. Arrume as sobras numa escultura.',
+      'Minha escultura de sobras é um monumento a ____.',
+    ],
+  },
   eyebrow: 'INVARIANTES',
   name: 'O piso impossível',
   tagline: 'Faltam dois cantos e não há como ladrilhar o piso. Uma olhada nas cores prova isso.',

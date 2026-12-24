@@ -1,5 +1,37 @@
 /* Sauts au hasard, triangle parfait · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('chaos', 'fr', {
+  invitations: {
+    window: [
+      'Qu’y a-t-il derrière un trou né du hasard ?',
+      'Choisissez « Trois coins » et regardez le dessin apparaître. Encadrez un triangle vide avec vos doigts et imaginez une fenêtre sur un ailleurs.',
+      'Devant ma minuscule fenêtre triangulaire, il y a ____.',
+    ],
+    lace: [
+      'Une ville bâtie à coups de sauts',
+      'Choisissez « Trois coins ». Faites glisser « Longueur de chaque saut » jusqu’à ce que les vides évoquent des immeubles. Tracez la silhouette de la ville et allumez une petite lumière à une fenêtre.',
+      'Derrière la seule fenêtre allumée, ____.',
+    ],
+    fronds: [
+      'Une fougère remplie de petites fougères.',
+      'Cochez « Faire pousser la fougère de Barnsley à la place ». Trouvez une petite fronde qui ressemble à la plante entière, puis enroulez votre bras pour l’imiter.',
+      'Mon bras se déroulerait comme ça dès qu’il sentirait ____.',
+    ],
+    guess: [
+      'Laissez un point composer les paroles',
+      'Choisissez « Trois coins ». Donnez une syllabe à chaque coin. Appuyez cinq fois sur « Un saut ». Collez les syllabes des coins visés par le point pour former un nouveau mot.',
+      'Dans ma langue, ce mot veut dire ____.',
+    ],
+    sail: [
+      'Étirez des points en une voile farfelue.',
+      'Choisissez « Trois coins ». Faites glisser un coin à travers l’image. Regardez le motif se déformer. Étirez encore jusqu’à obtenir la voile idéale pour votre bateau imaginaire.',
+      'Ma voile en pointillé m’emporte vers ____.',
+    ],
+    pencil: [
+      'Un crayon qui saute à mi-chemin.',
+      'Dessinez trois points en guise de coins. Partez de n’importe où, choisissez un coin et marquez le milieu du trajet. Recommencez à partir de chaque nouvelle marque. Reliez quelques marques en une mini-constellation.',
+      'Ma constellation aide les voyageurs à trouver ____.',
+    ],
+  },
   eyebrow: 'LE JEU DU CHAOS',
   name: 'Sauts au hasard, triangle parfait',
   tagline:

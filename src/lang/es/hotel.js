@@ -1,5 +1,37 @@
 /* El hotel que siempre está lleno · palabras para el visitante (es). */
 Wonderlattice.defineText('hotel', 'es', {
+  invitations: {
+    bell: [
+      'Un tilín significa que toca ponerse las pantuflas.',
+      'Elige «Un huésped más» y toca +1. Inventa una señal para mudarse a la habitación de al lado, con un tilín dicho bajito o un meneo de dedos en silencio.',
+      'En este hotel, dos tilines significan ____.',
+    ],
+    suites: [
+      'Cuatro habitaciones vacías. ¿Qué metemos dentro?',
+      'Elige «Un huésped más» y toca +5. Cuando el recién llegado entre en la habitación 1, amuebla las habitaciones vacías de la 2 a la 5 con garabatos rápidos en el aire.',
+      'La habitación que nadie se espera está llena hasta arriba de ____.',
+    ],
+    trail: [
+      'Lleva tu palma de ruta en zigzag por el hotel.',
+      'Elige «Autobuses sin fin» y toca Zigzag. Traza en la palma de la mano una ruta de ida y vuelta para registrar a los huéspedes, con una pequeña floritura del dedo en cada giro.',
+      'Al doblar la siguiente esquina, mi ruta por el hotel descubre ____.',
+    ],
+    contrary: [
+      'Un toque secreto para el pasajero que falta',
+      'Elige «El autobús de cara o cruz». Toca tiradas de la diagonal. Convierte las cinco primeras tiradas del nuevo pasajero en una llamada a la puerta, con un dedo para cara y dos para cruz.',
+      'Mi ritmo sería un toque secreto genial para ____.',
+    ],
+    wide: [
+      'Un pasillo que va a saltitos',
+      'Elige «Un huésped más» y toca ×2. Sigue a los huéspedes de siempre hasta las puertas pares. Inventa una serie de carteles para las puertas impares más allá de la habitación 1.',
+      'Ahora, una de cada dos puertas de mi hotel dice «____».',
+    ],
+    shoes: [
+      'Todo el mundo a moverse. Sí, el zapato izquierdo también.',
+      'Pon en fila varios zapatos o cucharas. Empezando por el extremo más alejado, mueve cada objeto un puesto para liberar el primero. Imagina una fila sin fin.',
+      'La visita inesperada que ocupa el primer puesto es ____.',
+    ],
+  },
   concept: 'Hotel de Hilbert',
   playQuestion: '¿Puede un hotel lleno alojar a infinitos huéspedes más?',
   eyebrow: 'INFINITO',
