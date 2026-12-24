@@ -1,5 +1,7 @@
 /* Square wheels, smooth ride · visitor-facing words (English). */
 Wonderlattice.defineText('wheels', 'en', {
+  invitationContext:
+    'Square wheels roll smoothly over a road shaped so that the center of each wheel stays at the same height.',
   invitations: {
     cargo: [
       'Special delivery. One extremely nervous soufflé.',

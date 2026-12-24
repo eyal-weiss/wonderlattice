@@ -4,6 +4,7 @@
  * and "why.*"), so they are translated through the 'page' scope instead.
  */
 Wonderlattice.defineText('motion', 'en', {
+  invitationContext: 'A pen rides on the end of two turning arms. Their lengths and speeds shape the curves it draws.',
   invitations: {
     emblem: [
       'What would your name look like as a flower?',

@@ -2,6 +2,8 @@
 // Ce que reçoit chaque personne est sa « part » ; un « morceau » est un tronçon entier du gâteau, un « bout » un petit
 // morceau d’une part, et ce que Ben enlève de son morceau est « la rognure ».
 Wonderlattice.defineText('cake', 'fr', {
+  invitationContext:
+    'Dans cet exemple, trois personnes ont des goûts si différents que chacune peut recevoir une part qui vaut à ses yeux plus de la moitié du gâteau.',
   invitations: {
     snack: [
       'Inventez un goûter qui mérite des négociations',

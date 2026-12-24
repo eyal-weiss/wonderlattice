@@ -1,5 +1,7 @@
 /* Everyone gets the biggest slice · visitor-facing words (English). */
 Wonderlattice.defineText('cake', 'en', {
+  invitationContext:
+    'In this example, three people have such different tastes that each can get a slice they value at more than half the cake.',
   invitations: {
     snack: [
       'Invent a snack worth negotiating over',

@@ -2,6 +2,8 @@
 // O que cada pessoa recebe é a sua “parte”; um “pedaço” é um trecho inteiro do bolo, um “pedacinho” é um bocado de uma
 // parte, e o que Ben tira do seu pedaço é “a apara”.
 Wonderlattice.defineText('cake', 'pt', {
+  invitationContext:
+    'Neste exemplo, três pessoas têm gostos tão diferentes que cada uma pode receber uma fatia que, para ela, vale mais da metade do bolo.',
   invitations: {
     snack: [
       'Invente um lanche que valha uma negociação',

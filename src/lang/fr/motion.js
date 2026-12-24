@@ -1,4 +1,6 @@
 Wonderlattice.defineText('motion', 'fr', {
+  invitationContext:
+    'Un stylo est fixé au bout de deux bras qui tournent. Leurs longueurs et leurs vitesses façonnent les courbes qu’il trace.',
   invitations: {
     emblem: [
       'À quoi ressemblerait votre prénom en fleur ?',

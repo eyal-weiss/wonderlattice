@@ -1,4 +1,6 @@
 Wonderlattice.defineText('tiles', 'fr', {
+  invitationContext:
+    'La courbure d’un côté modifie aussi le côté correspondant, si bien que les copies du carreau s’emboîtent toujours sans trous.',
   invitations: {
     crowd: [
       'Que sait donc toute cette foule ?',

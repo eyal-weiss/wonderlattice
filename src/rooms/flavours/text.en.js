@@ -1,5 +1,7 @@
 /* The machine that found flavours · visitor-facing words (English). */
 Wonderlattice.defineText('flavours', 'en', {
+  invitationContext:
+    'A table of food ratings has gaps. The experiment uses similarities in people’s tastes to suggest foods they might like.',
   invitations: {
     supper: [
       'Cook for a guest who has never existed',

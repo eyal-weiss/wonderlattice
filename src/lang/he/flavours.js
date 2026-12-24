@@ -1,5 +1,7 @@
 /* The machine that found flavours · visitor-facing words (he). */
 Wonderlattice.defineText('flavours', 'he', {
+  invitationContext:
+    'בטבלת דירוגים של מאכלים יש חורים. הניסוי נעזר בדמיון בין הטעמים של אנשים כדי להציע מאכלים שאולי יאהבו.',
   invitations: {
     supper: [
       'בשלו ארוחה לדמות שמעולם לא התקיימה',

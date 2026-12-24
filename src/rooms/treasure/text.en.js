@@ -1,5 +1,7 @@
 /* The imperfect treasure detector · visitor-facing words (English). */
 Wonderlattice.defineText('treasure', 'en', {
+  invitationContext:
+    'A detector sometimes beeps over empty sand. When treasure is rare, even an accurate detector can give mostly false alarms.',
   invitations: {
     museum: [
       'The Museum of False Alarms',

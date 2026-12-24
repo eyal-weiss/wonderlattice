@@ -1,4 +1,6 @@
 Wonderlattice.defineText('motion', 'pt', {
+  invitationContext:
+    'Uma caneta vai na ponta de dois braços giratórios. O comprimento e a velocidade deles dão forma às curvas que ela desenha.',
   invitations: {
     emblem: [
       'Como seria o seu nome em forma de flor?',

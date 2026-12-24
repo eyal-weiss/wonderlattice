@@ -1,5 +1,7 @@
 /* L’hôtel toujours complet · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('hotel', 'fr', {
+  invitationContext:
+    'Un hôtel infini peut faire de la place même quand toutes les chambres sont occupées. Le déplacement de chaque client vers la chambre suivante libère la chambre 1.',
   invitations: {
     bell: [
       'Un « ding », et on enfile ses pantoufles.',

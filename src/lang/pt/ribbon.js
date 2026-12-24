@@ -1,4 +1,6 @@
 Wonderlattice.defineText('ribbon', 'pt', {
+  invitationContext:
+    'Unir as pontas de uma tira de papel com meia torção cria uma superfície com um só lado e uma única borda contínua.',
   invitations: {
     trail: [
       'Uma trilha de migalhas sem fim',

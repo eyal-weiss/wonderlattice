@@ -1,4 +1,6 @@
 Wonderlattice.defineText('flock', 'fr', {
+  invitationContext:
+    'Chaque oiseau se dirige en observant ses voisins. Toute une nuée peut tourner d’un même mouvement sans chef.',
   invitations: {
     orchestra: [
       'Quelle musique ferait un vol d’oiseaux si chacun jouait une note ?',
@@ -35,7 +37,7 @@ Wonderlattice.defineText('flock', 'fr', {
   birdCount: '{n} oiseaux',
   invitationPrompts: {
     orchestra: [
-      'Je crée de la musique à partir d’un vol d’oiseaux dans Wonderlattice. Chaque oiseau suit ses voisins. Je voudrais inventer un son pour l’oiseau dans le cercle.',
+      'J’aimerais inventer un son pour l’oiseau dans le cercle à mesure qu’il se déplace avec la nuée.',
       'Si j’ai laissé un blanc, demande-moi ce que l’oiseau pourrait faire pour changer le son et attends. Sinon, aide-moi à essayer ma règle avec ma voix ou en tapotant. Propose un changement à tester et laisse-moi choisir la version qui me plaît.',
     ],
   },

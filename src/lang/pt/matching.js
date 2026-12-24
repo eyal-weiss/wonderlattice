@@ -1,5 +1,7 @@
 /* Quem pede ganha · palavras para o visitante (pt). */
 Wonderlattice.defineText('matching', 'pt', {
+  invitationContext:
+    'Seis alunos e seis clubes ordenam uns aos outros por preferência. O lado que faz os pedidos pode mudar quais pares acabam juntos.',
   invitations: {
     wishes: [
       'Luva perdida procura uma segunda vida',

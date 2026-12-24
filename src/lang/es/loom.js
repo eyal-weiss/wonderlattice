@@ -1,4 +1,6 @@
 Wonderlattice.defineText('loom', 'es', {
+  invitationContext:
+    'Una cuadrícula muestra qué hilos se levantan al tejer cada fila. Cambiar una casilla cambia el dibujo de la tela.',
   invitations: {
     signature: [
       'Esconde tu marca en la tela.',

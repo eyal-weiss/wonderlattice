@@ -1,4 +1,5 @@
 Wonderlattice.defineText('plane', 'he', {
+  invitationContext: 'חוק מתמטי מזיז כל נקודה בתמונה. יש חוק שיכול לכופף מעגל לקו מתאר של כנף.',
   invitations: {
     kite: [
       'יש כאן מעגל שמנסה לעוף',

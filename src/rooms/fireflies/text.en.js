@@ -1,5 +1,7 @@
 /* Fireflies that fall into step · visitor-facing words (English). */
 Wonderlattice.defineText('fireflies', 'en', {
+  invitationContext:
+    'Each firefly has its own timer. Responding to the flashes of others can bring the whole group into sync.',
   invitations: {
     rebel: [
       'The meadow found a beat. Are you joining?',

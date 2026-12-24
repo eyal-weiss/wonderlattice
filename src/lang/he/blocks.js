@@ -1,5 +1,7 @@
 /* The leaning tower of blocks · visitor-facing words (he). */
 Wonderlattice.defineText('blocks', 'he', {
+  invitationContext:
+    'מגדל לבנים יכול לנטות מעבר לקצה השולחן אם בכל מפגש בין לבנים, אלה שמעליו מאוזנות על הלבנה שמתחתיו.',
   invitations: {
     skyline: [
       'קו רקיע על הקצה',

@@ -1,5 +1,7 @@
 /* The straight road that looks bent · visitor-facing words (English). */
 Wonderlattice.defineText('maps', 'en', {
+  invitationContext:
+    'Two planes fly at the same speed. On a flat map, the shorter route around Earth can look like a detour.',
   invitations: {
     postcard: [
       'Same pins. Two different holidays.',

@@ -1,5 +1,6 @@
 /* The staircase of sound · visitor-facing words (English). */
 Wonderlattice.defineText('stairs', 'en', {
+  invitationContext: 'Layers of sound an octave apart fade in and out, making a repeating scale seem to climb forever.',
   invitations: {
     lift: [
       'Your fingers just boarded an endless elevator.',

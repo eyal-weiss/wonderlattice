@@ -4,6 +4,8 @@
 // the solfège names used across the Arab world. The words in the picture follow the page's right-to-left direction;
 // only the step count in the middle of the circle is drawn left to right.
 Wonderlattice.defineText('stairs', 'ar', {
+  invitationContext:
+    'طبقات صوتية يفصل بين المتتالية منها أوكتاف تظهر وتخفت تدريجيًا، فيبدو سلّم موسيقي متكرر كأنه يصعد إلى الأبد.',
   invitations: {
     lift: [
       'أصابعكم ركبت للتو مصعدًا بلا نهاية.',

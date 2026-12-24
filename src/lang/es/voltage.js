@@ -1,5 +1,7 @@
 /* Ilumina un pueblo a 100 km · palabras para el visitante (es). */
 Wonderlattice.defineText('voltage', 'es', {
+  invitationContext:
+    'Una línea eléctrica abastece a un pueblo a 100 km. Enviar la misma potencia con más voltaje desperdicia menos energía en calentar el cable.',
   invitations: {
     festival: [
       'Cada ventana encendida se suma a tu festival',

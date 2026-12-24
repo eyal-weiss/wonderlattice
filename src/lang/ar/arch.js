@@ -4,6 +4,8 @@
 // with each of them, and with «شكل السلسلة مقلوبًا» above the turned-over chain. The picture follows the page's
 // right-to-left direction; a length in centimetres is isolated so that it reads left to right.
 Wonderlattice.defineText('arch', 'ar', {
+  invitationContext:
+    'سلسلة تتدلّى بين وتدين. وإذا قُلب منحناها رأسًا على عقب، أظهر كيف يمكن لحجارة سائبة أن تشكّل قوسًا مستقرًا.',
   invitations: {
     doorway: [
       'ضيف ينتظر. ارسموا له بابًا.',

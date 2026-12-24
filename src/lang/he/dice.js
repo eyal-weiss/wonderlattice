@@ -1,4 +1,5 @@
 Wonderlattice.defineText('dice', 'he', {
+  invitationContext: 'הקוביות האלה מנצחות זו את זו במעגל. על כל בחירה ראשונה יש קובייה אחרת שהסיכויים נוטים לטובתה.',
   invitations: {
     fair: [
       'מה ישכנע אתכם להתנדב לבחור ראשונים?',

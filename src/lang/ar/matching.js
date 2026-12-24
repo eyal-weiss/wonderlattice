@@ -3,6 +3,8 @@
 // everyone is «مطابقة» (feminine); one student with one club is «ثنائي» (masculine). «طالب» and «نادٍ» (pl. «أندية»)
 // are masculine: طالب واحد، طالبان، 3 طلاب؛ نادٍ واحد، ناديان، 3 أندية. The picture is drawn left to right.
 Wonderlattice.defineText('matching', 'ar', {
+  invitationContext:
+    'يرتّب ستة طلاب وستة أندية بعضهم بعضًا حسب التفضيل. ويمكن أن يتغيّر مَن يقترن بمَن في النهاية تبعًا للطرف الذي يقدّم العروض.',
   invitations: {
     wishes: [
       'قفاز ضائع يبحث عن حياة ثانية',

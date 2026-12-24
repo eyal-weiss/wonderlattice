@@ -1,4 +1,6 @@
 Wonderlattice.defineText('waves', 'fr', {
+  invitationContext:
+    'Deux ondes de fréquences légèrement différentes se décalent puis se recalent, ce qui fait pulser leur somme.',
   invitations: {
     signature: [
       'Signez sans faire le moindre bruit',

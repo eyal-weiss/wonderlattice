@@ -3,6 +3,7 @@
 // (strip) masculine. After `fold` folds the strip has 2^fold layers or pieces, so their agreement is read from the
 // number of folds: 2 → طبقتان، 4 and 8 → طبقات، 16 and more → طبقة.
 Wonderlattice.defineText('dragon', 'ar', {
+  invitationContext: 'يُطوى شريط ورق إلى نصفين مرة بعد مرة. وعند فتح كل ثنية بزاوية قائمة يظهر منحنى التنين.',
   invitations: {
     dance: [
       'علّموا أصابعكم رقصة التنين',

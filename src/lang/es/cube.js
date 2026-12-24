@@ -1,4 +1,6 @@
 Wonderlattice.defineText('cube', 'es', {
+  invitationContext:
+    'Repetir los mismos dos giros de cara mezcla un cubo mágico y termina por devolver cada pieza a su lugar de partida.',
   invitations: {
     dance: [
       'Enseña a tus manos un baile de dos pasos',

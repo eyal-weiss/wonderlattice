@@ -1,5 +1,7 @@
 /* O caminho reto que parece torto · palavras para o visitante (pt). */
 Wonderlattice.defineText('maps', 'pt', {
+  invitationContext:
+    'Dois aviões voam na mesma velocidade. Num mapa plano, a rota mais curta ao redor da Terra pode parecer um desvio.',
   invitations: {
     postcard: [
       'Mesmos alfinetes. Duas viagens de férias.',

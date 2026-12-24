@@ -1,5 +1,6 @@
 /* A heartbeat travels · visitor-facing words (ar). */
 Wonderlattice.defineText('heart', 'ar', {
+  invitationContext: 'تنتقل موجة عبر طبقة من خلايا تنشط ثم ترتاح. ويمكن لانقطاع في الموجة أن يولّد حلزونًا.',
   invitations: {
     duet: [
       'نقرتان تبدآن عرضًا ثنائيًا',

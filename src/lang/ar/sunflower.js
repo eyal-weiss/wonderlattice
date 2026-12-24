@@ -3,6 +3,8 @@
 // بذرة واحدة، بذرتان، 3 بذور، 11 بذرة؛ شعاع واحد، شعاعان، 3 أشعة، 11 شعاعًا. The picture is drawn left to right, so
 // a canvas label that mixes Arabic with numbers is wrapped whole in a right-to-left isolate.
 Wonderlattice.defineText('sunflower', 'ar', {
+  invitationContext:
+    'كل بذرة جديدة تقع أبعد عن المركز وتُدار بالزاوية نفسها. وتغيير ضئيل في الزاوية يعيد ترتيب الحلزونات.',
   invitations: {
     brooch: [
       'دبوس زينة يتسلل منه الضوء بعُشر درجة',

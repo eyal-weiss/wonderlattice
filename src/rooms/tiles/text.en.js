@@ -1,5 +1,7 @@
 /* A tile that fills the world · visitor-facing words (English). */
 Wonderlattice.defineText('tiles', 'en', {
+  invitationContext:
+    'Bending one edge changes its matching edge too, so copies of the tile still fit together without gaps.',
   invitations: {
     crowd: [
       'What does the whole crowd know?',

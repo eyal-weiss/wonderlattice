@@ -1,5 +1,6 @@
 /* The staircase of sound · visitor-facing words (he). */
 Wonderlattice.defineText('stairs', 'he', {
+  invitationContext: 'שכבות צליל במרחק אוקטבה זו מזו מתחזקות ודועכות, וכך נדמה שסולם שחוזר על עצמו מטפס לנצח.',
   invitations: {
     lift: [
       'האצבעות שלכם עלו הרגע על מעלית אינסופית.',

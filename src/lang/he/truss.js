@@ -1,5 +1,7 @@
 /* The stubborn triangle · visitor-facing words (he). */
 Wonderlattice.defineText('truss', 'he', {
+  invitationContext:
+    'מוטות אלכסוניים הופכים ריבועים למשולשים ששומרים על צורתם. משאית צעצוע בתנועה חושפת אילו מוטות נמתחים ואילו נלחצים.',
   invitations: {
     parade: [
       'משאית צעצוע אחת. מצעד איטי במיוחד.',

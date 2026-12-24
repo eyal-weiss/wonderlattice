@@ -1,5 +1,7 @@
 /* The straight road that looks bent · visitor-facing words (he). */
 Wonderlattice.defineText('maps', 'he', {
+  invitationContext:
+    'שני מטוסים טסים באותה מהירות. במפה שטוחה, הדרך הקצרה יותר על פני כדור הארץ יכולה להיראות כמו עיקוף.',
   invitations: {
     postcard: [
       'אותם נעצים. שתי חופשות שונות.',

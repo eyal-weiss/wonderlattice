@@ -1,5 +1,7 @@
 /* O triângulo teimoso · palavras para o visitante (pt). */
 Wonderlattice.defineText('truss', 'pt', {
+  invitationContext:
+    'Barras diagonais transformam quadrados em triângulos que mantêm a forma. Um caminhão de brinquedo em movimento revela quais barras são esticadas e quais são comprimidas.',
   invitations: {
     parade: [
       'Um caminhão de brinquedo. Um desfile lentíssimo.',

@@ -1,4 +1,5 @@
 Wonderlattice.defineText('treasure', 'he', {
+  invitationContext: 'גלאי מצפצף לפעמים מעל חול ריק. כשאוצרות נדירים, גם גלאי מדויק יכול להשמיע בעיקר אזעקות שווא.',
   invitations: {
     museum: [
       'המוזיאון לאזעקות שווא',

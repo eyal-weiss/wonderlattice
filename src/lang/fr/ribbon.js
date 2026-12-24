@@ -1,4 +1,6 @@
 Wonderlattice.defineText('ribbon', 'fr', {
+  invitationContext:
+    'En joignant les extrémités d’une bande de papier après une demi-torsion, on obtient une surface à une seule face et à un seul bord continu.',
   invitations: {
     trail: [
       'Une piste de miettes sans fin',

@@ -1,5 +1,7 @@
 /* Les rythmes d’Euclide · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('rhythm', 'fr', {
+  invitationContext:
+    'L’expérience répartit un nombre choisi de coups aussi régulièrement que possible autour d’un cercle de pas qui se répète.',
   invitations: {
     knock: [
       'Quel signe secret votre porte reconnaîtrait-elle ?',

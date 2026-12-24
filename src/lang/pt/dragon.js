@@ -1,5 +1,7 @@
 /* Dobre um dragão · palavras para o visitante (pt). */
 Wonderlattice.defineText('dragon', 'pt', {
+  invitationContext:
+    'Uma tira de papel é dobrada ao meio várias vezes. Ao abrir cada vinco em ângulo reto, surge uma curva do dragão.',
   invitations: {
     dance: [
       'Ensine aos seus dedos o passinho do dragão',

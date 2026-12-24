@@ -1,4 +1,6 @@
 Wonderlattice.defineText('fireflies', 'es', {
+  invitationContext:
+    'Cada luciérnaga tiene su propio ritmo. Al reaccionar a los destellos de las demás, todo el grupo puede sincronizarse.',
   invitations: {
     rebel: [
       'El prado ya tiene compás. ¿Te unes?',

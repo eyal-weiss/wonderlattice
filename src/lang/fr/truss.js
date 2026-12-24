@@ -1,5 +1,7 @@
 /* Le triangle têtu · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('truss', 'fr', {
+  invitationContext:
+    'Des barres diagonales divisent les carrés en triangles qui gardent leur forme. Le passage d’un camion jouet révèle quelles barres sont étirées et lesquelles sont comprimées.',
   invitations: {
     parade: [
       'Un camion jouet. Un défilé au ralenti extrême.',

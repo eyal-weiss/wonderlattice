@@ -3,6 +3,8 @@
 // (a coin flip) and «متتالية» (an endless string of flips) feminine. Heads and tails are «صورة» and «كتابة», so the
 // coins show ص and ك. Arrows that mean "goes to" point left, as in every Arabic room.
 Wonderlattice.defineText('hotel', 'ar', {
+  invitationContext:
+    'يستطيع فندق لا نهائي أن يتّسع لنزيل جديد حتى حين تكون كل غرفه مشغولة. فانتقال كل نزيل إلى الغرفة التالية يُخلي الغرفة 1.',
   invitations: {
     bell: [
       'رنّة واحدة تعني هيّا إلى النعال.',

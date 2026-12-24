@@ -1,5 +1,7 @@
 /* Sauts au hasard, triangle parfait · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('chaos', 'fr', {
+  invitationContext:
+    'Un point saute sans cesse à mi-chemin vers l’un des coins d’un triangle, choisi au hasard. Sa trace révèle des triangles dans des triangles.',
   invitations: {
     window: [
       'Qu’y a-t-il derrière un trou né du hasard ?',

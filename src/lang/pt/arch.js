@@ -1,5 +1,7 @@
 /* Pendure, vire, construa · palavras para o visitante (pt). */
 Wonderlattice.defineText('arch', 'pt', {
+  invitationContext:
+    'Uma corrente pende entre dois pinos. Virada de cabeça para baixo, a curva dela mostra como pedras soltas podem formar um arco estável.',
   invitations: {
     doorway: [
       'Tem visita esperando. Desenhe uma porta para ela.',

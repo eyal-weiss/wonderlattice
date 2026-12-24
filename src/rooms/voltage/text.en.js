@@ -1,5 +1,7 @@
 /* Light a town 100 km away · visitor-facing words (English). */
 Wonderlattice.defineText('voltage', 'en', {
+  invitationContext:
+    'A power line supplies a town 100 km away. Sending the same power at higher voltage wastes less energy heating the wire.',
   invitations: {
     festival: [
       'Every lit window joins your festival',

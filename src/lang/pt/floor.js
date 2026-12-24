@@ -1,4 +1,6 @@
 Wonderlattice.defineText('floor', 'pt', {
+  invitationContext:
+    'Cada dominó cobre uma casa clara e uma escura. Retirar dois cantos da mesma cor desfaz esse equilíbrio.',
   invitations: {
     rug: [
       'Um tapete com vista secreta',

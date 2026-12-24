@@ -1,4 +1,6 @@
 Wonderlattice.defineText('traffic', 'fr', {
+  invitationContext:
+    'Chaque conducteur choisit l’itinéraire le plus rapide. L’ouverture d’un raccourci peut modifier ces choix au point de ralentir tout le monde.',
   invitations: {
     sign: [
       'Que dirait un panneau au-dessus du raccourci ?',

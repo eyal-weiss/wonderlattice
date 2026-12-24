@@ -1,5 +1,6 @@
 /* Words · The dice that beat each other (English). Every visitor-facing string for the dice room. */
 Wonderlattice.defineText('dice', 'en', {
+  invitationContext: 'These dice beat one another in a cycle. For any first pick, another die has the better odds.',
   invitations: {
     fair: [
       'What would make you volunteer to pick first?',

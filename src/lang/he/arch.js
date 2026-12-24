@@ -1,5 +1,7 @@
 /* Hang it, flip it, build it · visitor-facing words (he). */
 Wonderlattice.defineText('arch', 'he', {
+  invitationContext:
+    'שרשרת תלויה בין שתי יתדות. כשהופכים את העקומה שלה, רואים איך אבנים בלי מלט יכולות ליצור קשת יציבה.',
   invitations: {
     doorway: [
       'אורחים מחכים בחוץ. ציירו להם פתח.',

@@ -1,5 +1,7 @@
 /* A escada do som · palavras para o visitante (pt). */
 Wonderlattice.defineText('stairs', 'pt', {
+  invitationContext:
+    'Camadas de som separadas por oitavas surgem e somem gradualmente, fazendo uma escala que se repete parecer subir para sempre.',
   invitations: {
     lift: [
       'Seus dedos acabam de entrar num elevador sem fim.',

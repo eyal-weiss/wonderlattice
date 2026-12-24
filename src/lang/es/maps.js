@@ -1,5 +1,7 @@
 /* El camino recto que parece torcido · palabras para el visitante (es). */
 Wonderlattice.defineText('maps', 'es', {
+  invitationContext:
+    'Dos aviones vuelan a la misma velocidad. En un mapa plano, la ruta más corta alrededor de la Tierra puede parecer un rodeo.',
   invitations: {
     postcard: [
       'Mismos marcadores. Dos vacaciones distintas.',

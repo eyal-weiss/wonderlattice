@@ -1,5 +1,6 @@
 /* The sunflower's secret angle · visitor-facing words (he). */
 Wonderlattice.defineText('sunflower', 'he', {
+  invitationContext: 'כל זרע חדש ממוקם רחוק יותר מהמרכז ומסובב באותה זווית. שינוי זעיר בזווית מסדר מחדש את הספירלות.',
   invitations: {
     brooch: [
       'סיכה עם עשירית מעלה של אוויר',

@@ -3,6 +3,7 @@
 // wheel's name may be plural («عجلات مربعة») or a masculine shape («قلب»), so the announcements say «طريق العجلة»
 // rather than a pronoun. The picture follows the page's right-to-left direction.
 Wonderlattice.defineText('wheels', 'ar', {
+  invitationContext: 'تتدحرج العجلات المربعة بسلاسة على طريق شُكّل بحيث يبقى مركز كل عجلة على الارتفاع نفسه.',
   invitations: {
     cargo: [
       'توصيل خاص. سوفليه متوتر للغاية.',

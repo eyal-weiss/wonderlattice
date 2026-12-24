@@ -1,5 +1,7 @@
 /* Rhythms from Euclid · visitor-facing words (English). */
 Wonderlattice.defineText('rhythm', 'en', {
+  invitationContext:
+    'The experiment spaces a chosen number of beats as evenly as possible around a repeating circle of steps.',
   invitations: {
     knock: [
       'What secret knock would your door recognize?',

@@ -1,5 +1,7 @@
 /* Inside the puzzle cube · visitor-facing words (English). */
 Wonderlattice.defineText('cube', 'en', {
+  invitationContext:
+    'Repeating the same two face turns scrambles a puzzle cube and eventually brings every piece back to its starting place.',
   invitations: {
     dance: [
       'Teach your hands a two-move dance',

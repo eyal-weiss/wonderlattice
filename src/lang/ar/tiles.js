@@ -1,5 +1,6 @@
 /* A tile that fills the world · visitor-facing words (ar). */
 Wonderlattice.defineText('tiles', 'ar', {
+  invitationContext: 'ثني إحدى حواف البلاطة يغيّر الحافة المطابقة لها أيضًا، فتظل نسخ البلاطة متلائمة دون فراغات.',
   invitations: {
     crowd: [
       'ما السرّ الذي يعرفه الجمع كله؟',

@@ -1,5 +1,7 @@
 /* The shower that never settles · visitor-facing words (English). */
 Wonderlattice.defineText('shower', 'en', {
+  invitationContext:
+    'Water takes time to travel up a pipe. Turning the tap again before the last change arrives can make the temperature swing.',
   invitations: {
     echo: [
       'Your shoulders got the message late',

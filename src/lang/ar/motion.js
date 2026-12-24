@@ -1,5 +1,6 @@
 /* Paint with motion · visitor-facing words (ar). */
 Wonderlattice.defineText('motion', 'ar', {
+  invitationContext: 'قلم مثبّت في نهاية ذراعين دوّارتين. وتحدّد أطوالهما وسرعاتهما شكل المنحنيات التي يرسمها.',
   invitations: {
     emblem: [
       'كيف سيبدو اسمكم لو صار زهرة؟',

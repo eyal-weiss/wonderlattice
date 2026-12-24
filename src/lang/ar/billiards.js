@@ -2,6 +2,8 @@
 // Bounces arrive as plain numbers (0, 12, 1300), so the functions write them with toLocaleString('en') and make
 // «ارتداد» (masculine) agree with them.
 Wonderlattice.defineText('billiards', 'ar', {
+  invitationContext:
+    'تنطلق كرتان على مسارين متطابقين تقريبًا. ويحدّد شكل الطاولة مدى السرعة التي يمكن أن يتباعد بها مساراهما.',
   invitations: {
     lace: [
       'دعوا كرة بلياردو تحيك لكم الدانتيل.',

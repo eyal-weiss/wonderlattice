@@ -1,5 +1,7 @@
 /* The table that forgets · visitor-facing words (he). */
 Wonderlattice.defineText('billiards', 'he', {
+  invitationContext:
+    'שני כדורים יוצאים במסלולים כמעט זהים. צורת השולחן קובעת כמה מהר המסלולים שלהם יכולים להתרחק זה מזה.',
   invitations: {
     lace: [
       'תנו לכדור ביליארד לרקום לכם תחרה.',

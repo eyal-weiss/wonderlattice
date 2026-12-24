@@ -1,5 +1,6 @@
 /* Where is the other side? · visitor-facing words (ar). */
 Wonderlattice.defineText('ribbon', 'ar', {
+  invitationContext: 'وصل طرفَي شريط ورقي بعد نصف لفّة يصنع سطحًا ذا وجه واحد وحافة واحدة متصلة.',
   invitations: {
     trail: [
       'درب من فتات الخبز بلا نهاية',

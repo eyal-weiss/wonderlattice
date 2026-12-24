@@ -1,5 +1,6 @@
 /* The impossible floor · visitor-facing words (ar). */
 Wonderlattice.defineText('floor', 'ar', {
+  invitationContext: 'يغطي كل حجر دومينو مربعًا فاتحًا وآخر داكنًا. وإزالة زاويتين من اللون نفسه تُخلّ بهذا التوازن.',
   invitations: {
     rug: [
       'سجادة بمنظر سرّي',

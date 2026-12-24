@@ -1,4 +1,6 @@
 Wonderlattice.defineText('loom', 'fr', {
+  invitationContext:
+    'Une grille indique quels fils se lèvent au tissage de chaque rang. La modification d’une case change le motif du tissu.',
   invitations: {
     signature: [
       'Cachez votre marque dans le tissu.',

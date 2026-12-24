@@ -1,4 +1,5 @@
 Wonderlattice.defineText('cube', 'he', {
+  invitationContext: 'חזרה על אותם שני סיבובי פאות מערבבת קובייה הונגרית, ובסופו של דבר מחזירה כל חלק למצבו ההתחלתי.',
   invitations: {
     dance: [
       'למדו את הידיים ריקוד של שני מהלכים',

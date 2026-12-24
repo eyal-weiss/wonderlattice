@@ -1,4 +1,6 @@
 Wonderlattice.defineText('traffic', 'es', {
+  invitationContext:
+    'Cada conductor elige la ruta más rápida. Abrir un atajo puede cambiar esas decisiones lo suficiente como para retrasar a todos.',
   invitations: {
     sign: [
       '¿Qué diría un cartel sobre el atajo?',

@@ -1,5 +1,7 @@
 /* La torre inclinada de bloques · palabras para el visitante (es). */
 Wonderlattice.defineText('blocks', 'es', {
+  invitationContext:
+    'Una pila puede asomar más allá del borde de una mesa si el conjunto de bloques situado sobre cada junta se equilibra sobre el bloque de debajo.',
   invitations: {
     skyline: [
       'Una ciudad al filo',

@@ -18,6 +18,10 @@ This file is a changelog of the site, newest first. How the code fits together i
 
 ## Unreleased
 
+- **Make a prompt** names the room, explains how its experiment works, and includes an editable link
+  to the activity on wonderlattice.com. The link includes the language and leaves out personal edits
+  and settings. The explanation works without opening the link, including in the offline edition.
+
 - **Something to make** offers six creative invitations each in 36 rooms in all six languages. The second set
   covers tiles, cake, waves, paper folding, fireflies and arches. The third set covers sunflowers,
   the puzzle cube, maps, matching, the staircase of sound and the leaning tower of blocks. The fourth set

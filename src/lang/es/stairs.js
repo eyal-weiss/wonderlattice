@@ -1,5 +1,7 @@
 /* La escalera del sonido · palabras para el visitante (es). */
 Wonderlattice.defineText('stairs', 'es', {
+  invitationContext:
+    'Capas de sonido separadas por una octava aparecen y se desvanecen, de modo que una escala que se repite parece subir sin fin.',
   invitations: {
     lift: [
       'Tus dedos acaban de subir a un ascensor sin fin.',

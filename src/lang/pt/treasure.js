@@ -1,4 +1,6 @@
 Wonderlattice.defineText('treasure', 'pt', {
+  invitationContext:
+    'Um detector às vezes apita sobre areia sem nada. Quando o tesouro é raro, até um detector preciso pode dar principalmente alarmes falsos.',
   invitations: {
     museum: [
       'O Museu dos Alarmes Falsos',

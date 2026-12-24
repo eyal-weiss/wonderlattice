@@ -1,4 +1,5 @@
 Wonderlattice.defineText('heart', 'he', {
+  invitationContext: 'גל עובר על פני יריעת תאים שיורים ואז נחים. שבר בגל יכול להתחיל ספירלה.',
   invitations: {
     duet: [
       'שתי הקשות מתחילות דואט',

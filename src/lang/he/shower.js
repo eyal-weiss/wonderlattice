@@ -1,5 +1,7 @@
 /* The shower that never settles · visitor-facing words (he). */
 Wonderlattice.defineText('shower', 'he', {
+  invitationContext:
+    'למים לוקח זמן לעלות בצינור. סיבוב נוסף של הברז לפני שהשינוי הקודם מגיע יכול לגרום לטמפרטורה להיטלטל.',
   invitations: {
     echo: [
       'ההודעה הגיעה לכתפיים באיחור',

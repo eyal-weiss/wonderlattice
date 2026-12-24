@@ -1,5 +1,7 @@
 /* Ruedas cuadradas, viaje suave · palabras para el visitante (es). */
 Wonderlattice.defineText('wheels', 'es', {
+  invitationContext:
+    'Las ruedas cuadradas ruedan con suavidad por un camino cuya forma mantiene el centro de cada rueda siempre a la misma altura.',
   invitations: {
     cargo: [
       'Entrega especial. Un suflé con los nervios de punta.',

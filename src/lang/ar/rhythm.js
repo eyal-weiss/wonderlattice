@@ -2,6 +2,7 @@
 // «ضربة» (beat, as in «ضربات» for two tones in «سماع الشكل»), «خطوة» (step), «سكتة» (rest) and «حلقة» (ring) are
 // feminine: ضربة واحدة، ضربتان، 3 ضربات، 11 ضربة. "k in n" is «k من n», since «3 في 8» reads as three times eight.
 Wonderlattice.defineText('rhythm', 'ar', {
+  invitationContext: 'توزّع التجربة عددًا مختارًا من الضربات بأكبر قدر ممكن من التساوي على دائرة متكررة من الخطوات.',
   invitations: {
     knock: [
       'أي طرقة سرية سيتعرّف إليها بابكم؟',

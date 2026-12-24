@@ -1,5 +1,7 @@
 /* Qui demande gagne · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('matching', 'fr', {
+  invitationContext:
+    'Six élèves et six clubs se classent mutuellement. Selon que les propositions viennent des élèves ou des clubs, les paires finales peuvent changer.',
   invitations: {
     wishes: [
       'Moufle perdue cherche seconde vie',

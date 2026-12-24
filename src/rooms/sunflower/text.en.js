@@ -1,5 +1,7 @@
 /* The sunflower's secret angle · visitor-facing words (English). */
 Wonderlattice.defineText('sunflower', 'en', {
+  invitationContext:
+    'Each new seed sits farther from the center and turns by the same angle. A tiny change in angle rearranges the spirals.',
   invitations: {
     brooch: [
       'A pin with a tenth of a degree of daylight',

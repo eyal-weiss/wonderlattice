@@ -1,4 +1,6 @@
 Wonderlattice.defineText('treasure', 'fr', {
+  invitationContext:
+    'Un détecteur bipe parfois au-dessus du sable vide. Quand les trésors sont rares, même un détecteur précis peut donner surtout de fausses alertes.',
   invitations: {
     museum: [
       'Le musée des fausses alertes',

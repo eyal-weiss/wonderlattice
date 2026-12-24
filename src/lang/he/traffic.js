@@ -1,4 +1,6 @@
 Wonderlattice.defineText('traffic', 'he', {
+  invitationContext:
+    'כל נהג בוחר את הדרך המהירה ביותר. פתיחת קיצור דרך יכולה לשנות את הבחירות האלה עד כדי כך שהנסיעה של כולם מתארכת.',
   invitations: {
     sign: [
       'מה תכתבו בשלט מעל קיצור הדרך?',

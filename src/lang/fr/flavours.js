@@ -1,5 +1,7 @@
 /* La machine qui a trouvé les saveurs · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('flavours', 'fr', {
+  invitationContext:
+    'Un tableau de notes attribuées à des aliments comporte des cases vides. L’expérience s’appuie sur les ressemblances entre les goûts des gens pour leur suggérer des aliments qu’ils pourraient aimer.',
   invitations: {
     supper: [
       'Régalez une personne qui n’a jamais existé',

@@ -1,5 +1,6 @@
 /* The leaning tower of blocks · visitor-facing words (English). */
 Wonderlattice.defineText('blocks', 'en', {
+  invitationContext: 'A stack can lean past a table edge if the blocks above each joint balance on the block below.',
   invitations: {
     skyline: [
       'A skyline on the edge',

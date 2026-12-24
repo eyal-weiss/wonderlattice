@@ -1,5 +1,7 @@
 /* La table qui oublie · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('billiards', 'fr', {
+  invitationContext:
+    'Deux billes partent sur des trajectoires presque identiques. La forme de la table détermine à quelle vitesse leurs chemins peuvent se séparer.',
   invitations: {
     lace: [
       'Laissez une bille de billard vous faire de la dentelle.',

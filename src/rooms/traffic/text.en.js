@@ -1,5 +1,7 @@
 /* The tempting shortcut · visitor-facing words (English). */
 Wonderlattice.defineText('traffic', 'en', {
+  invitationContext:
+    'Each driver chooses the quickest route. Opening a shortcut can change those choices enough to slow everyone down.',
   invitations: {
     sign: [
       'What should a sign above the shortcut say?',

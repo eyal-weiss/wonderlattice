@@ -1,5 +1,7 @@
 /* La forme cachée dans le hasard · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('galton', 'fr', {
+  invitationContext:
+    'Les billes rebondissent à gauche ou à droite à chaque clou. Quand les deux directions sont équiprobables, bien plus de chemins mènent au milieu qu’aux bords.',
   invitations: {
     dunes: [
       'Où le vent a-t-il poussé votre tente ?',

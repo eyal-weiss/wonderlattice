@@ -1,4 +1,6 @@
 Wonderlattice.defineText('storm', 'pt', {
+  invitationContext:
+    'Uma imagem atravessa uma tempestade que inverte pontos ao acaso. Bits extras de verificação podem ajudar a reparar o estrago.',
   invitations: {
     postage: [
       'Um selo sobrevive a uma tempestade?',

@@ -1,5 +1,7 @@
 /* Ritmos de Euclides · palabras para el visitante (es). */
 Wonderlattice.defineText('rhythm', 'es', {
+  invitationContext:
+    'El experimento reparte un número elegido de golpes de la forma más uniforme posible alrededor de un círculo de pasos que se repite.',
   invitations: {
     knock: [
       '¿Qué toque secreto reconocería tu puerta?',

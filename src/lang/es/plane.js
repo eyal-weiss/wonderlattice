@@ -1,4 +1,6 @@
 Wonderlattice.defineText('plane', 'es', {
+  invitationContext:
+    'Una regla matemática mueve cada punto de una imagen. Una de esas reglas puede curvar un círculo hasta darle el contorno de un ala.',
   invitations: {
     kite: [
       'Un círculo intenta volar',

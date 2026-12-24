@@ -1,4 +1,6 @@
 Wonderlattice.defineText('heart', 'fr', {
+  invitationContext:
+    'Une onde traverse une nappe de cellules qui s’activent puis se reposent. Une rupture dans l’onde peut faire naître une spirale.',
   invitations: {
     duet: [
       'Deux petits coups lancent un duo',

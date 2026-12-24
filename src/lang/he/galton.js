@@ -1,5 +1,7 @@
 /* The shape hiding inside randomness · visitor-facing words (he). */
 Wonderlattice.defineText('galton', 'he', {
+  invitationContext:
+    'כדורים קופצים ימינה או שמאלה בכל יתד. כשהסיכוי לכל כיוון שווה, הרבה יותר מסלולים מובילים לאמצע מאשר לקצוות.',
   invitations: {
     dunes: [
       'לאן הרוח הזיזה לכם את האוהל?',

@@ -1,5 +1,7 @@
 /* Light a town 100 km away · visitor-facing words (he). */
 Wonderlattice.defineText('voltage', 'he', {
+  invitationContext:
+    'קו חשמל מזין עיירה במרחק ⁦100 km⁩. העברת אותו הספק במתח גבוה יותר מבזבזת פחות אנרגיה על חימום התיל.',
   invitations: {
     festival: [
       'כל חלון מואר מצטרף לפסטיבל שלכם',

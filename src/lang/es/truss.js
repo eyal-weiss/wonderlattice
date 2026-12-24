@@ -1,5 +1,7 @@
 /* El triángulo testarudo · palabras para el visitante (es). */
 Wonderlattice.defineText('truss', 'es', {
+  invitationContext:
+    'Las barras diagonales convierten los cuadrados en triángulos que mantienen su forma. Un camión de juguete en movimiento revela qué barras se estiran y cuáles se comprimen.',
   invitations: {
     parade: [
       'Un camión de juguete. Un desfile lentísimo.',

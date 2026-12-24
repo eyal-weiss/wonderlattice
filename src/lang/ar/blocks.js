@@ -1,5 +1,7 @@
 /* The leaning tower of blocks · visitor-facing words (ar). */
 Wonderlattice.defineText('blocks', 'ar', {
+  invitationContext:
+    'يمكن لبرج من المكعبات أن يمتد خارج حافة الطاولة إذا كانت مجموعة المكعبات التي فوق كل موضع تماسّ متوازنة على المكعب الذي تحته.',
   invitations: {
     skyline: [
       'أفق مدينة على الحافة',

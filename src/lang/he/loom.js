@@ -1,4 +1,5 @@
 Wonderlattice.defineText('loom', 'he', {
+  invitationContext: 'רשת מראה אילו חוטים עולים בכל שורת אריגה. שינוי של משבצת משנה את הדוגמה בבד.',
   invitations: {
     signature: [
       'החביאו בבד סימן משלכם.',

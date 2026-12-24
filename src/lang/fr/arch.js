@@ -1,5 +1,7 @@
 /* Suspendre, retourner, bâtir · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('arch', 'fr', {
+  invitationContext:
+    'Une chaîne pend entre deux crochets. Retournée, sa courbe montre comment des pierres posées sans mortier peuvent former un arc stable.',
   invitations: {
     doorway: [
       'Un invité patiente. Dessinez-lui une porte.',

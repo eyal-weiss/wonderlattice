@@ -1,5 +1,7 @@
 /* Fold a dragon · visitor-facing words (English). */
 Wonderlattice.defineText('dragon', 'en', {
+  invitationContext:
+    'A strip of paper folds in half again and again. Opening each crease to a right angle reveals a dragon curve.',
   invitations: {
     dance: [
       'Teach your fingers the dragon shuffle',

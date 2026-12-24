@@ -1,4 +1,6 @@
 Wonderlattice.defineText('storm', 'es', {
+  invitationContext:
+    'Un dibujo atraviesa una tormenta que cambia puntos al azar. Unos bits de control adicionales pueden ayudar a reparar el daño.',
   invitations: {
     postage: [
       '¿Puede una estampilla sobrevivir a una tormenta?',

@@ -1,5 +1,7 @@
 /* La mesa que olvida · palabras para el visitante (es). */
 Wonderlattice.defineText('billiards', 'es', {
+  invitationContext:
+    'Dos bolas salen por trayectorias casi idénticas. La forma de la mesa determina la rapidez con la que sus caminos pueden separarse.',
   invitations: {
     lace: [
       'Deja que una bola de billar te teja un encaje.',

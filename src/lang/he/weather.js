@@ -1,4 +1,6 @@
 Wonderlattice.defineText('weather', 'he', {
+  invitationContext:
+    'שתי מערכות מזג אוויר מדומות פועלות לפי אותם חוקים. הבדל זעיר בהתחלה גדל עד שנראה שאין קשר בין המסלולים שלהן.',
   invitations: {
     twins: [
       'יציאה אחת, שני יומני מסע',

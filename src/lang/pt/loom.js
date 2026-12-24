@@ -1,4 +1,6 @@
 Wonderlattice.defineText('loom', 'pt', {
+  invitationContext:
+    'Uma grade mostra quais fios sobem quando cada fileira é tecida. Mudar um quadradinho muda o padrão do tecido.',
   invitations: {
     signature: [
       'Esconda sua marca no tecido.',

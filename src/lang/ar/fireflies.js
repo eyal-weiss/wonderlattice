@@ -1,5 +1,6 @@
 /* Fireflies that fall into step · visitor-facing words (ar). */
 Wonderlattice.defineText('fireflies', 'ar', {
+  invitationContext: 'لكل يراعة إيقاعها الخاص. وحين تستجيب اليراعات لومضات بعضها، قد تومض المجموعة كلها معًا.',
   invitations: {
     rebel: [
       'المرج وجد إيقاعه. هل تنضمّون؟',

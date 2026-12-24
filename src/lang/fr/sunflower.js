@@ -1,5 +1,7 @@
 /* L’angle secret du tournesol · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('sunflower', 'fr', {
+  invitationContext:
+    'Chaque nouvelle graine se place plus loin du centre et tourne du même angle. Un infime changement d’angle réorganise les spirales.',
   invitations: {
     brooch: [
       'Une broche ajourée au dixième de degré',

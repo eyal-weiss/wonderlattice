@@ -4,6 +4,7 @@
 // picture is drawn left to right on every page, so a label that mixes Arabic with numbers or punctuation is wrapped
 // in a right-to-left isolate (U+2067 … U+2069), which lays it out as on this page.
 Wonderlattice.defineText('voltage', 'ar', {
+  invitationContext: 'خط كهرباء يغذّي بلدة تبعد ⁦100 km⁩. وإرسال القدرة نفسها بجهد أعلى يهدر طاقة أقل في تسخين السلك.',
   invitations: {
     festival: [
       'كل نافذة مضيئة تنضم إلى مهرجانكم',

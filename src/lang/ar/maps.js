@@ -4,6 +4,7 @@
 // the map are drawn left to right on most frames, so a label with an Arabic word and a number sits inside a
 // right-to-left isolate (U+2067 … U+2069), as in the globe room.
 Wonderlattice.defineText('maps', 'ar', {
+  invitationContext: 'تطير طائرتان بالسرعة نفسها. وعلى خريطة مسطّحة قد يبدو الطريق الأقصر حول الأرض كأنه التفاف.',
   invitations: {
     postcard: [
       'الدبوسان نفسهما، وعطلتان مختلفتان.',

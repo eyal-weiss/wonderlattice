@@ -1,5 +1,7 @@
 /* The impossible floor · visitor-facing words (English). */
 Wonderlattice.defineText('floor', 'en', {
+  invitationContext:
+    'Each domino covers one light square and one dark square. Removing two corners of the same color upsets that balance.',
   invitations: {
     rug: [
       'A rug with a secret view',

@@ -17,7 +17,8 @@ Wonderlattice.defineText('app', 'he', {
     hide: 'הסתרת ההוראות',
     include: 'לצרף את ההגדרות הנוכחיות',
     settings: 'ההגדרות שלי כרגע בחדר ״{room}״',
-    intro: 'אני בחדר ״{room}״ ב־Wonderlattice. זה מה שאני רוצה לנסות.',
+    intro: 'אני בחדר ״{room}״ ב־wonderlattice.com, מגרש משחקים אינטראקטיבי לרעיונות מתמטיים.',
+    tryIdea: 'זה מה שאני רוצה לנסות.',
   },
   threads: {
     motion_waves: 'ראו איך סיבובים הופכים לגלים.',

@@ -1,5 +1,7 @@
 /* Éclairer une ville à 100 km · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('voltage', 'fr', {
+  invitationContext:
+    'Une ligne électrique alimente une ville située à 100 km. La transmission de la même puissance sous une tension plus élevée fait perdre moins d’énergie à chauffer le fil.',
   invitations: {
     festival: [
       'Chaque fenêtre allumée rejoint votre festival',

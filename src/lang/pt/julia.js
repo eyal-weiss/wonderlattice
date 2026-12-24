@@ -1,4 +1,6 @@
 Wonderlattice.defineText('julia', 'pt', {
+  invitationContext:
+    'Cada ponto dá início a uma sequência de números complexos. Elevar ao quadrado e somar a mesma semente repetidas vezes revela quais sequências permanecem limitadas.',
   invitations: {
     coast: [
       'Duas edições do guia de campo de uma ilha',

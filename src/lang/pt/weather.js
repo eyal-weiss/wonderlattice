@@ -1,4 +1,6 @@
 Wonderlattice.defineText('weather', 'pt', {
+  invitationContext:
+    'Dois sistemas meteorológicos simulados seguem as mesmas regras. Uma diferença minúscula no início cresce até que suas trajetórias pareçam não ter relação.',
   invitations: {
     twins: [
       'Uma partida, dois diários de viagem',

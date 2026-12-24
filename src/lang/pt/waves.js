@@ -1,4 +1,6 @@
 Wonderlattice.defineText('waves', 'pt', {
+  invitationContext:
+    'Duas ondas com frequências um pouco diferentes entram e saem de fase, fazendo a onda combinada pulsar.',
   invitations: {
     signature: [
       'Assine seu nome sem fazer barulho',

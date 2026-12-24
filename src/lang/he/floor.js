@@ -1,4 +1,5 @@
 Wonderlattice.defineText('floor', 'he', {
+  invitationContext: 'כל אבן דומינו מכסה משבצת בהירה אחת ומשבצת כהה אחת. הסרת שתי פינות מאותו צבע מפרה את האיזון הזה.',
   invitations: {
     rug: [
       'שטיח עם נוף סודי',

@@ -1,4 +1,5 @@
 Wonderlattice.defineText('motion', 'he', {
+  invitationContext: 'עט רכוב בקצה של שתי זרועות מסתובבות. האורכים והמהירויות שלהן מעצבים את העקומות שהוא מצייר.',
   invitations: {
     emblem: [
       'איך ייראה השם שלכם בתור פרח?',

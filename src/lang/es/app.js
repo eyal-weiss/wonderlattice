@@ -17,7 +17,8 @@ Wonderlattice.defineText('app', 'es', {
     hide: 'Ocultar instrucciones',
     include: 'Incluir los ajustes actuales',
     settings: 'Mis ajustes actuales en «{room}»',
-    intro: 'Estoy explorando «{room}» en Wonderlattice. Esto es lo que quiero probar.',
+    intro: 'Estoy explorando «{room}» en wonderlattice.com, un espacio interactivo para jugar con ideas matemáticas.',
+    tryIdea: 'Esto es lo que quiero probar.',
   },
   threads: {
     motion_waves: 'Mira cómo los giros se convierten en ondas.',

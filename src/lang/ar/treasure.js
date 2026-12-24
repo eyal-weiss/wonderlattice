@@ -1,5 +1,7 @@
 /* The imperfect treasure detector · visitor-facing words (ar). */
 Wonderlattice.defineText('treasure', 'ar', {
+  invitationContext:
+    'يُصفّر الكاشف أحيانًا فوق رمل خالٍ. وحين يكون الكنز نادرًا، قد تكون معظم الإنذارات كاذبة حتى مع كاشف دقيق.',
   invitations: {
     museum: [
       'متحف الإنذارات الكاذبة',

@@ -1,4 +1,6 @@
 Wonderlattice.defineText('motion', 'es', {
+  invitationContext:
+    'Un lápiz va montado en el extremo de dos brazos giratorios. Las longitudes y velocidades de los brazos dan forma a las curvas que dibuja.',
   invitations: {
     emblem: [
       '¿Cómo sería tu nombre si fuera una flor?',

@@ -3,6 +3,7 @@
 // «دوّاسة», tie-up → «جدول الربط», warp/weft → «السَّدى / اللُّحمة», float → «خيط عائم», plain weave → «النسج
 // السادة», twill → «المبرد».
 Wonderlattice.defineText('loom', 'ar', {
+  invitationContext: 'تُبيّن شبكة أيّ الخيوط ترتفع عند نسج كل صف. وتغيير أحد المربعات يغيّر نمط القماش.',
   invitations: {
     signature: [
       'أخفوا علامتكم في النسيج.',
