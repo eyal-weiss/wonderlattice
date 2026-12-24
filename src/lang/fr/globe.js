@@ -1,5 +1,39 @@
 /* Le triangle aux trois angles droits · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('globe', 'fr', {
+  invitationContext:
+    'Portez une flèche autour d’un triangle sur une boule. Les angles font plus de 180° au total et la flèche rentre à la maison en pointant dans une autre direction.',
+  invitations: {
+    dance: [
+      'Votre flèche rentre à la maison tournée autrement.',
+      'Choisissez « Trois angles droits » et appuyez sur « Refaire le tour ». Faites du voyage de la flèche une danse en trois pas, avec une pose surprenante à l’arrivée.',
+      'Pour le retour de la flèche, ma pose finale s’appelle ____.',
+    ],
+    postcard: [
+      'Une fourmi soutient que le monde est plat.',
+      'Commencez par « Le triangle d’une fourmi », puis augmentez lentement « Taille du triangle ». Arrêtez-vous quand la courbe attire votre œil et imaginez envoyer une carte postale de là.',
+      '« Tout semblait plat jusqu’à ce que je voie ____ », écrit ma fourmi.',
+    ],
+    sail: [
+      'Tendez une voile sur une toute petite planète.',
+      'Faites glisser les trois coins du triangle pour obtenir une voile qui vous plaît. Tournez la boule en la faisant glisser, puis inventez un port qui attend de l’autre côté.',
+      'Ma voile courbe emporte ses passagers vers ____.',
+    ],
+    kingdom: [
+      'Quatre royaumes identiques pourraient couvrir cette planète.',
+      'Choisissez « Un quart de la boule » et faites glisser le globe pour le tourner. Créez l’un des quatre royaumes identiques, avec une coutume bizarre pour franchir sa frontière.',
+      'Les visiteurs qui entrent dans mon royaume sont accueillis avec ____.',
+    ],
+    museum: [
+      'Ouvrez un musée des triangles bizarres.',
+      'Faites glisser les coins pour obtenir un triangle maigrichon, puis un bien spacieux. Observez comment tous deux rejoignent la droite du graphique et choisissez un chouchou pour votre expo imaginaire.',
+      'J’appelle mon expo « Le triangle qui ____ ».',
+    ],
+    orange: [
+      'Trois virages à angle droit sur une boule',
+      'Tracez du doigt un chemin sur une boule. Partez du sommet, descendez à l’équateur, parcourez un quart de son tour et remontez tout droit au sommet.',
+      'À chaque virage à angle droit, je laisserai ____ en miniature.',
+    ],
+  },
   eyebrow: 'ESPACE COURBE',
   name: 'Le triangle aux trois angles droits',
   tagline:

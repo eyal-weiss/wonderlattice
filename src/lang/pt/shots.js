@@ -1,5 +1,39 @@
 // The fixed text of the page (index.html, elements marked data-t).
 Wonderlattice.defineText('shots', 'pt', {
+  invitationContext:
+    'Mude quantos arremessos de perto e de longe os dois jogadores fazem. Um deles pode ter porcentagem maior nas duas distâncias e ainda ficar atrás no total, porque as misturas de arremessos são diferentes.',
+  invitations: {
+    headline: [
+      'Dois vencedores disputam uma manchete',
+      'Escolha “Mistura desigual”. Entreviste quem venceu no total e deixe o outro jogador interromper com os dois resultados que ficaram de fora.',
+      'Minha manchete para esta vitória de cabeça para baixo é “____”.',
+    ],
+    twist: [
+      'A mistura de arremessos muda. Solta o replay em câmera lenta!',
+      'Escolha “Mistura desigual” e pressione “Trocar a mistura”. Encene um replay em câmera lenta do momento em que a liderança muda de mãos.',
+      'A primeira pessoa a notar a troca é ____.',
+    ],
+    cheer: [
+      'Comande a torcida com os controles de arremessos.',
+      'Deixe um jogador só com arremessos de perto, levando as tentativas de longe a zero. Invente um sinal da torcida para o resultado que falta. Volte a dez tentativas e mude o sinal.',
+      'Quando um placar some, minha torcida ____.',
+    ],
+    creature: [
+      'Ache um bicho entre as cestas e os erros.',
+      'Escolha “Mistura extrema” e trace um animal imaginário pelos pontos cheios e vazados da quadra. Deixe pelo menos um ponto vazado virar olho, pata ou rabo.',
+      'No meu bicho da quadra, um ponto vazado vira ____ dele.',
+    ],
+    finish: [
+      'Arme uma chegada decidida na foto. Invente o desempate.',
+      'Ajuste as quantidades de arremessos até as porcentagens totais ficarem tão próximas quanto você quiser. Crie um desempate divertido que premie algo que estes placares ignoram completamente.',
+      'Meu desempate dá um ponto pelo mais belo ____.',
+    ],
+    tournament: [
+      'Um jogo, duas capas de jornal',
+      'Desenhe dois placares. Um jogador acerta 2 de 2 de perto e 3 de 8 de longe. O outro acerta 7 de 8 de perto e 0 de 2 de longe. Invente manchetes rivais.',
+      'Minha manchete favorita deixa de fora ____.',
+    ],
+  },
   concept: 'Paradoxo de Simpson',
   playQuestion: 'O melhor arremessador pode perder no placar geral?',
   eyebrow: 'ESTATÍSTICA',

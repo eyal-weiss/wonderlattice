@@ -1,4 +1,38 @@
 Wonderlattice.defineText('sudoku', 'pt', {
+  invitationContext:
+    'Um Sudoku pequenino de quatro por quatro usa cores, formas ou algarismos. Cada linha, coluna e região tem os quatro uma única vez. Ver as possibilidades sumirem revela a lógica por trás dos rótulos.',
+  invitations: {
+    fork: [
+      'Um quebra-cabeça, dois finais. Você dirige os dois.',
+      'Escolha “Duas respostas” e aperte “Dar um passo lógico” até nenhum ser obrigatório. Termine uma versão, use “Desfazer” para voltar à bifurcação e monte a outra.',
+      'Meus dois finais são mundos paralelos onde ____ muda.',
+    ],
+    dance: [
+      'Transforme quatro formas numa coreografia.',
+      'Escolha “Um começo suave” e depois “Formas”. Dê um movimento a cada símbolo. Aperte “Dar um passo lógico” algumas vezes, somando à coreografia o movimento de cada novo símbolo.',
+      'O movimento especial do meu losango é ____.',
+    ],
+    magic: [
+      'Faça possibilidades sumirem como num show de mágica.',
+      'Escolha “Um começo suave”, toque numa casa vazia e coloque um símbolo. Veja as marquinhas próximas se apagarem e invente um gesto e um feitiço para a próxima jogada.',
+      'Meu feitiço de sumiço começa com a palavra ____.',
+    ],
+    stars: [
+      'Transforme ligações escondidas num mapa estelar.',
+      'Aperte “Mostrar a rede” e escolha uma casa. Trace com o dedo um caminho por casas ligadas e invente uma constelação com a figura que surgir.',
+      'Batizo minha nova constelação de ____.',
+    ],
+    quilt: [
+      'Costure uma colcha com um quebra-cabeça resolvido.',
+      'Escolha “Um começo suave”. Dê dois passos lógicos e depois coloque alguns símbolos por conta própria. Mude para “Formas” e desenhe um tecido diferente para cada forma.',
+      'O tecido que escolho para meus círculos é ____.',
+    ],
+    drawer: [
+      'Vasculhe uma gaveta atrás de peças.',
+      'Desenhe uma grade de quatro por quatro. Arrume quatro tipos de objeto para que cada linha, coluna e região de dois por dois tenha os quatro. Esconda algumas peças. As outras são pistas.',
+      'O tema secreto da minha coleção de quebra-cabeças é ____.',
+    ],
+  },
   eyebrow: 'LÓGICA · GRAFOS',
   name: 'Sudoku às claras',
   tagline: 'Um quebra-cabeça de números em que os números nunca importaram.',

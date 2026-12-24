@@ -727,6 +727,18 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'flock' },
 
+    awayIdeas: ['pencil'],
+    invitationStart: (s) =>
+      [
+        s.pattern !== 3 && seedsOf(s).length ? t.mixed : t.sceneNames[s.pattern],
+        t.lead + ' ' + t.ridges(s.lead),
+        t.spacing + ' ' + t.across(Math.round(ACROSS / F.wavelength(s.spacing))),
+        t.speed + ' ' + t.speeds[s.speed - 1],
+        t.look + ' ' + t.looks[s.look],
+        s.marks && t.marks,
+      ]
+        .filter(Boolean)
+        .join('\n'),
     defaults,
     ranges: {
       pattern: [0, 3, 'integer'],
@@ -763,6 +775,7 @@
     bindControls(panel, s, stage) {
       panel.querySelector('[data-select="look"]').addEventListener('change', (e) => {
         s.look = Number(e.target.value);
+        W.invitations.refresh('fingerprint');
         stage.draw();
       });
     },

@@ -1,5 +1,39 @@
 /* Rodillos que no son redondos · palabras para el visitante (es). */
 Wonderlattice.defineText('rollers', 'es', {
+  invitationContext:
+    'Algunas formas que no son círculos miden lo mismo de ancho en todas direcciones. Hazlas rodar bajo un tablón perfectamente nivelado, mira cómo suben y bajan unas ruedas iguales o gira un triángulo dentro de un cuadrado.',
+  invitations: {
+    vehicle: [
+      'Inventa una rueda que parezca un completo error.',
+      'Pulsa «Nueva forma irregular» hasta que una te llame la atención. Elige «Rodillos» en «Qué probar», arrastra hacia los lados y presenta tu último diseño de vehículo.',
+      'Mi vehículo inverosímil reparte ____.',
+    ],
+    passengers: [
+      'Dirige un viaje con baches usando un dedo.',
+      'Elige «Rodillos triangulares» y arrastra el tablón hacia los lados. Marca en tu rodilla el ritmo de la línea ondulada del carrito. Dale a la caja un viaje muy diferente.',
+      'En el carrito saltarín yo nunca llevaría ____.',
+    ],
+    window: [
+      'Abre una ventana en una casa imaginaria.',
+      'Elige «Taladra un agujero cuadrado». Ajusta «Esquinas redondeadas» y deja que el taladro gire o arrástralo hacia los lados. Traza la ventana que abrirías en una casa imaginaria.',
+      'Por mi ventana casi cuadrada veo ____.',
+    ],
+    tie: [
+      'Comenta una carrera que acaba en empate.',
+      'Elige «Una vuelta cada una». Mira las cuatro formas en la meta. Rebobina con la flecha izquierda o imagina la repetición. Dale a cada participante una excusa distinta por el empate.',
+      'El triángulo le echa la culpa del empate a ____.',
+    ],
+    scaffold: [
+      'Descubre el andamiaje secreto de una rueda.',
+      'Elige «Rodillos» y luego «Irregular». Mueve «Rectas de su trazado». Dibuja en papel esa misma cantidad de rectas que se cruzan y convierte los cruces en un mapa.',
+      'El diagrama de mi rueda lleva hasta un ____ oculto.',
+    ],
+    barge: [
+      'Bota una barcaza real sobre la mesa.',
+      'Coloca varios rotuladores redondos iguales bajo un libro fino y empújalo suavemente por la mesa. Ve pasando los de atrás hacia delante para alargar la travesía.',
+      'Mi barcaza real transporta un ____ muy valioso.',
+    ],
+  },
   eyebrow: 'ANCHURA CONSTANTE',
   name: 'Rodillos que no son redondos',
   tagline:

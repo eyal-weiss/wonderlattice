@@ -1,5 +1,39 @@
 /* Two losing games that win · visitor-facing words (pt). */
 Wonderlattice.defineText('parrondo', 'pt', {
+  invitationContext:
+    'Jogue dois jogos de moeda de faz de conta que perdem com o tempo, depois combine os dois e veja subir a média de ganhos de uma multidão. Algumas sequências ganham, outras continuam perdendo.',
+  invitations: {
+    spell: [
+      'Faça um feitiço da virada com só duas letras.',
+      'Escolha “A A B B”. Toque três vezes em “Desfazer”. Use “Adicionar A” e “Adicionar B” para completar um feitiço. Trace o caminho da média como um movimento de varinha.',
+      'Minha varinha muda de direção sempre que ____.',
+    ],
+    rhythm: [
+      'Transforme uma sequência de moedas em uma dancinha.',
+      'Escolha “A A B B”. Crie um gesto para cada letra e repita a sequência. Adicione uma letra e veja como mudam o movimento e os ganhos.',
+      'Meu passo do B parece ____.',
+    ],
+    underdogs: [
+      'Dois times afundando formam uma aliança surpreendente.',
+      'Escolha “Os três ao mesmo tempo” e toque em “Novos jogadores”. Dê um nome de time a cada linha e narre a corrida enquanto A, B e a mistura se separam.',
+      'O grito de vitória do time misto é ____.',
+    ],
+    buckets: [
+      'Três baldes guardam a reviravolta.',
+      'Escolha “Só B” e confira se os baldes estão à mostra. Desenhe três quartos de hotel com tamanhos como os das barras. Escolha “Misturar ao acaso” e redesenhe a planta.',
+      'Quando os quartos mudam de tamanho, o hotel leva ____ para o corredor.',
+    ],
+    trap: [
+      'Crie uma sequência promissora com uma falha traiçoeira.',
+      'Escolha “A A B B”. Toque três vezes em “Desfazer” e depois em “Adicionar B”. Observe o longo prazo. Adicione letras para ajudar um personagem a escapar desse ciclo perdedor.',
+      'Para escapar do ciclo perdedor, meu herói ____.',
+    ],
+    ladder: [
+      'De três em três degraus, a sorte é diferente.',
+      'Desenhe uma escada, pinte um a cada três degraus e mova um botão de roupa no cara ou coroa. Invente regras diferentes de subir ou escorregar para os degraus brancos e os pintados e teste seu jogo.',
+      'Em um degrau pintado, quem joga precisa ____.',
+    ],
+  },
   eyebrow: 'ACASO',
   name: 'Dois jogos perdedores que ganham',
   tagline: 'Cada jogo de moeda vai secando o seu dinheiro. Misture os dois, e o dinheiro sobe.',

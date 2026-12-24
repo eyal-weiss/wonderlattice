@@ -1,5 +1,39 @@
 /* A régua em pé · palavras para o visitante (pt). */
 Wonderlattice.defineText('beam', 'pt', {
+  invitationContext:
+    'Pinte a seção transversal de uma viga de aço e veja quanto ela cede sob um peso. Aço conectado e colocado mais longe acima e abaixo do meio deixa a viga muito mais rígida.',
+  invitations: {
+    creature: [
+      'Dê aos quadrados de aço uma silhueta maravilhosamente esquisita.',
+      'Pressione “Limpar”. Monte uma criatura com até 24 quadrados de aço unidos lado a lado. Tente fazê-la ceder menos sem perder o traço mais marcante.',
+      'Vou manter ____ da minha forma, mesmo que isso a faça ceder um pouco mais.',
+    ],
+    magic: [
+      'Um quarto de volta. Um truque de mágica espetacular.',
+      'Escolha “Uma prancha deitada” e invente um gesto de mago. Termine pressionando “Girar 90°” e revele quanto ela cede agora com uma reverência dramática.',
+      'Antes de girar, vou anunciar a palavra mágica “____”.',
+    ],
+    nibble: [
+      'Mordisque uma viga I até virar algo novo.',
+      'Escolha “Uma viga I” e toque nos quadrados para tirá-los um a um. Observe quanto a viga cede a cada mordida de faz de conta e use “Desfazer” sempre que uma mordida for longe demais.',
+      'A forma que sobrou seria o lanche perfeito para um ____.',
+    ],
+    reunion: [
+      'Divida a viga e depois promova um reencontro.',
+      'Escolha “Uma viga I” e toque num quadrado da parte fina do meio para tirá-lo. Veja como muda o quanto ela cede. Pinte uma nova ligação entre as metades.',
+      'Vou juntar de novo as duas partes com um ____.',
+    ],
+    lucky: [
+      'Afine uma viga com seu número da sorte.',
+      'Escolha um número de 2 a 30. Pressione “Limpar”, depois pinte e ajuste quadrados conectados até a flexão em milímetros chegar tão perto quanto você quiser.',
+      'Meu alvo da sorte são ____ milímetros de gloriosa flexão.',
+    ],
+    fold: [
+      'Dobre uma tira plana e faça uma ponte.',
+      'Apoie uma tira de papel sobre dois livros. Dobre no comprimento uma tira igual, no formato que quiser, e cubra o mesmo vão. Tente fazer um passageiro de papel atravessar as duas.',
+      'Minha ponte de papel espera a travessia de um pequenino ____.',
+    ],
+  },
   eyebrow: 'VIGAS',
   name: 'A régua em pé',
   tagline:

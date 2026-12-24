@@ -824,6 +824,15 @@
 
     // view: 0 rollers, 1 the drill, 2 the race; shape: 0 circle, 1 triangle, 2 pentagon, 3 lopsided (from `lines`
     // random lines, drawn from `seed`); round: the corners' radius, in % of the width.
+    awayIdeas: ['barge'],
+    invitationStart: (s) =>
+      [
+        nameOf(s),
+        s.shape === LOPSIDED && t.lines + ' ' + s.lines,
+        (s.view === 2 || s.shape !== CIRCLE) && t.corners + ' ' + t.percent(number(s.round)),
+      ]
+        .filter(Boolean)
+        .join('\n'),
     defaults: { view: 0, shape: 1, seed: 7, lines: 4, round: 0 },
     ranges: {
       view: [0, 2, 'integer'],

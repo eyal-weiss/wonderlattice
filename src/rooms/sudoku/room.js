@@ -840,6 +840,11 @@
     connection: { html: t.connection.html, go: 'traffic', label: t.connection.label },
 
     // puzzle: which preset; style: 0 colours, 1 shapes, 2 digits. Both are shared in links.
+    awayIdeas: ['drawer'],
+    invitationStart: (s) =>
+      [t.presets[s.puzzle].name, t.styleLabel + ' ' + t.styles[s.style], s.network && t.network]
+        .filter(Boolean)
+        .join('\n'),
     defaults: { puzzle: 0, style: 0, network: false },
     ranges: { puzzle: [0, PUZZLES.length - 1, 'integer'], style: [0, 2, 'integer'] },
     defaultPreset: 0,

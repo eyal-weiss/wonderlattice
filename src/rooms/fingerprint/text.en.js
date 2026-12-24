@@ -1,5 +1,39 @@
 /* Grow a fingerprint · visitor-facing words (English). */
 Wonderlattice.defineText('fingerprint', 'en', {
+  invitationContext:
+    'Tap a fingertip to start waves of ridges. Where the waves meet, a pattern grows that looks like a fingerprint.',
+  invitations: {
+    meet: [
+      'Draw a border without touching it.',
+      'Choose “Your own” and tap the fingertip twice. Look for the seam between the waves. Add a third point to send the seam somewhere unexpected.',
+      'I want my seam to curl around ____.',
+    ],
+    map: [
+      'A whole city on one fingertip',
+      'Choose “Your own” and tap three pretend villages. As ridges grow, trace a winding journey between two villages and pick a hiding place along the route.',
+      'At the end of my winding path, travelers find ____.',
+    ],
+    twins: [
+      'Meet a twin with a telling little difference.',
+      'Pick “Loop” and remember one tiny bend after it grows. Press “Grow again” and hunt through the same neighborhood of the sibling print.',
+      'I’d recognize my favorite twin by the bend shaped like ____.',
+    ],
+    furrow: [
+      'Shrink down and take a walk between ridges.',
+      'Choose “Your own”, push “Ridge spacing” toward either end, and tap a start. Explore the furrows with your eyes until you imagine someone living there.',
+      'Between these ridges, I’m building a home for a tiny ____.',
+    ],
+    prize: [
+      'Give one wave an absurdly grand prize.',
+      'Choose “Whorl” and make sure “Show where ridges start” is checked. Change the first wave’s head start. Draw a medal that follows the winning wave’s outline.',
+      'On the back of my medal I’ll engrave ____.',
+    ],
+    pencil: [
+      'Grow a paper print, one ring at a time.',
+      'Dot three starts on paper. Take turns drawing a wider ring around each, stopping lines where neighbors meet, then add your own bends and little forks.',
+      'Where my ridges crowd together, I’ll hide a tiny ____.',
+    ],
+  },
   eyebrow: 'SKIN',
   name: 'Grow a fingerprint',
   tagline: 'Nobody draws it: ridges grow by themselves into whorls, loops, and arches.',

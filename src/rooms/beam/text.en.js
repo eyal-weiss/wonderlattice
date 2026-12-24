@@ -1,5 +1,39 @@
 /* The ruler on its edge · visitor-facing words (English). */
 Wonderlattice.defineText('beam', 'en', {
+  invitationContext:
+    'Paint the cross-section of a steel beam and watch it sag under a weight. Connected steel placed farther above and below the middle makes a much stiffer beam.',
+  invitations: {
+    creature: [
+      'Give steel squares a wonderfully odd silhouette.',
+      'Press “Clear”. Build a creature from up to 24 steel squares touching edge to edge. Try reducing the sag while keeping its most recognizable feature.',
+      'I’m keeping my shape’s ____, even if it adds some sag.',
+    ],
+    magic: [
+      'One quarter turn. One spectacular magic trick.',
+      'Choose “A flat plank” and invent a wizardly gesture. Finish it by pressing “Turn it 90°”, then reveal the transformed sag with a dramatic bow.',
+      'Before the turn, I’ll announce the magic word “____.”',
+    ],
+    nibble: [
+      'Nibble an I-beam into something new.',
+      'Choose “An I-beam” and tap away squares one at a time. Watch the sag after each pretend bite, using “Undo” whenever a nibble goes too far.',
+      'My leftover shape would make the perfect snack for a ____.',
+    ],
+    reunion: [
+      'Split the beam, then stage a reunion.',
+      'Choose “An I-beam” and tap away a square in the thin middle. Watch the sag change. Paint a new connection between the halves.',
+      'I’ll rejoin the two pieces with a ____.',
+    ],
+    lucky: [
+      'Tune a beam to your lucky number.',
+      'Pick a number from 2 to 30. Press “Clear”, then paint and revise connected squares until the sag in millimeters lands as close as you like.',
+      'My lucky target is ____ millimeters of glorious sag.',
+    ],
+    fold: [
+      'Fold a flat strip into a bridge.',
+      'Rest a paper strip across two books. Fold a matching strip lengthwise into any shape and span the same gap. Try sending a paper passenger across both.',
+      'My paper bridge is waiting for a tiny ____ to cross.',
+    ],
+  },
   eyebrow: 'BEAMS',
   name: 'The ruler on its edge',
   tagline:

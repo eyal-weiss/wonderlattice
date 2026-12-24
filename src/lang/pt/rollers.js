@@ -1,5 +1,39 @@
 /* Rolos que não são redondos · palavras para o visitante (pt). */
 Wonderlattice.defineText('rollers', 'pt', {
+  invitationContext:
+    'Algumas formas que não são círculos têm a mesma largura em todas as direções. Role-as sob uma tábua perfeitamente nivelada, veja rodas da mesma forma sacolejarem ou gire um triângulo dentro de um quadrado.',
+  invitations: {
+    vehicle: [
+      'Invente uma roda que parece totalmente errada.',
+      'Aperte “Nova forma irregular” até uma chamar sua atenção. Escolha “Rolos” em “O que experimentar”, arraste para os lados e revele seu novo projeto de veículo.',
+      'Meu veículo improvável entrega ____.',
+    ],
+    passengers: [
+      'Conduza uma viagem sacolejante com um dedo.',
+      'Escolha “Rolos triangulares” e arraste a tábua para os lados. Batuque no joelho o ritmo da linha ondulada do carrinho. Dê ao caixote uma viagem bem diferente.',
+      'No carrinho sacolejante eu nunca levaria ____.',
+    ],
+    window: [
+      'Abra uma janela numa casa imaginária.',
+      'Escolha “Um furo quadrado”. Ajuste “Cantos arredondados” e deixe a broca girar ou arraste para os lados. Trace a janela que você recortaria para uma casa imaginária.',
+      'Pela minha janela quase quadrada, vejo ____.',
+    ],
+    tie: [
+      'Narre uma corrida que termina empatada.',
+      'Escolha “Uma volta cada”. Observe as quatro formas na chegada. Volte com a seta para a esquerda ou imagine o replay. Dê a cada corredor uma desculpa diferente para o empate.',
+      'O triângulo culpa ____ pelo empate.',
+    ],
+    scaffold: [
+      'Descubra o andaime secreto de uma roda.',
+      'Escolha “Rolos” e depois “Irregular”. Deslize “Retas que a constroem”. Desenhe no papel essa mesma quantidade de retas que se cruzam e transforme os cruzamentos num mapa.',
+      'O diagrama da minha roda leva ao esconderijo de ____.',
+    ],
+    barge: [
+      'Lance uma barca real sobre a mesa.',
+      'Coloque várias canetinhas redondas iguais sob um livro fino e empurre-o de leve pela mesa. Vá passando as de trás para a frente para a viagem durar mais.',
+      'Minha barca real leva uma única preciosidade, ____.',
+    ],
+  },
   eyebrow: 'LARGURA CONSTANTE',
   name: 'Rolos que não são redondos',
   tagline:

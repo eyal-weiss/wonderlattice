@@ -1,4 +1,38 @@
 Wonderlattice.defineText('compress', 'es', {
+  invitationContext:
+    'Dibuja o elige una imagen y luego reconstrúyela con solo algunos de sus números. Guardar unos pocos de los más fuertes puede conservarla sorprendentemente bien, y tirarlos puede arruinarla.',
+  invitations: {
+    ghost: [
+      'Dibuja un fantasma simpático y luego vuélvelo misterioso.',
+      'Elige «Atardecer» y «Los más fuertes». Dibuja un fantasma en la imagen arrastrando o usando las flechas e Intro. Desliza «Cuántos números guardar» hasta que casi desaparezca.',
+      'Mi fantasma solo aparece cuando ____.',
+    ],
+    opposite: [
+      'Conoce la imagen que se esconde en las sobras.',
+      'Elige «Cara» y «Los más débiles». Ajusta cuántos números se quedan. Dibuja lo que te sugieran las sobras y añade una criatura o un paisaje de tu invención.',
+      'En las sobras descubrí ____.',
+    ],
+    disguise: [
+      'Ponle a tu mascota secreta un disfraz borroso.',
+      'Elige «Anillos», dibuja una mascota encima y escoge «Los más fuertes». Reduce los números guardados hasta que el disfraz te convenza y luego inventa la coartada del personaje.',
+      'Mi mascota insiste en que estaba muy ocupada ____.',
+    ],
+    weave: [
+      'Convierte un tablero de cuadros en una tela imposible.',
+      'Elige «Cuadros». Dibuja unos cuantos trazos bien marcados. Compara «Los más fuertes» con «Los más débiles» al 10%. Elige un patrón superviviente y dibuja un conjunto hecho con él.',
+      'Me pondría esta tela para ____.',
+    ],
+    ripples: [
+      '¿Qué onda merece ser un monstruo marino?',
+      'Elige «Cara», dibuja olas encima y mira cómo cambian «Las piezas básicas». Escoge una casilla de ese panel y amplíala en papel hasta convertirla en un monstruo.',
+      'Mi monstruo de las ondas se alimenta de ____.',
+    ],
+    eight: [
+      'Mete una tetera entera en ocho líneas rectas.',
+      'Dibuja un objeto de casa usando solo ocho líneas rectas. Mueve una línea en un segundo dibujo para cambiarle la personalidad. Deja los dos para que alguien los adivine, aunque sea tu yo del futuro.',
+      'La única línea que jamás quitaría es ____.',
+    ],
+  },
   eyebrow: 'COMPRESIÓN',
   name: '¿Cuánta imagen puedes tirar?',
   tagline: 'Tira el 90% de los números de una imagen y apenas se nota. Tira el 10% equivocado y queda arruinada.',

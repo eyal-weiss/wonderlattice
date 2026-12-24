@@ -776,6 +776,15 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'waves' },
 
+    awayIdeas: ['triangle'],
+    invitationStart: (s) =>
+      [
+        t.view + ' ' + t.views[s.view],
+        ...KEYS.map((key, i) => t.wire(i + 1) + ' ' + ampsText(s[key])),
+        s.view === FIELD && s.swap && t.labels.swapped,
+      ]
+        .filter(Boolean)
+        .join('\n'),
     defaults: { view: CURRENTS, one: 100, two: 100, three: 100, swap: false },
     ranges: {
       view: [CURRENTS, FIELD, 'integer'],

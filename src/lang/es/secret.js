@@ -1,6 +1,40 @@
 Wonderlattice.defineText('secret', 'es', {
   concept: 'Intercambio de claves de Diffie–Hellman',
   playQuestion: '¿Cómo se crea una clave secreta en público?',
+  invitationContext:
+    'Dos amigos intercambian mezclas de pintura de mentira a la vista de todos. Cada uno añade su propio color a la mezcla que recibe. Los mismos tres colores llegan a las dos paletas en distinto orden.',
+  invitations: {
+    potion: [
+      'Prepara el color oficial de un reino diminutísimo.',
+      'Elige «Mezclar pintura», da a cada amigo un color de pintura y pulsa «Siguiente paso» durante todo el intercambio. Ponle nombre al tono final y diseña en papel su bandera real.',
+      'Mi reino ondea este color cada vez que ____.',
+    ],
+    twins: [
+      'Dos recetas distintas acaban en el mismo color.',
+      'Elige «Mezclar pintura» y escoge colores muy distintos para los amigos. Avanza con «Siguiente paso» y dibuja dos criaturas muy diferentes que vistan el mismo tono final.',
+      'Mis criaturas dispares se parecen en secreto porque las dos ____.',
+    ],
+    forecast: [
+      'Adivina el final antes de que se junte la pintura.',
+      'Elige «Mezclar pintura» y escoge dos colores. Describe el tono que esperas. Pulsa «Siguiente paso» hasta el final y convierte el tono resultante en una criatura imaginaria.',
+      'Mi criatura se camufla a la perfección entre ____.',
+    ],
+    comic: [
+      'Un cómic de amistad en tres salpicones.',
+      'Elige «Mezclar pintura» y escoge los dos colores. Pulsa «Siguiente paso» tres veces. Dibuja una viñeta pequeña por cada paso en la que dos personajes colaboren en algo deliciosamente innecesario.',
+      'En mi última viñeta, los dos amigos por fin ____.',
+    ],
+    sunsets: [
+      '¿Qué hora es bajo este cielo?',
+      'Elige «Mezclar pintura». Escoge un color para el amanecer y otro para el atardecer. Pulsa «Siguiente paso» hasta el final. Imagina un cielo donde se encuentran la mañana y la tarde.',
+      'Bajo nuestro cielo compartido, yo pondría ____.',
+    ],
+    stamps: [
+      'Intercambia garabatos y crea monstruos a juego.',
+      'Dibuja el mismo círculo dos veces. Ponle a uno un par de orejas y al otro unos dientes. Intercambia las hojas o cambia de sitio. Añade a cada uno el rasgo que le falta en el mismo lugar.',
+      'A nuestro monstruo compartido le pondré ____.',
+    ],
+  },
   eyebrow: 'TEORÍA DE NÚMEROS',
   name: 'Un secreto gritado de un lado a otro',
   tagline: 'Dos personas acuerdan un secreto mientras todos escuchan, y quienes escuchan siguen sin descubrirlo.',

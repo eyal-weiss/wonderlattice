@@ -545,6 +545,16 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'treasure' },
 
+    awayIdeas: ['sockshot'],
+    invitationStart: (s) =>
+      [
+        s.auto ? t.presets[0].name : t.presets[1].name,
+        s.auto && t.share + ' ' + s.share + '%',
+        s.helps && t.helps,
+        s.reveal && t.labels.wired + ' ' + (s.helps ? t.labels.lift : t.labels.nothing2),
+      ]
+        .filter(Boolean)
+        .join('\n'),
     defaults: { seed: 128, share: 20, auto: true, helps: false, reveal: false },
     ranges: { seed: [1, 999999, 'integer'], share: [10, 50, 'integer'] },
     defaultPreset: 0,

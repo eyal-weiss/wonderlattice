@@ -1,5 +1,39 @@
 /* Circles all the way down · visitor-facing words (English). */
 Wonderlattice.defineText('gasket', 'en', {
+  invitationContext:
+    'Every gap gets the largest circle that fits, endlessly. Zoom, tap, and resize the starting circles. With special starts, every bend, meaning one divided by radius, is whole.',
+  invitations: {
+    house: [
+      'Find a tiny home among the circles.',
+      'Choose “Thirds,” zoom into a gap, and tap a small circle you like. Adopt its bend as your house number and imagine what surrounds the front door.',
+      'My circle house has a garden full of ____.',
+    ],
+    snout: [
+      'Somewhere down there is a funny face.',
+      'Press “Dive in” and explore until several circles suggest eyes or a snout. Copy that view onto paper and add just three lines of your own.',
+      'I would call my circle creature ____.',
+    ],
+    recipe: [
+      'Nudge a circle and invent an impossible recipe.',
+      'Choose “Halves,” then drag a starting circle slightly larger. Tap around the new decimals and choose one as the absurdly precise measurement for an imaginary dish.',
+      'My impossibly precise dish is flavored with ____.',
+    ],
+    royals: [
+      'Uncover a royal family of circles.',
+      'Choose “Quarters” and tap a small circle. Look for the three highlighted neighbors and the dashed circle. Invent the family scandal that connects them.',
+      'In my royal family, the dashed circle is secretly a ____.',
+    ],
+    film: [
+      'Direct a journey into a pocket universe.',
+      'Choose “Halves” and press “Dive in”. Pinch, scroll or use + and − to frame your favorite view. Narrate the opening shot of a film.',
+      'My film begins deep inside the land of ____.',
+    ],
+    plates: [
+      'Fill a plate with a circle kingdom.',
+      'Trace a large plate on paper, then trace two smaller lids inside it. Fill the gaps with smaller hand-drawn circles and decorate one as the capital.',
+      'The capital of my circle kingdom is famous for ____.',
+    ],
+  },
   eyebrow: 'KISSING CIRCLES',
   name: 'Circles all the way down',
   tagline: 'Fill every gap with the biggest circle that fits, for ever, and every circle gets a whole number.',

@@ -754,6 +754,11 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'julia' },
 
+    awayIdeas: ['plates'],
+    invitationStart: (s) =>
+      [t.bigCircle + ' ' + t.bend(bendText(-s.k)), t.left + ' ' + bendText(s.a), t.right + ' ' + bendText(s.b)].join(
+        '\n',
+      ),
     defaults,
     ranges: {
       k: [1, 6, 'integer'],

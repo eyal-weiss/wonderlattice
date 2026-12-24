@@ -1,5 +1,39 @@
 /* Des rouleaux pas ronds · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('rollers', 'fr', {
+  invitationContext:
+    'Certaines formes pas rondes ont la même largeur dans tous les sens. Faites-les rouler sous une planche parfaitement horizontale, regardez des roues identiques tressauter ou faites tourner un triangle dans un carré.',
+  invitations: {
+    vehicle: [
+      'Inventez une roue qui a tout faux.',
+      'Appuyez sur « Nouvelle forme biscornue » jusqu’à ce qu’une forme vous tape dans l’œil. Choisissez « Rouleaux » sous « À essayer », faites glisser sur le côté et dévoilez votre tout nouveau véhicule.',
+      'Mon véhicule improbable livre ____.',
+    ],
+    passengers: [
+      'D’un doigt, orchestrez une balade cahoteuse.',
+      'Choisissez « Rouleaux triangulaires » et faites glisser la planche sur le côté. Tapotez sur votre genou le rythme de la vague tracée par le chariot. Offrez à la caisse un trajet bien différent.',
+      'Sur le chariot qui cahote, je ne transporterais jamais ____.',
+    ],
+    window: [
+      'Percez une fenêtre dans une maison imaginaire.',
+      'Choisissez « Percer un trou carré ». Réglez « Coins arrondis » et laissez le foret tourner ou faites-le glisser sur le côté. Tracez la fenêtre que vous découperiez pour une maison imaginaire.',
+      'Par ma fenêtre presque carrée, je vois ____.',
+    ],
+    tie: [
+      'Commentez une course qui finit ex æquo.',
+      'Choisissez « Un tour chacune ». Observez les quatre formes à l’arrivée. Rembobinez avec la flèche gauche ou imaginez le ralenti. Trouvez à chaque concurrent une excuse différente pour cette égalité.',
+      'Le triangle met l’égalité sur le compte de ____.',
+    ],
+    scaffold: [
+      'Révélez l’échafaudage secret d’une roue.',
+      'Choisissez « Rouleaux », puis « Biscornue ». Déplacez le curseur « Droites de construction ». Dessinez autant de droites qui se croisent sur du papier et transformez les croisements en carte.',
+      'Mon schéma de roue mène à un mystérieux ____ caché.',
+    ],
+    barge: [
+      'Lancez une barge royale à travers la table.',
+      'Placez plusieurs feutres ronds identiques sous un livre fin et poussez-le doucement sur la table. Remettez sans cesse à l’avant les feutres restés à l’arrière pour prolonger le voyage.',
+      'Ma barge royale transporte un très précieux ____.',
+    ],
+  },
   eyebrow: 'LARGEUR CONSTANTE',
   name: 'Des rouleaux pas ronds',
   tagline:

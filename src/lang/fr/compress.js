@@ -1,4 +1,38 @@
 Wonderlattice.defineText('compress', 'fr', {
+  invitationContext:
+    'Dessinez ou choisissez une image, puis reconstruisez-la avec une partie seulement de ses nombres. Garder les quelques plus forts peut la préserver étonnamment bien, alors que les jeter peut la ruiner.',
+  invitations: {
+    ghost: [
+      'Dessinez un gentil fantôme, puis rendez-le mystérieux.',
+      'Choisissez « Coucher de soleil » et « Les plus forts ». Dessinez un fantôme sur l’image en faisant glisser ou avec les flèches et Entrée. Réglez le curseur « Combien de nombres garder » jusqu’à ce que le fantôme disparaisse presque.',
+      'Mon fantôme n’apparaît que lorsque ____.',
+    ],
+    opposite: [
+      'Découvrez l’image cachée dans les restes.',
+      'Choisissez « Visage » et « Les plus faibles ». Ajustez la quantité de nombres gardés. Dessinez ce que les restes vous évoquent et ajoutez une créature ou un paysage de votre cru.',
+      'Dans les restes, j’ai découvert ____.',
+    ],
+    disguise: [
+      'Donnez un déguisement flou à votre mascotte secrète.',
+      'Prenez « Anneaux », dessinez une mascotte par-dessus et choisissez « Les plus forts ». Gardez de moins en moins de nombres jusqu’à ce que le déguisement vous plaise, puis inventez un alibi au personnage.',
+      'Ma mascotte jure qu’elle était occupée à ____.',
+    ],
+    weave: [
+      'Transformez un damier en tissu impossible.',
+      'Choisissez « Damier ». Tracez quelques traits bien marqués. Comparez « Les plus forts » et « Les plus faibles » à 10 %. Prenez un motif rescapé et dessinez une tenue taillée dedans.',
+      'Je porterais ce tissu pour ____.',
+    ],
+    ripples: [
+      'Quelle ondulation mérite de devenir un monstre marin ?',
+      'Prenez « Visage », dessinez des vagues dessus et regardez changer « Les briques de base ». Choisissez une brique de ce panneau et agrandissez-la sur papier pour en faire un monstre.',
+      'Mon monstre des ondulations se nourrit de ____.',
+    ],
+    eight: [
+      'Faites tenir toute une théière en huit traits droits.',
+      'Dessinez un objet de la maison avec seulement huit traits droits. Sur un second dessin, déplacez un trait pour changer sa personnalité. Laissez les deux à deviner à quelqu’un, même à la personne que vous serez plus tard.',
+      'Le trait que je ne retirerais pour rien au monde est ____.',
+    ],
+  },
   eyebrow: 'COMPRESSION',
   name: 'Quelle part d’une image peut-on jeter ?',
   tagline: 'Jetez 90 % des nombres d’une image et on ne voit presque rien. Jetez les mauvais 10 % et elle est ruinée.',

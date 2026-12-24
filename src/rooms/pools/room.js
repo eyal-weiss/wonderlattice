@@ -831,6 +831,14 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'storm' },
 
+    awayIdeas: ['cards'],
+    invitationStart: (s) =>
+      [
+        t.floorLabel + ' ' + t.floors[s.floor],
+        ...(s.floor === 0
+          ? [t.hotLabel + ' ' + t.hot[s.hot - 1]]
+          : [t.sceneNames.crowd(percent(s.prev)), t.pool + ' ' + count(s.pool)]),
+      ].join('\n'),
     defaults: { floor: 0, hot: 1, tube: 673, prev: 1, pool: 10, seed: 1 },
     ranges: {
       floor: [0, 1, 'integer'],

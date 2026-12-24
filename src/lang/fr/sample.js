@@ -1,4 +1,38 @@
 Wonderlattice.defineText('sample', 'fr', {
+  invitationContext:
+    'Sondez une ville miniature qui choisit l’orange ou le bleu. Comparez les sondages au hasard, de quartier et de volontaires, puis révélez toute la population pour voir pourquoi plus de réponses peuvent quand même tromper.',
+  invitations: {
+    headline: [
+      'Un quartier fait la une de toute la ville.',
+      'Touchez un quartier, appuyez sur « Interroger une fois » et faites du résultat un énorme gros titre. Puis choisissez « Au hasard », interrogez de nouveau et publiez votre deuxième édition.',
+      'Le titre de ma deuxième édition annonce « La ville découvre ____ ».',
+    ],
+    dots: [
+      'De mini-sondages font naître une créature.',
+      'Choisissez « Au hasard » sous « Comment interroger », puis appuyez sur « Interroger 50 fois ». Imaginez une créature née du nuage de points et dessinez dans les airs ce qui lui manque.',
+      'Ma créature à points a un magnifique ____.',
+    ],
+    decree: [
+      'Un tout petit sondage. Un roi très sûr de lui.',
+      'Choisissez « Au hasard », réglez « Personnes par sondage » au minimum et appuyez sur « Interroger une fois ». L’orange gagne ? Décrétez quelque chose de bruyant. Le bleu ? Quelque chose de calme. Recommencez.',
+      'Mon décret le plus tonitruant réclame ____.',
+    ],
+    banner: [
+      'Un défilé pour les habitants qu’on n’entend pas.',
+      'Choisissez « Les volontaires », appuyez sur « Interroger 50 fois », puis activez « Montrer ce que préfère toute la ville ». Imaginez une banderole qui invite les plus discrets à prendre la parole.',
+      'Ma banderole pour les habitants discrets dit ____.',
+    ],
+    legend: [
+      'Fondez une ville à la tradition curieuse.',
+      'Appuyez sur « Une nouvelle ville », touchez un quartier, puis appuyez sur « Interroger une fois ». Que son penchant pour l’orange ou le bleu vous inspire une légende locale sur une tradition imaginaire.',
+      'Mon quartier peint ses portes à cause du légendaire ____.',
+    ],
+    bowl: [
+      'Organisez une élection dans un bol à soupe.',
+      'Mélangez dans un bol des bouts de papier marqués et vierges. Tirez-en une petite poignée sans regarder. Observez, devinez la proportion, remettez les papiers et réessayez avant de tout compter.',
+      'Mes citoyens de papier votent sur ____.',
+    ],
+  },
   eyebrow: 'ÉCHANTILLONNAGE',
   name: 'Une cuillerée de ville',
   tagline: 'Un énorme sondage peut être sûr de lui et se tromper. Un petit sondage au hasard tombe à peu près juste.',

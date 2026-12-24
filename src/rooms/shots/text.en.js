@@ -1,5 +1,39 @@
 /* Two players, three leaderboards · visitor-facing words (English). */
 Wonderlattice.defineText('shots', 'en', {
+  invitationContext:
+    'Change two players’ close and far shot counts. One can score a higher percentage at both distances yet trail overall because their mixes of shots differ.',
+  invitations: {
+    headline: [
+      'Two winners fight over one headline',
+      'Choose “Skewed mix”. Interview the overall winner, then let the other player interrupt with the two results the winner left out.',
+      'My headline for this upside-down victory is “____.”',
+    ],
+    twist: [
+      'The shot mix changes. Cue the slow-motion replay!',
+      'Choose “Skewed mix” and press “Swap the shot mix”. Act out a slow-motion replay of the moment the lead changes hands.',
+      'The first person to notice the switch is ____.',
+    ],
+    cheer: [
+      'Direct a crowd with the shot sliders.',
+      'Give one player only close shots by sliding their far attempts to zero. Invent a crowd signal for a missing result. Bring back ten attempts and change the signal.',
+      'When a score goes missing, my crowd ____.',
+    ],
+    creature: [
+      'Find an animal among the makes and misses.',
+      'Choose “Extreme mix” and trace an imaginary animal through the court’s filled and hollow dots. Let at least one hollow dot become an eye, paw, or tail.',
+      'In my court creature, a hollow dot becomes its ____.',
+    ],
+    finish: [
+      'Arrange a photo finish. Invent the tiebreaker.',
+      'Slide the shot counts until the overall percentages are as close as you like. Design a playful tiebreaker rewarding something these scoreboards completely ignore.',
+      'My tiebreaker awards a point for the finest ____.',
+    ],
+    tournament: [
+      'One match, two front pages',
+      'Draw two scorecards. One player makes 2 of 2 close and 3 of 8 far. The other makes 7 of 8 close and 0 of 2 far. Invent rival headlines.',
+      'My favorite headline leaves out ____.',
+    ],
+  },
   concept: 'Simpson’s paradox',
   playQuestion: 'Can the better shooter lose overall?',
   eyebrow: 'STATISTICS',

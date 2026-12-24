@@ -733,6 +733,11 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'rollers' },
 
+    awayIdeas: ['strips'],
+    invitationStart: (s) =>
+      (s.lucky ? [t.lucky] : [t.shape + ' ' + t.shapes[s.shape], s.shape !== M.RING && t.length + ' ' + s.length + '%'])
+        .filter(Boolean)
+        .join('\n'),
     defaults: { shape: 0, length: 100, lucky: false, seed: 1 },
     ranges: { shape: [0, 3, 'integer'], length: [20, 100, 'integer'], seed: [1, 9999, 'integer'] },
     defaultPreset: 0,

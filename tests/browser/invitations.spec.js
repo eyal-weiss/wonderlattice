@@ -37,10 +37,27 @@ const examples = {
   weather: 'twins',
   chaos: 'window',
   hotel: 'bell',
+  fingerprint: 'meet',
+  needles: 'ring',
+  shots: 'headline',
+  globe: 'dance',
+  beam: 'creature',
+  pools: 'fingers',
+  cheaters: 'monogram',
+  gasket: 'house',
+  sudoku: 'fork',
+  rollers: 'vehicle',
+  phases: 'balance',
+  sample: 'headline',
+  secret: 'potion',
+  stopping: 'treasure',
+  regress: 'nonsense',
+  parrondo: 'spell',
+  compress: 'ghost',
 };
 const rooms = Object.keys(examples);
 
-test('draw a full round before repeating, look back, and leave other rooms alone', async ({ page }) => {
+test('draw a full round before repeating, look back, and switch to the next room’s ideas', async ({ page }) => {
   await page.goto('/#room=flock');
   const read = () => page.locator('#invite-question').innerText();
   const next = () => page.locator('#invite-another').click();
@@ -58,7 +75,12 @@ test('draw a full round before repeating, look back, and leave other rooms alone
   expect(await read()).toBe(first);
   await page.goto('/#room=globe');
   await expect(page.locator('body')).toHaveAttribute('data-room', 'globe');
-  await expect(page.locator('#invitation')).toBeHidden();
+  await expect(page.locator('#invitation')).toBeVisible();
+  await expect(page.locator('#invite-previous')).toBeDisabled();
+  const globeIdeas = await page.evaluate(() =>
+    Object.values(window.Wonderlattice.text('globe').invitations).map((idea) => idea[0]),
+  );
+  expect(globeIdeas).toContain(await read());
 });
 
 test('idea links and trail entries preserve the choice and settings, never private prompt edits', async ({ page }) => {
@@ -99,6 +121,7 @@ test('idea links and trail entries preserve the choice and settings, never priva
 
 for (const lang of ['en', 'he', 'ar', 'es', 'fr', 'pt']) {
   test('six creative choices per room at phone width in ' + lang, async ({ page }) => {
+    test.slow();
     await page.setViewportSize({ width: 360, height: 760 });
     for (const room of rooms) {
       await page.goto('/?lang=' + lang + '#room=' + room);
@@ -322,4 +345,14 @@ test('a copied prompt explains the experiment and links only to the activity', a
   await page.locator('#invite-prompt').fill(copied.replace(url, '').trim());
   await page.locator('#invite-copy').click();
   expect(await page.evaluate(() => window.__clipboard.at(-1))).not.toContain('https://');
+});
+
+test('changing the fingerprint look refreshes the settings without touching the draft', async ({ page }) => {
+  await page.goto('/?lang=en#room=fingerprint&idea=meet');
+  await page.locator('#invite-explore').click();
+  await page.locator('#invite-ai').click();
+  await page.locator('#invite-prompt').fill('a seam for my city');
+  await page.locator('#scene-controls [data-select="look"]').selectOption('2');
+  await expect(page.locator('#invite-settings')).toContainText('Night glow');
+  await expect(page.locator('#invite-prompt')).toHaveValue('a seam for my city');
 });

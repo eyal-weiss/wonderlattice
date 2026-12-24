@@ -1,4 +1,38 @@
 Wonderlattice.defineText('fingerprint', 'pt', {
+  invitationContext:
+    'Toque na ponta do dedo para começar ondas de cristas. Onde as ondas se encontram, cresce um padrão parecido com uma impressão digital.',
+  invitations: {
+    meet: [
+      'Desenhe uma fronteira sem tocar nela.',
+      'Escolha “Do seu jeito” e toque duas vezes na ponta do dedo. Procure a emenda entre as ondas. Adicione um terceiro ponto para levar a emenda a um lugar inesperado.',
+      'Quero que minha emenda se enrole em volta de ____.',
+    ],
+    map: [
+      'Uma cidade inteira na ponta de um dedo',
+      'Escolha “Do seu jeito” e toque em três vilas de faz de conta. Enquanto as cristas crescem, trace um caminho cheio de curvas entre duas vilas e escolha um esconderijo pelo trajeto.',
+      'No fim do meu caminho sinuoso, os viajantes encontram ____.',
+    ],
+    twins: [
+      'Conheça uma gêmea com uma diferencinha reveladora.',
+      'Escolha “Presilha” e, depois que ela crescer, guarde na memória uma curvinha. Pressione “Crescer de novo” e procure na mesma vizinhança da impressão irmã.',
+      'Eu reconheceria minha gêmea favorita pela curva em forma de ____.',
+    ],
+    furrow: [
+      'Encolha e passeie entre as cristas.',
+      'Escolha “Do seu jeito”, leve “Espaçamento das cristas” para um dos extremos e toque num ponto de partida. Explore os sulcos com os olhos até imaginar alguém morando ali.',
+      'Entre estas cristas, estou construindo uma casinha para um pequenino ____.',
+    ],
+    prize: [
+      'Dê a uma onda um prêmio absurdamente grandioso.',
+      'Escolha “Verticilo” e veja se “Mostrar onde as cristas começam” está marcado. Mude a vantagem para a primeira onda. Desenhe uma medalha que siga o contorno da onda vencedora.',
+      'No verso da minha medalha, vou gravar ____.',
+    ],
+    pencil: [
+      'Cultive uma impressão no papel, um anel de cada vez.',
+      'Marque três pontos de partida no papel. Reveze entre eles, desenhando um anel mais largo em volta de cada um e parando as linhas onde as vizinhas se encontram. Depois acrescente suas próprias curvas e pequenas bifurcações.',
+      'Onde minhas cristas se apertam, vou esconder um pequenino ____.',
+    ],
+  },
   eyebrow: 'PELE',
   name: 'Faça crescer uma impressão digital',
   tagline: 'Ninguém a desenha: as cristas crescem sozinhas em verticilos, presilhas e arcos.',

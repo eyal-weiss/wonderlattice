@@ -1,5 +1,39 @@
 /* A ilusão do castigo · palavras para o visitante (pt). */
 Wonderlattice.defineText('regress', 'pt', {
+  invitationContext:
+    'Elogie ou dê bronca em um arremessador de dardos e conte como vai o arremesso seguinte. A bronca pode parecer poderosa porque arremessos excepcionalmente ruins tendem a ser seguidos por outros melhores de qualquer jeito.',
+  invitations: {
+    nonsense: [
+      'Treine um campeão só com a sabedoria imaginária dos legumes.',
+      'Escolha “Você treina”. Antes de tocar em “Elogiar” ou “Dar bronca”, anuncie sua própria tradução maluca. Depois veja o próximo dardo e continue treinando como esse mentor peculiar.',
+      'Meu lendário conselho de treinador é ____.',
+    ],
+    superstition: [
+      'Invente um ritual da sorte que pareça suspeitamente genial.',
+      'Escolha “Você treina”. Depois de um arremesso decepcionante, faça um gesto bobo e toque em “Dar bronca”. Nos outros casos, toque em “Não dizer nada”. Veja o que vem em seguida e então toque em “Mostrar a fiação”.',
+      'Meu truque da sorte sem prova nenhuma é ____.',
+    ],
+    backwards: [
+      'Aplauda de pé os piores arremessos.',
+      'Escolha “Você treina”. Toque em “Elogiar” depois de poucos pontos, em “Dar bronca” depois de muitos e em “Não dizer nada” nos casos do meio. Use as contagens para ilustrar um manual de treinador de ponta-cabeça.',
+      'A primeira regra do meu manual de ponta-cabeça é ____.',
+    ],
+    silent: [
+      'O treinador quietinho tem um segredo maravilhoso.',
+      'Escolha “Você treina” e toque em “Não dizer nada” depois de cada dardo. Veja o que vem depois de uma pontuação baixa. Desenhe a cara de um treinador levando o crédito por não fazer nada.',
+      'Para levar o crédito, meu treinador caladão ____.',
+    ],
+    nudge: [
+      'Agora as palavras gentis têm mesmo um pouquinho de poder.',
+      'Escolha “O elogio ajuda mesmo” e toque em “Mostrar a fiação”. Desenhe uma maquininha que dá esse empurrãozinho extra. Coloque um interruptor nela e decida quando ligar.',
+      'Minha máquina de incentivo funciona à base de ____.',
+    ],
+    sockshot: [
+      'Organize o campeonato de meias mais dramático do mundo.',
+      'Jogue meias emboladas em um cesto. Depois de um erro feio, invente um gesto cerimonial de treinador, jogue de novo e desenhe onde as duas caíram antes de decidir que lenda contar.',
+      'Minha lenda do arremesso de meias começa quando ____.',
+    ],
+  },
   eyebrow: 'ESTATÍSTICA',
   name: 'A ilusão do castigo',
   tagline: 'Dê bronca num arremesso ruim e o próximo sai melhor, nove em cada dez vezes. A bronca não fez nada.',

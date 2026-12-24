@@ -1,4 +1,38 @@
 Wonderlattice.defineText('compress', 'pt', {
+  invitationContext:
+    'Desenhe ou escolha uma imagem e depois refaça tudo só com alguns dos números dela. Guardar os poucos mais fortes pode preservar a imagem surpreendentemente bem, e jogar esses fora pode arruinar tudo.',
+  invitations: {
+    ghost: [
+      'Desenhe um fantasma amigável e depois deixe tudo misterioso.',
+      'Escolha “Pôr do sol” e “Os mais fortes”. Desenhe um fantasma na imagem arrastando ou usando as setas e o Enter. Deslize “Quantos números guardar” até ele quase sumir.',
+      'Meu fantasma só aparece quando ____.',
+    ],
+    opposite: [
+      'Conheça a imagem escondida nas sobras.',
+      'Escolha “Rosto” e “Os mais fracos”. Ajuste quantos números ficam. Desenhe o que as sobras sugerirem e acrescente uma criatura ou paisagem sua.',
+      'Nas sobras, eu descobri ____.',
+    ],
+    disguise: [
+      'Dê ao seu mascote secreto um disfarce borrado.',
+      'Escolha “Anéis”, desenhe um mascote por cima e escolha “Os mais fortes”. Diminua os números guardados até o disfarce ficar no ponto e invente o álibi do personagem.',
+      'Meu mascote jura que estava ocupado ____.',
+    ],
+    weave: [
+      'Transforme um xadrez em um tecido impossível.',
+      'Escolha “Xadrez”. Faça alguns traços marcantes. Compare “Os mais fortes” com “Os mais fracos” em 10%. Pegue um padrão que sobreviveu e desenhe uma roupa feita com ele.',
+      'Eu usaria este tecido para ____.',
+    ],
+    ripples: [
+      'Qual ondinha merece virar um monstro marinho?',
+      'Escolha “Rosto”, desenhe ondas por cima e veja “As peças básicas” mudarem. Escolha um quadradinho desse painel e amplie no papel até virar um monstro.',
+      'Meu monstro das ondas se alimenta de ____.',
+    ],
+    eight: [
+      'Faça um bule inteiro caber em oito linhas retas.',
+      'Desenhe um objeto de casa usando só oito linhas retas. Em um segundo desenho, mova uma linha para mudar a personalidade dele. Deixe os dois para alguém adivinhar, nem que seja você no futuro.',
+      'A linha que eu nunca tiraria é ____.',
+    ],
+  },
   eyebrow: 'COMPRESSÃO',
   name: 'Quanto de uma imagem dá para jogar fora?',
   tagline:

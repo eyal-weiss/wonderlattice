@@ -1,5 +1,39 @@
 /* Círculos até lá embaixo · palavras para o visitante (pt). */
 Wonderlattice.defineText('gasket', 'pt', {
+  invitationContext:
+    'Cada vão recebe o maior círculo que couber, sem fim. Dê zoom, toque e mude o tamanho dos círculos iniciais. Com começos especiais, toda curvatura, ou seja, um dividido pelo raio, é um número inteiro.',
+  invitations: {
+    house: [
+      'Ache uma casinha entre os círculos.',
+      'Escolha “Terços”, dê zoom num vão e toque num círculo pequeno que você curtir. Adote a curvatura dele como o número da sua casa e imagine o que há em volta da porta da frente.',
+      'Minha casa-círculo tem um jardim cheio de ____.',
+    ],
+    snout: [
+      'Lá no fundo há uma cara engraçada.',
+      'Aperte “Mergulhar” e explore até alguns círculos lembrarem olhos ou um focinho. Copie essa vista no papel e acrescente só três traços seus.',
+      'Eu chamaria minha criatura de círculos de ____.',
+    ],
+    recipe: [
+      'Cutuque um círculo e invente uma receita impossível.',
+      'Escolha “Metades” e arraste um círculo inicial para ficar um pouco maior. Toque aqui e ali entre os novos decimais e escolha um como a medida absurdamente precisa de um prato imaginário.',
+      'Meu prato de precisão impossível tem sabor de ____.',
+    ],
+    royals: [
+      'Descubra uma família real de círculos.',
+      'Escolha “Quartos” e toque num círculo pequeno. Procure os três vizinhos destacados e o círculo tracejado. Invente o escândalo de família que liga todos eles.',
+      'Na minha família real, o círculo tracejado é, em segredo, ____.',
+    ],
+    film: [
+      'Dirija uma viagem a um universo de bolso.',
+      'Escolha “Metades” e aperte “Mergulhar”. Use pinça, rolagem ou + e − para enquadrar sua vista favorita. Narre a cena de abertura de um filme.',
+      'Meu filme começa nas profundezas da terra de ____.',
+    ],
+    plates: [
+      'Encha um prato com um reino de círculos.',
+      'Contorne um prato grande no papel e, dentro dele, duas tampas menores. Preencha os vãos com círculos menores feitos à mão e enfeite um deles como a capital.',
+      'A capital do meu reino de círculos é famosa por ____.',
+    ],
+  },
   eyebrow: 'CÍRCULOS QUE SE BEIJAM',
   name: 'Círculos até lá embaixo',
   tagline: 'Preencha cada vão com o maior círculo que couber, para sempre, e cada círculo ganha um número inteiro.',

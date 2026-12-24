@@ -1,4 +1,38 @@
 Wonderlattice.defineText('secret', 'fr', {
+  invitationContext:
+    'Deux amis échangent en public des mélanges de peinture imaginaires. Chacun ajoute sa propre couleur au mélange reçu. Les trois mêmes couleurs arrivent sur les deux palettes dans un ordre différent.',
+  invitations: {
+    potion: [
+      'Concoctez la couleur officielle d’un tout petit royaume.',
+      'Choisissez « Mélanger la peinture », donnez une couleur à chaque ami, puis appuyez sur « Étape suivante » tout au long de l’échange. Nommez la teinte finale et dessinez son drapeau royal sur papier.',
+      'Mon royaume agite cette couleur chaque fois que ____.',
+    ],
+    twins: [
+      'Deux recettes différentes tombent sur la même couleur.',
+      'Choisissez « Mélanger la peinture » et prenez des couleurs très différentes pour les amis. Avancez avec « Étape suivante », puis dessinez deux créatures dissemblables qui portent toutes les deux la teinte finale assortie.',
+      'Mes créatures mal assorties se ressemblent en secret parce que toutes les deux ____.',
+    ],
+    forecast: [
+      'Annoncez la fin avant que les peintures se rencontrent.',
+      'Choisissez « Mélanger la peinture » et prenez deux couleurs. Décrivez la teinte que vous attendez. Appuyez sur « Étape suivante » jusqu’au bout, puis transformez la teinte finale en créature imaginaire.',
+      'Ma créature se fond à merveille parmi ____.',
+    ],
+    comic: [
+      'Une BD sur l’amitié en trois éclaboussures.',
+      'Choisissez « Mélanger la peinture » et les deux couleurs. Appuyez trois fois sur « Étape suivante ». Dessinez une petite case par étape, où deux personnages coopèrent pour faire une chose délicieusement inutile.',
+      'Dans ma dernière case, les deux amis finissent par ____.',
+    ],
+    sunsets: [
+      'Quelle heure est-il sous ce ciel ?',
+      'Choisissez « Mélanger la peinture ». Prenez une couleur pour l’aube et une pour le crépuscule. Appuyez sur « Étape suivante » jusqu’au bout. Imaginez un ciel où le matin et le soir se rencontrent.',
+      'Sous notre ciel commun, je mettrais ____.',
+    ],
+    stamps: [
+      'Échangez des gribouillis et créez des monstres assortis.',
+      'Dessinez deux fois le même cercle. Donnez à l’un une paire d’oreilles et à l’autre des dents. Échangez vos feuilles ou vos places. Ajoutez à chacun l’élément manquant au même endroit.',
+      'Je donnerai à notre monstre commun ____.',
+    ],
+  },
   eyebrow: 'THÉORIE DES NOMBRES',
   name: 'Un secret crié à travers la pièce',
   tagline:

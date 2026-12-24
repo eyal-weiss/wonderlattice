@@ -2,6 +2,40 @@
 Wonderlattice.defineText('secret', 'en', {
   concept: 'Diffie–Hellman key exchange',
   playQuestion: 'How do you create a secret key in public?',
+  invitationContext:
+    'Two friends swap pretend paint mixtures in public. Each adds their own color to the mixture they receive. The same three colors reach both palettes in different orders.',
+  invitations: {
+    potion: [
+      'Brew the official color of a very tiny kingdom.',
+      'Choose “Mix paint”, give each friend a paint color, then press “Next step” through the exchange. Name the final shade and design its royal flag on paper.',
+      'My kingdom waves this color whenever ____.',
+    ],
+    twins: [
+      'Two different recipes walk into the same color.',
+      'Choose “Mix paint” and pick very different colors for the friends. Follow with “Next step”, then draw two unlike creatures who both wear the matching final shade.',
+      'My mismatched creatures are secretly alike because they both ____.',
+    ],
+    forecast: [
+      'Call the ending before the paint meets.',
+      'Choose “Mix paint” and pick two colors. Describe the shade you expect. Press “Next step” to the end, then turn the final shade into an imaginary creature.',
+      'My creature blends in perfectly among ____.',
+    ],
+    comic: [
+      'A friendship comic in three splashes.',
+      'Choose “Mix paint” and pick both colors. Press “Next step” three times. Sketch one tiny panel per step where two characters cooperate on something delightfully unnecessary.',
+      'In my last panel, the two friends finally ____.',
+    ],
+    sunsets: [
+      'What time is it under this sky?',
+      'Choose “Mix paint”. Pick one color for dawn and one for dusk. Press “Next step” to the end. Imagine a sky where morning and evening meet.',
+      'Under our shared sky, I would put ____.',
+    ],
+    stamps: [
+      'Swap doodles and build matching monsters.',
+      'Draw the same circle twice. Give one a pair of ears and the other some teeth. Swap pages or places. Add the missing feature to each in the same spot.',
+      'I will give our shared monster a ____.',
+    ],
+  },
   eyebrow: 'NUMBER THEORY',
   name: 'A secret shouted across the room',
   tagline: 'Two people agree on a secret while everyone listens, and the listeners still can’t work it out.',

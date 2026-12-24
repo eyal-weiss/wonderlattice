@@ -1,5 +1,39 @@
 /* Needles that know π · visitor-facing words (English). */
 Wonderlattice.defineText('needles', 'en', {
+  invitationContext:
+    'Needles and bent shapes rain onto a lined floor. Counting their line crossings estimates π, revealing a surprising connection between random landings and circles.',
+  invitations: {
+    ring: [
+      'Two crossings, one tiny ballet',
+      'Choose “Needles on planks”, then “Ring”. Find the two crossings on one ring. Slide an imaginary ring across your palm, letting two fingertips follow those crossings.',
+      'When the crossings get close, my fingers ____.',
+    ],
+    noodle: [
+      'Dinner has landed all over the floor.',
+      'Choose “Bend them” and change the length. Pause if the noodles are still falling. Pick one crossing a line and invent a reason it needs to get across.',
+      'On the other side, my noodle hopes to find ____.',
+    ],
+    stars: [
+      'Find a constellation in the floorboards.',
+      'Choose “Needles on planks”. Pause if the needles are still falling. Join a few glowing pieces with imaginary strings until a creature appears.',
+      'My floorboard constellation is a ____ with very pointy elbows.',
+    ],
+    race: [
+      'Call the race between your guess and π.',
+      'Choose “Needles on planks”. Point above or below π, then press “Throw again”. Trace the estimate’s path and narrate the wildest turn like a sports announcer.',
+      'At the sharpest bend, I’ll shout ____.',
+    ],
+    suspect: [
+      'A suspiciously perfect answer enters the room.',
+      'Choose “A lucky scientist”. Find a dot close to π. Write the headline a scientist might print if nobody saw the other dots.',
+      'In tiny letters underneath, I’ll admit ____.',
+    ],
+    strips: [
+      'Turn a tabletop into a crossing game.',
+      'Draw widely spaced lines on paper and gently drop short paper strips. Score crossings your way, and invent a surprising power for any strip missing every line.',
+      'A strip resting between lines earns my power to ____.',
+    ],
+  },
   eyebrow: 'GEOMETRIC PROBABILITY',
   name: 'Needles that know π',
   tagline: 'Drop needles on floorboards and count how many land across a line. Out comes π.',

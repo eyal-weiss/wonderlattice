@@ -3,6 +3,40 @@
   'use strict';
 
   Wonderlattice.defineText('sudoku', 'en', {
+    invitationContext:
+      'A tiny four-by-four Sudoku uses colors, shapes, or digits. Each row, column, and box holds all four once. Watching possibilities disappear reveals the logic beneath the labels.',
+    invitations: {
+      fork: [
+        'One puzzle, two endings. You direct both.',
+        'Choose “Two answers” and press “Take one logical step” until none is forced. Finish one version, use “Undo” to return to the fork, then stage another.',
+        'My two endings are parallel worlds where ____ changes.',
+      ],
+      dance: [
+        'Turn four shapes into a dance routine.',
+        'Choose “A gentle start”, then “Shapes”. Give each symbol a move. Press “Take one logical step” a few times, adding each new symbol’s move to your routine.',
+        'My diamond’s signature move is the ____.',
+      ],
+      magic: [
+        'Make possibilities vanish like stage magic.',
+        'Choose “A gentle start,” tap an empty square, and place a symbol. Watch nearby marks fade, then invent a gesture and spell for your next placement.',
+        'My vanishing spell begins with the word ____.',
+      ],
+      stars: [
+        'Turn hidden links into a star map.',
+        'Press “Show the network” and pick a square. Trace a path through linked squares with your finger, then invent a constellation from the shape you made.',
+        'I name my new constellation the ____.',
+      ],
+      quilt: [
+        'Stitch a quilt from a solved puzzle.',
+        'Choose “A gentle start”. Take two logical steps, then place a few symbols yourself. Switch to “Shapes” and sketch a different fabric for each shape.',
+        'The fabric I choose for my circles is ____.',
+      ],
+      drawer: [
+        'Raid a drawer for puzzle pieces.',
+        'Draw a four-by-four grid. Arrange four kinds of objects so each row, column and two-by-two box holds all four. Hide some pieces. The rest are clues.',
+        'The secret theme of my puzzle collection is ____.',
+      ],
+    },
     eyebrow: 'LOGIC · GRAPHS',
     name: 'Sudoku, made transparent',
     tagline: 'A number puzzle where the numbers never mattered.',

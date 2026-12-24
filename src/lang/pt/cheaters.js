@@ -1,5 +1,39 @@
 /* Kaleidoscope of cheaters · visitor-facing words (pt). */
 Wonderlattice.defineText('cheaters', 'pt', {
+  invitationContext:
+    'Cada jogador numa grade coopera ou trapaceia e depois copia quem fez mais pontos por perto. Mude células e veja essa regra simples tecer padrões intrincados e mutantes onde a cooperação pode sobreviver.',
+  invitations: {
+    monogram: [
+      'Plante sua inicial no tapete.',
+      'Escolha “Um trapaceiro” e pause se a grade estiver em movimento. Toque nas células para desenhar sua inicial. Aperte “Próxima geração” até achar um brasão que você usaria.',
+      'Meu brasão pertence à Casa de ____.',
+    ],
+    mirror: [
+      'Um toque, e o espelho se quebra.',
+      'Escolha “Um trapaceiro”, deixe o padrão espelhado crescer e toque numa célula fora do centro. Siga a perturbação e escolha uma nova forma para sua bandeira.',
+      'Minha bandeira celebra o misterioso ____.',
+    ],
+    weather: [
+      'Uma tempestade num cantinho',
+      'Aperte “Soltar um trapaceiro ao acaso”. Pause se a grade estiver em movimento. Observe um canto enquanto aperta “Próxima geração” algumas vezes. Apresente uma previsão do tempo bem dramática.',
+      'Hoje à noite, no meu cantinho, esperem ____.',
+    ],
+    mood: [
+      'Transforme a tentação num medidor de humor.',
+      'Mova o controle “Tentação”, aperte “Soltar um trapaceiro ao acaso” e observe a grade. Teste outro valor e fique com o padrão que mais combina com seu humor.',
+      'Meu humor hoje parece um tapete feito de ____.',
+    ],
+    refuge: [
+      'Uma cerca sobrevive a uma geração?',
+      'Escolha “Uma multidão mista”. Pause se precisar. Toque em células uma a uma para erguer um muro em volta de um trapaceiro. Aperte “Próxima geração” e redesenhe o que sobrar.',
+      'Meu muro tem um portão que se abre sempre que ____.',
+    ],
+    coins: [
+      'Faça uma miniatura de revolução com moedas.',
+      'Arrume moedas num quadrado, com cara para cooperar e coroa para trapacear. Invente uma regra para copiar vizinhos, decida todas as mudanças antes e só então vire as moedas juntas.',
+      'Na minha vila de moedas, todo mundo copia quem ____.',
+    ],
+  },
   eyebrow: 'COOPERAÇÃO',
   name: 'Caleidoscópio de trapaceiros',
   tagline: 'Um trapaceiro entre cooperadores, uma regra simples e um tapete de guerra e paz que não para de mudar.',

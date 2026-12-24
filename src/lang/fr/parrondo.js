@@ -1,5 +1,39 @@
 /* Deux jeux perdants qui gagnent · les mots du visiteur (fr). */
 Wonderlattice.defineText('parrondo', 'fr', {
+  invitationContext:
+    'Jouez à deux jeux de pièces imaginaires qui font chacun perdre à la longue, puis combinez-les et regardez grimper les gains moyens d’une foule. Certaines séquences gagnent, d’autres perdent encore.',
+  invitations: {
+    spell: [
+      'Un sortilège de remontée en deux lettres seulement.',
+      'Choisissez « A A B B ». Appuyez trois fois sur « Annuler ». Utilisez « Ajouter A » et « Ajouter B » pour terminer un sortilège. Suivez la courbe moyenne comme un mouvement de baguette.',
+      'Ma baguette change de direction chaque fois que ____.',
+    ],
+    rhythm: [
+      'Transformez une séquence de pièces en mini-danse.',
+      'Choisissez « A A B B ». Faites un geste pour chaque lettre et répétez la séquence. Ajoutez une lettre et voyez comment changent le mouvement et les gains.',
+      'Mon mouvement B ressemble à ____.',
+    ],
+    underdogs: [
+      'Deux équipes qui coulent forment une alliance surprenante.',
+      'Choisissez « Les trois à la fois » et appuyez sur « Nouveaux joueurs ». Donnez un nom d’équipe à chaque courbe, puis commentez la course pendant que A, B et leur mélange s’écartent.',
+      'Le chant de victoire de l’équipe mélangée est ____.',
+    ],
+    buckets: [
+      'Trois seaux cachent le coup de théâtre.',
+      'Choisissez « B seul » et vérifiez que les seaux sont affichés. Dessinez trois chambres d’hôtel à la taille des barres. Choisissez « Mélange au hasard » et redessinez le plan de l’étage.',
+      'Quand les chambres changent de taille, l’hôtel pousse ____ dans le couloir.',
+    ],
+    trap: [
+      'Concevez une séquence prometteuse au défaut sournois.',
+      'Choisissez « A A B B ». Appuyez trois fois sur « Annuler », puis sur « Ajouter B ». Regardez ce que cela donne à la longue. Ajoutez des lettres pour aider un personnage à sortir de cette boucle perdante.',
+      'Mon héros échappe à la boucle perdante en ____.',
+    ],
+    ladder: [
+      'Un échelon sur trois réserve une chance différente.',
+      'Dessinez une échelle, coloriez un échelon sur trois et déplacez un bouton en jouant à pile ou face. Inventez des règles différentes pour monter ou glisser sur les échelons blancs et coloriés, puis testez votre jeu.',
+      'Sur un échelon colorié, mon joueur doit ____.',
+    ],
+  },
   eyebrow: 'HASARD',
   name: 'Deux jeux perdants qui gagnent',
   tagline: 'Chaque jeu de pile ou face vide lentement vos poches. Mélangez-les, et l’argent monte.',

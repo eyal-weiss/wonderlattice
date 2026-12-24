@@ -1,4 +1,38 @@
 Wonderlattice.defineText('sample', 'pt', {
+  invitationContext:
+    'Pesquise uma cidade de brinquedo que escolhe entre laranja e azul. Compare pesquisas ao acaso, só num bairro e com voluntários, depois revele a população inteira para ver por que mais respostas ainda podem enganar.',
+  invitations: {
+    headline: [
+      'Deixe um só bairro escrever as manchetes da cidade.',
+      'Toque em qualquer bairro, aperte “Perguntar uma vez” e transforme o resultado numa manchete gigante. Depois escolha “Ao acaso”, pergunte de novo e publique sua segunda edição.',
+      'A manchete da minha segunda edição é “Cidade Descobre ____”.',
+    ],
+    dots: [
+      'Crie uma criatura a partir de pesquisas minúsculas.',
+      'Escolha “Ao acaso” em “Como perguntar” e aperte “Perguntar 50 vezes”. Imagine uma criatura moldada pela nuvem de pontos e desenhe no ar o que falta nela.',
+      'Minha criatura de pontos tem um magnífico ____.',
+    ],
+    decree: [
+      'Uma pesquisa minúscula. Um rei cheio de certeza.',
+      'Escolha “Ao acaso”, ajuste “Pessoas em cada pesquisa” para o menor valor e aperte “Perguntar uma vez”. Deu laranja? Decrete algo barulhento. Azul? Algo silencioso. Pergunte de novo.',
+      'Meu decreto mais barulhento exige ____.',
+    ],
+    banner: [
+      'Faça um desfile para quem não foi ouvido.',
+      'Escolha “Voluntários”, aperte “Perguntar 50 vezes” e ative “Mostrar o que a cidade inteira prefere”. Crie uma faixa imaginária convidando os moradores mais quietos para a conversa.',
+      'Minha faixa para os moradores mais quietos diz ____.',
+    ],
+    legend: [
+      'Funde uma cidade com uma tradição curiosa.',
+      'Aperte “Uma nova cidade”, toque num bairro e aperte “Perguntar uma vez”. Deixe a preferência por laranja ou azul inspirar uma lenda local sobre uma tradição imaginária.',
+      'Meu bairro pinta as portas por causa da lenda de ____.',
+    ],
+    bowl: [
+      'Faça uma eleição dentro de uma tigela de sopa.',
+      'Misture numa tigela pedacinhos de papel marcados e em branco. Pegue um punhado pequeno sem espiar. Olhe, adivinhe a mistura, devolva os papéis e tente de novo antes de contar tudo.',
+      'Meus cidadãos de papel estão votando sobre ____.',
+    ],
+  },
   eyebrow: 'AMOSTRAGEM',
   name: 'Uma colherada de cidade',
   tagline: 'Uma pesquisa enorme pode ter certeza e estar errada. Uma pequena e aleatória acerta mais ou menos.',

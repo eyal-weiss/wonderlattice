@@ -1,4 +1,38 @@
 Wonderlattice.defineText('fingerprint', 'es', {
+  invitationContext:
+    'Toca la yema de un dedo para iniciar ondas de crestas. Donde las ondas se encuentran, crece un patrón que parece una huella dactilar.',
+  invitations: {
+    meet: [
+      'Traza una frontera sin tocarla.',
+      'Elige «La tuya» y toca la yema del dedo dos veces. Busca la costura entre las ondas. Añade un tercer punto para llevar la costura a un lugar inesperado.',
+      'Quiero que mi costura se enrosque alrededor de ____.',
+    ],
+    map: [
+      'Toda una ciudad en la yema de un dedo',
+      'Elige «La tuya» y toca para crear tres aldeas imaginarias. Mientras crecen las crestas, traza un viaje sinuoso entre dos aldeas y elige un escondite en la ruta.',
+      'Al final de mi camino sinuoso, los viajeros encuentran ____.',
+    ],
+    twins: [
+      'Conoce a un gemelo con una pequeña diferencia que lo delata.',
+      'Elige «Presilla» y, cuando crezca, recuerda una curva diminuta. Presiona «Crecer de nuevo» y búscala en la misma zona de la huella hermana.',
+      'Reconocería a mi gemelo favorito por la curva con forma de ____.',
+    ],
+    furrow: [
+      'Encoge y date un paseo entre las crestas.',
+      'Elige «La tuya», lleva «Separación de las crestas» hacia cualquiera de los extremos y toca para marcar un inicio. Explora los surcos con la mirada hasta imaginar que alguien vive ahí.',
+      'Entre estas crestas, construyo un hogar para ____ en miniatura.',
+    ],
+    prize: [
+      'Dale a una onda un premio absurdamente grandioso.',
+      'Elige «Verticilo» y comprueba que esté marcado «Mostrar dónde empiezan las crestas». Cambia la «Ventaja para la primera onda». Dibuja una medalla que siga el contorno de la onda ganadora.',
+      'En el reverso de mi medalla grabaré ____.',
+    ],
+    pencil: [
+      'Haz crecer una huella en papel, anillo a anillo.',
+      'Marca tres puntos de partida en un papel. Alterna entre los tres puntos. Dibuja un anillo más ancho alrededor de cada uno, detén las líneas donde se encuentren con las vecinas y añade tus propias curvas y pequeñas bifurcaciones.',
+      'Donde mis crestas se apiñen, esconderé ____ en miniatura.',
+    ],
+  },
   eyebrow: 'PIEL',
   name: 'Haz crecer una huella dactilar',
   tagline: 'Nadie la dibuja: las crestas crecen solas y forman verticilos, presillas y arcos.',

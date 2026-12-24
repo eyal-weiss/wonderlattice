@@ -1,5 +1,39 @@
 /* Mil amostras, dez testes · palavras para o visitante (pt). */
 Wonderlattice.defineText('pools', 'pt', {
+  invitationContext:
+    'Esconda um brilho em um tubo numa estante de faz de conta. Cada luz diz se um grupo contém o brilho. Juntas, as luzes escrevem o número do tubo.',
+  invitations: {
+    fingers: [
+      'Transforme uma fileira de luzes em batidinhas na porta.',
+      'Escolha “Um tubo brilhando” e toque num tubo ou pressione “Esconder em outro tubo”. Leia as luzes da esquerda para a direita. Bata para luz e deslize para escuro.',
+      'Minha batida secreta abre um ____.',
+    ],
+    club: [
+      'Todo poço tem um clubinho peculiar.',
+      'Escolha “Dez testes de uma vez” e toque num poço para revelar seus tubos. Estude o padrão dos membros e invente um uniforme ou um aperto de mão de clube inspirado nele.',
+      'Os membros do clube do meu poço sempre ____.',
+    ],
+    island: [
+      'Dois brilhos mandam seu mapa para um lugar estranho.',
+      'Escolha “Dois tubos brilhando” e descubra o número que as luzes escrevem. Imagine que ele é uma ilha misteriosa e conte como duas pistas de um mapa de faz de conta se embaralharam.',
+      'Meu mapa do tesouro embaralhado leva os exploradores a ____.',
+    ],
+    train: [
+      'Um trem noturno com janelas curiosas',
+      'Escolha “Um tubo brilhando”. Pressione “Esconder em outro tubo” até gostar do padrão. Imagine os poços como janelas de trem e desenhe um passageiro em uma delas.',
+      'Atrás da minha janela acesa favorita, um passageiro está ____.',
+    ],
+    party: [
+      'Dê uma festa das lanternas para convidados de faz de conta.',
+      'Escolha “Um teste para muitos”. Coloque “Tamanho do grupo” acima de 1 e pressione “Uma nova multidão”. Imagine mesas de festa e invente um ritual para as mesas chamadas para mais uma vez.',
+      'Quando uma mesa ganha mais uma vez, meus convidados ____.',
+    ],
+    cards: [
+      'Faça um show para um número.',
+      'Faça cartas que valem 1, 2 e 4. Escolha algumas, escreva a soma e vire as cartas para baixo. Invente um jeito de mostrar quais você escolheu usando só luzes.',
+      'No meu show de luzes, a carta 4 se acende ____.',
+    ],
+  },
   eyebrow: 'TESTAGEM EM GRUPO',
   name: 'Mil amostras, dez testes',
   tagline: 'Um tubo entre mil está brilhando. Dez testes, feitos todos de uma vez, dizem qual.',

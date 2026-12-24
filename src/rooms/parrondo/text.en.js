@@ -1,5 +1,39 @@
 /* Two losing games that win · visitor-facing words (English). */
 Wonderlattice.defineText('parrondo', 'en', {
+  invitationContext:
+    'Play two pretend coin games that each lose over time, then combine them and watch a crowd’s average winnings climb. Some patterns win, while others still lose.',
+  invitations: {
+    spell: [
+      'Spell a comeback using only two letters.',
+      'Choose “A A B B”. Press “Undo” three times. Use + A and + B to finish a spell. Trace the average path as a wand movement.',
+      'My wand changes direction whenever ____.',
+    ],
+    rhythm: [
+      'Turn a coin pattern into a tiny dance.',
+      'Choose “A A B B”. Make a gesture for each letter and repeat the sequence. Add one letter and see how the movement and the winnings change.',
+      'My B move looks like ____.',
+    ],
+    underdogs: [
+      'Two sinking teams form one surprising alliance.',
+      'Choose “All three at once” and press “New players”. Give each line a team name, then narrate the race as A, B, and their mixture separate.',
+      'The mixed team’s victory chant is ____.',
+    ],
+    buckets: [
+      'Three buckets hold the plot twist.',
+      'Choose “Only B” and make sure the buckets are showing. Sketch three hotel rooms sized like the bars. Choose “Mix at random” and redraw the floor plan.',
+      'When the rooms change size, the hotel moves ____ into the hallway.',
+    ],
+    trap: [
+      'Design a promising pattern with a sneaky flaw.',
+      'Choose “A A B B”. Press “Undo” three times, then + B. Look at the long run. Add letters to help a character escape this losing loop.',
+      'My hero escapes the losing loop by ____.',
+    ],
+    ladder: [
+      'Every third rung has a different kind of luck.',
+      'Draw a ladder, shade every third rung, and move a button by coin flips. Invent different climb-or-slip rules for plain and shaded rungs, then test your game.',
+      'On a shaded rung, my player must ____.',
+    ],
+  },
   eyebrow: 'CHANCE',
   name: 'Two losing games that win',
   tagline: 'Each coin game slowly drains your money. Mix them, and the money climbs.',

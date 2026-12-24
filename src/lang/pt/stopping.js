@@ -1,5 +1,39 @@
 /* Pare em 37% · palavras para o visitante (pt). */
 Wonderlattice.defineText('stopping', 'pt', {
+  invitationContext:
+    'Vire 100 cartas, uma de cada vez. Deixe passar as primeiras 37 e depois pegue a primeira que superar todas elas. Assim você acha a maior em cerca de 37% das vezes.',
+  invitations: {
+    treasure: [
+      'Esta carta pode ser o último tesouro do dragão.',
+      'Toque em “Novas cartas” e explore com “Próxima carta”. Imagine que cada número é um monte de ouro e toque em “Pegar esta carta” quando seu dragão quiser sossegar.',
+      'Meu dragão para de procurar porque ____.',
+    ],
+    nerve: [
+      'Crie sua regra de coragem antes da primeira virada.',
+      'Toque em “Novas cartas”. Sem contar a ninguém, escolha algumas cartas para deixar passar. Pegue a primeira que superar todas elas, ou a última se nenhuma superar. Invente uma exceção.',
+      'Vou quebrar minha regra se ____.',
+    ],
+    rival: [
+      'Seu palpite contra um robô paciente.',
+      'Ajuste “Cartas que a regra só olha” para qualquer número, toque em “Novas cartas” e jogue por instinto. Quando o jogo acabar, compare sua carta com a que a regra marcou.',
+      'Meu instinto merece um trofeuzinho por ____.',
+    ],
+    skyline: [
+      'Seu jogo terminado deixa para trás uma cidade estranha.',
+      'Toque em “Novas cartas”, avance pelo monte e pegue uma carta qualquer. Copie parte da faixa revelada como se fossem prédios e ponha moradores na torre mais alta e na mais baixa.',
+      'Na minha torre mais alta mora ____.',
+    ],
+    picky: [
+      'Seu bichinho imaginário é muito exigente?',
+      'Imagine um bichinho escolhendo uma cama. Compare o pico com “Vale qualquer uma das 10 maiores” marcado e desmarcado. Dê ao bichinho uma regra para sossegar.',
+      'Meu bichinho se recusa a sossegar até que ____.',
+    ],
+    cups: [
+      'Dez papeizinhos, um prêmio, sem volta',
+      'Escreva dez números diferentes em papeizinhos. Embaralhe tudo com os números para baixo. Vire um de cada vez e escolha um antes de ver o resto. Invente um prêmio à altura.',
+      'Se eu parar cedo demais, meu prêmio vira ____.',
+    ],
+  },
   eyebrow: 'PARADA ÓTIMA',
   name: 'Pare em 37%',
   tagline: 'Vire 100 cartas, uma de cada vez, e pare na maior. Uma regra simples ganha mais de um terço das vezes.',

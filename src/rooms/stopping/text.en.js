@@ -2,6 +2,40 @@
 Wonderlattice.defineText('stopping', 'en', {
   concept: 'Secretary problem',
   playQuestion: 'When should you stop looking and choose?',
+  invitationContext:
+    'Turn 100 cards one at a time. Pass the first 37, then take the first card beating them all. This finds the biggest about 37% of the time.',
+  invitations: {
+    treasure: [
+      'This card might be the dragon’s last treasure.',
+      'Press “New cards”, then use “Next card” to explore. Treat each number as a heap of gold and press “Take this card” when your dragon is ready to settle.',
+      'My dragon stops searching because ____.',
+    ],
+    nerve: [
+      'Set your bravery rule before the first flip.',
+      'Press “New cards”. Silently pick a few cards to pass. Take the first one that beats all those cards, or the last card if none does. Invent an exception.',
+      'I’ll break my rule if ____.',
+    ],
+    rival: [
+      'Race your gut against a patient robot.',
+      'Set “Cards the rule just looks at” to any number, press “New cards”, and play by instinct. When the game ends, compare your card with the rule’s marked choice.',
+      'My gut deserves a tiny trophy for ____.',
+    ],
+    skyline: [
+      'Your finished game leaves behind a strange city.',
+      'Press “New cards”, move through the deck, and take any card. Copy part of the revealed strip as buildings, then add residents to its tallest and shortest towers.',
+      'In my tallest tower lives ____.',
+    ],
+    picky: [
+      'How fussy is your imaginary pet?',
+      'Imagine a pet choosing a bed. Compare the peak with “Happy with any of the top 10” checked and unchecked. Give your pet a rule for settling down.',
+      'My pet refuses to settle until ____.',
+    ],
+    cups: [
+      'Ten scraps, one prize, no going back',
+      'Write ten different numbers on scraps. Shuffle them face down. Turn them over one by one and claim one before seeing the rest. Invent a prize to match.',
+      'If I stop too early, my prize turns into ____.',
+    ],
+  },
   eyebrow: 'OPTIMAL STOPPING',
   name: 'Stop at 37%',
   tagline: 'Turn 100 cards one at a time and stop at the biggest. A simple rule wins more than a third of the time.',

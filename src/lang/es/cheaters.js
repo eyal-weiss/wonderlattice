@@ -2,6 +2,40 @@
 Wonderlattice.defineText('cheaters', 'es', {
   concept: 'Dilema del prisionero',
   playQuestion: '¿Puede sobrevivir la cooperación si conviene más hacer trampa?',
+  invitationContext:
+    'Cada jugador de una cuadrícula coopera o hace trampa y luego copia a quien más puntúa a su alrededor. Cambia casillas y mira cómo esta regla sencilla teje dibujos intrincados y cambiantes donde la cooperación puede sobrevivir.',
+  invitations: {
+    monogram: [
+      'Planta tu inicial en el tapiz.',
+      'Elige «Un tramposo» y haz una pausa si la cuadrícula se mueve. Toca casillas para dibujar tu inicial. Pulsa «Siguiente generación» hasta encontrar un escudo que te pondrías.',
+      'Mi escudo pertenece a la Casa de ____.',
+    ],
+    mirror: [
+      'Un toque y se rompe el espejo.',
+      'Elige «Un tramposo», deja crecer el dibujo simétrico y toca una casilla fuera del centro. Sigue la alteración y elige una nueva forma para tu bandera.',
+      'Mi bandera celebra al misterioso ____.',
+    ],
+    weather: [
+      'Tormenta en un rincón',
+      'Pulsa «Añadir un tramposo al azar». Haz una pausa si la cuadrícula se mueve. Observa un rincón mientras pulsas «Siguiente generación» varias veces. Da un parte del tiempo muy dramático.',
+      'Esta noche en mi rincón se espera ____.',
+    ],
+    mood: [
+      'Convierte la tentación en un medidor de ánimo.',
+      'Mueve el deslizador «Tentación», pulsa «Añadir un tramposo al azar» y observa la cuadrícula. Prueba otro valor y quédate con el dibujo que mejor refleje tu ánimo.',
+      'Hoy mi ánimo parece un tapiz hecho de ____.',
+    ],
+    refuge: [
+      '¿Puede una valla sobrevivir una generación?',
+      'Elige «Una multitud mezclada». Haz una pausa si hace falta. Toca casillas una a una para levantar un muro alrededor de un tramposo. Pulsa «Siguiente generación» y rediseña lo que sobreviva.',
+      'Mi muro tiene una puerta que se abre cada vez que ____.',
+    ],
+    coins: [
+      'Monta una pequeña revolución con monedas.',
+      'Coloca monedas formando un cuadrado, cara para cooperar y cruz para hacer trampa. Inventa una regla para copiar a las vecinas, decide primero todos los cambios y luego voltea las monedas a la vez.',
+      'En mi pueblo de monedas todo el mundo copia a quien ____.',
+    ],
+  },
   eyebrow: 'COOPERACIÓN',
   name: 'Caleidoscopio de tramposos',
   tagline: 'Un tramposo entre cooperadores, una regla sencilla y un tapiz de guerra y paz que no deja de cambiar.',

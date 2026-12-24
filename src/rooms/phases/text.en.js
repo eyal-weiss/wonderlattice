@@ -1,5 +1,39 @@
 /* Three wires, no way back · visitor-facing words (English). */
 Wonderlattice.defineText('phases', 'en', {
+  invitationContext:
+    'Three alternating currents, timed a third of a cycle apart, cancel when equal. Change street loads to wake the shared return wire, or watch still coils create a rotating magnetic field.',
+  invitations: {
+    balance: [
+      'What would light up three streets?',
+      'Choose “Kettles on one street”. Raise the currents in wires 2 and 3 until the return reads 0 A. Invent a reason all three streets need that much power.',
+      'Tonight every house is powering a ____.',
+    ],
+    compass: [
+      'Choreograph a turn and its surprise reversal.',
+      'Choose “A field that turns,” follow the compass needle with your hand, then press “Swap wires 2 and 3.” Turn both movements into a little dance.',
+      'My reversing dance is called the ____.',
+    ],
+    nightlife: [
+      'A party behind the windows',
+      'Choose “Balanced”, then “Power”. Change one street’s current. Imagine a party inside a house there and mime the arrival that changed the lights.',
+      'The lights changed when someone brought ____.',
+    ],
+    hands: [
+      'Become a creature made of three waves.',
+      'Choose “Balanced” and select “Currents” under “Show.” Follow one wave with each hand, then add a head movement for the third.',
+      'My three-wave creature moves like a ____.',
+    ],
+    hills: [
+      'Raise hills around an imaginary town.',
+      'Choose “Currents”. Drag the arrow tips or move the sliders to give each wire a different current. Sketch the white sum wave as a horizon for your town.',
+      'Beyond my town’s wavy hills lies ____.',
+    ],
+    triangle: [
+      'Close a secret doorway with three arrows.',
+      'Draw three equal arrows from one dot toward twelve, four, and eight o’clock. Redraw them tip to tail, keeping their directions, and decorate the triangle.',
+      'My triangular doorway opens into ____.',
+    ],
+  },
   eyebrow: 'THREE-PHASE POWER',
   name: 'Three wires, no way back',
   tagline: 'Three currents chase each other round a circle, and at every instant they add up to nothing.',

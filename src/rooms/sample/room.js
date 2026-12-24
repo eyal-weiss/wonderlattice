@@ -710,6 +710,16 @@
 
     // method: 0 at random, 1 one neighbourhood, 2 whoever answers; size: people per survey;
     // hood: the neighbourhood asked; seed: which city; reveal: show the whole city's answer.
+    awayIdeas: ['bowl'],
+    invitationStart: (s) =>
+      [
+        t.methodLabel + ' ' + t.methods[s.method],
+        t.sizeLabel + ' ' + s.size.toLocaleString(W.numberLocale),
+        s.method === 1 && t.hoodLabel + ' ' + t.hoods[s.hood],
+        s.reveal && t.reveal,
+      ]
+        .filter(Boolean)
+        .join('\n'),
     defaults,
     ranges: {
       method: [0, 2, 'integer'],

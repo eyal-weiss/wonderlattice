@@ -1,5 +1,39 @@
 /* S’arrêter à 37 % · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('stopping', 'fr', {
+  invitationContext:
+    'Retournez 100 cartes une à une. Laissez passer les 37 premières, puis prenez la première qui les bat toutes. On trouve ainsi la plus grande environ 37 % du temps.',
+  invitations: {
+    treasure: [
+      'Cette carte est peut-être le dernier trésor du dragon.',
+      'Appuyez sur « Nouvelles cartes », puis explorez avec « Carte suivante ». Voyez chaque nombre comme un tas d’or et appuyez sur « Prendre celle-ci » quand votre dragon est prêt à s’en contenter.',
+      'Mon dragon arrête de chercher parce que ____.',
+    ],
+    nerve: [
+      'Fixez votre règle de bravoure avant de retourner la première carte.',
+      'Appuyez sur « Nouvelles cartes ». Choisissez en silence quelques cartes à laisser passer. Prenez la première qui les bat toutes, ou la dernière carte si aucune n’y arrive. Inventez une exception.',
+      'Je briserai ma règle si ____.',
+    ],
+    rival: [
+      'Opposez votre instinct à un robot patient.',
+      'Réglez « Cartes que la règle se contente d’observer » sur le nombre de votre choix, appuyez sur « Nouvelles cartes » et jouez à l’instinct. À la fin de la partie, comparez votre carte au choix signalé pour la règle.',
+      'Mon instinct mérite un minuscule trophée pour ____.',
+    ],
+    skyline: [
+      'Votre partie terminée laisse derrière elle une drôle de ville.',
+      'Appuyez sur « Nouvelles cartes », avancez dans le paquet et prenez n’importe quelle carte. Copiez une partie de la bande révélée pour en faire des immeubles, puis ajoutez des habitants à la plus haute et à la plus petite tour.',
+      'Dans ma plus haute tour habite ____.',
+    ],
+    picky: [
+      'Votre animal imaginaire est-il très difficile ?',
+      'Imaginez un animal qui choisit son lit. Comparez le pic avec « Se contenter d’une carte du top 10 » coché puis décoché. Donnez à votre animal une règle pour s’installer.',
+      'Mon animal refuse de s’installer tant que ____.',
+    ],
+    cups: [
+      'Dix bouts de papier, un prix, aucun retour en arrière',
+      'Écrivez dix nombres différents sur des bouts de papier. Mélangez-les face cachée. Retournez-les un à un et choisissez-en un avant de voir les suivants. Inventez un prix à la hauteur.',
+      'Si je m’arrête trop tôt, mon prix se transforme en ____.',
+    ],
+  },
   eyebrow: 'ARRÊT OPTIMAL',
   name: 'S’arrêter à 37 %',
   tagline:

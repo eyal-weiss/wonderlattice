@@ -865,6 +865,8 @@
     connection: { ...t.connection, go: 'treasure' },
 
     still: true, // cards turn when asked; the curve fills in by itself, with nothing to pause
+    awayIdeas: ['cups'],
+    invitationStart: (s) => [s.top ? t.top : t.sceneName, t.look + ' ' + s.look].join('\n'),
     defaults: { look: 37, top: false, seed: 1 },
     ranges: { look: [0, N - 1, 'integer'], seed: [1, MAX_SEED, 'integer'] },
     defaultPreset: 1,
