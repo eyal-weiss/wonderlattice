@@ -7,8 +7,16 @@
  */
 (() => {
   const W = Wonderlattice;
+  const known = (code) => code && Object.hasOwn(W.languageFiles ?? {}, code);
+  // The published home page is one file in every language, so the build leaves its canonical address out and it's
+  // named here, from the address alone: to a search engine, /?lang=es is a page of its own, not a copy of /.
+  if (!document.querySelector('link[rel="canonical"]')) {
+    const lang = new URLSearchParams(location.search).get('lang');
+    const href = 'https://wonderlattice.com/' + (known(lang) ? '?lang=' + lang : '');
+    document.head.append(Object.assign(document.createElement('link'), { rel: 'canonical', href }));
+  }
   const asked = W.requestedLanguage();
-  const files = asked && Object.hasOwn(W.languageFiles ?? {}, asked) ? W.languageFiles[asked] : null;
+  const files = known(asked) ? W.languageFiles[asked] : null;
   if (!files) return;
   // On the published site the build adds a fingerprint per file, so a browser never mixes old and new words.
   const versions = W.languageVersions?.[asked] ?? {};

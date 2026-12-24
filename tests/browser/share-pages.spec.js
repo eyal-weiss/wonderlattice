@@ -55,6 +55,36 @@ test('search engines get robots.txt and a sitemap of the published rooms', async
   for (const path of listed) expect((await request.get(path)).status(), path).toBe(200);
 });
 
+test('each language has its own home page for search engines', async ({ request, page }) => {
+  const site = 'https://wonderlattice.com/';
+  const canonical = page.locator('link[rel="canonical"]');
+  const expectCanonical = async (path, address) => {
+    await page.goto(path);
+    await expect(canonical, path).toHaveCount(1);
+    await expect(canonical, path).toHaveAttribute('href', address);
+  };
+  // One file answers for every language: it lists them all, and leaves the canonical address to the page's script.
+  const html = await (await request.get('/')).text();
+  expect(html).not.toContain('rel="canonical"');
+  const listed = [...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => [
+    m[1],
+    m[2],
+  ]);
+
+  await expectCanonical('/', site);
+  const codes = await page.evaluate(() => Object.keys(globalThis.Wonderlattice.languageFiles));
+  expect(codes).toContain('es');
+  expect(listed).toEqual([['en', site], ...codes.map((code) => [code, `${site}?lang=${code}`]), ['x-default', site]]);
+  for (const code of codes) await expectCanonical(`/?lang=${code}`, `${site}?lang=${code}`);
+  for (const path of ['/?lang=en', '/?lang=xx']) await expectCanonical(path, site);
+  // A room's reference page keeps the address it was built with.
+  await expectCanonical('/es/room/traffic/', `${site}es/room/traffic/`);
+  // A remembered language changes the words, not the address.
+  await page.evaluate(() => localStorage.setItem('wonderlattice.lang', 'he'));
+  await expectCanonical('/', site);
+  await expect(page.locator('html')).toHaveAttribute('lang', 'he');
+});
+
 test('reference pages have readable sources before scripting and open the experiment in place', async ({
   request,
   page,

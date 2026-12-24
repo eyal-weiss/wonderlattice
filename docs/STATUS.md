@@ -28,6 +28,9 @@ This file is a changelog of the site, newest first. How the code fits together i
   instructions to the drawing, or keep an idea in My trail.
   The optional prompt editor shows current settings separately. Edits stay in the room for the visit and are
   left out of shared links and saved ideas. The site makes no requests to an AI service.
+- **Every language has its own home page in search.** The home page told search engines that its Hebrew, Spanish,
+  French, Portuguese and Arabic versions were copies of the English one. Each now gives its own address, and
+  the page lists all six.
 
 ## 2026-12-14
 
