@@ -1,5 +1,37 @@
 /* La ducha que nunca se estabiliza · palabras para el visitante (es). */
 Wonderlattice.defineText('shower', 'es', {
+  invitations: {
+    echo: [
+      'A tus hombros les llega tarde el recado',
+      'Elige «Tu mano». Desliza el grifo de la pantalla hacia el lado caliente. Quédate como una estatua hasta que cambie el agua y entonces imítala con los hombros. Prueba el frío con los codos.',
+      'Mi baile con retraso sería perfecto para ____.',
+    ],
+    mirror: [
+      'Una mano se agobia. La otra va sin prisa.',
+      'Elige «Dos bañistas». Representa la temperatura de Impaciente con la mano izquierda y la de Paciente con la derecha, subiendo cuando haga más calor y bajando cuando haga más frío.',
+      'Juntas, mis manos parecen estar dirigiendo ____.',
+    ],
+    swell: [
+      'Súbete a una ola que se niega a encoger.',
+      'Elige «En el filo de la navaja». Sigue la línea que va y viene con la punta de la nariz. Ponle banda sonora a tu ola, tarareada o imaginada.',
+      'Montar esta ola es como viajar en ____.',
+    ],
+    thumb: [
+      'Dale a un vaivén su propia caligrafía',
+      'Elige «Un bañista». Cambia «Longitud de la tubería» o «Impaciencia». Sigue la temperatura con un dedo en el aire. Convierte la línea en una firma.',
+      'Solo ____ podría haber firmado eso.',
+    ],
+    sips: [
+      'Tres giros para contar una historia',
+      'Elige «Tu mano». Mueve tres veces el grifo de la pantalla, esperando después de cada movimiento. Dale al bañista una frase de diálogo por cada cambio.',
+      'Las últimas palabras del bañista antes de los créditos son «____».',
+    ],
+    steer: [
+      'Dibuja las instrucciones de ayer',
+      'Traza una figura con un dedo. Que la otra mano copie cada giro con dos tiempos de retraso. Acelera y búscale un oficio a la nueva figura que salga sin querer.',
+      'Mi dibujo con retraso también sirve como ____.',
+    ],
+  },
   eyebrow: 'RETROALIMENTACIÓN',
   name: 'La ducha que nunca se estabiliza',
   tagline: 'Demasiado fría, demasiado caliente, demasiado fría… y cuanto más lo intentas, peor.',

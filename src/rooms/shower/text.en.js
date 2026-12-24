@@ -1,5 +1,37 @@
 /* The shower that never settles · visitor-facing words (English). */
 Wonderlattice.defineText('shower', 'en', {
+  invitations: {
+    echo: [
+      'Your shoulders got the message late',
+      'Choose “Your hand.” Slide the on-screen tap toward hot. Freeze until the water changes, then echo it with your shoulders. Try cold with your elbows.',
+      'My delayed dance would be perfect for ____.',
+    ],
+    mirror: [
+      'One hand fusses. The other takes its time.',
+      "Choose Two bathers. Act out Eager's temperature with your left hand and Patient's with your right, rising for hotter and sinking for colder.",
+      "Together, my hands look like they're conducting ____.",
+    ],
+    swell: [
+      'Ride a wave that refuses to shrink.',
+      'Choose “On the knife-edge.” Follow the swinging line with the tip of your nose. Give your wave a soundtrack, hummed or imagined.',
+      'Riding this wave feels like traveling by ____.',
+    ],
+    thumb: [
+      'Give a wobble its own handwriting',
+      'Choose “One bather.” Change “Pipe length” or “Impatience.” Follow the temperature with a finger in the air. Turn the line into a signature.',
+      'Only ____ could have signed that.',
+    ],
+    sips: [
+      'Three turns to tell a story',
+      'Choose “Your hand.” Move the on-screen tap three times, waiting after each move. Give the bather one line of dialogue for each change.',
+      'The bather’s last words before the credits roll are “____.”',
+    ],
+    steer: [
+      'Draw yesterday’s instructions',
+      'Trace a shape with one finger. Let your other hand copy each turn two beats late. Speed up and give the accidental new shape a job.',
+      'My late drawing doubles as ____.',
+    ],
+  },
   eyebrow: 'FEEDBACK',
   name: 'The shower that never settles',
   tagline: 'Too cold, too hot, too cold… and the harder you try, the worse it gets.',

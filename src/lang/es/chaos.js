@@ -1,5 +1,37 @@
 /* Saltos al azar, triángulo perfecto · palabras para el visitante (es). */
 Wonderlattice.defineText('chaos', 'es', {
+  invitations: {
+    window: [
+      '¿Qué espera al otro lado de un agujero hecho al azar?',
+      'Elige «Tres esquinas» y mira cómo aparece el dibujo. Enmarca con los dedos un triángulo vacío e imagina que es una ventana a otro lugar.',
+      'Al otro lado de mi ventanita triangular hay ____.',
+    ],
+    lace: [
+      'Una ciudad levantada a saltos',
+      'Elige «Tres esquinas». Desliza «Cuánto avanza cada salto» hasta que los huecos parezcan edificios. Traza el perfil de la ciudad y pon una lucecita en una ventana.',
+      'Tras la única ventana encendida, ____.',
+    ],
+    fronds: [
+      'Un helecho con helechitos dentro.',
+      'Activa «Dibujar el helecho de Barnsley en su lugar». Busca una fronda pequeña que se parezca a la planta entera y enrosca el brazo imitando su forma.',
+      'Mi brazo se desenroscaría así cada vez que notara ____.',
+    ],
+    guess: [
+      'Que un punto componga la melodía',
+      'Elige «Tres esquinas». Dale una sílaba a cada esquina. Pulsa «Un salto» cinco veces. Une las sílabas de las esquinas hacia las que salta el punto para formar una palabra nueva.',
+      'En mi idioma, esa palabra significa ____.',
+    ],
+    sail: [
+      'Estira unos puntos hasta lograr tu vela más rara.',
+      'Elige «Tres esquinas». Arrastra una esquina por la imagen. Mira cómo cambia de forma el dibujo. Sigue estirando hasta que tu barco imaginario tenga justo la vela que necesita.',
+      'Mi vela de puntos me lleva hacia ____.',
+    ],
+    pencil: [
+      'Que un lápiz salte a medio camino de algún sitio.',
+      'Dibuja tres puntos como esquinas. Empieza donde quieras, elige una esquina y marca el punto a mitad de camino. Repite desde cada nueva marca. Une un puñado de marcas en una constelación diminuta.',
+      'Mi constelación ayuda a quienes viajan a encontrar ____.',
+    ],
+  },
   eyebrow: 'EL JUEGO DEL CAOS',
   name: 'Saltos al azar, triángulo perfecto',
   tagline:

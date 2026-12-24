@@ -1,4 +1,36 @@
 Wonderlattice.defineText('weather', 'fr', {
+  invitations: {
+    twins: [
+      'Un seul départ, deux carnets de voyage',
+      'Appuyez sur « Relâcher les jumeaux ». Imaginez que chaque aile est un pays différent. Suivez les jumeaux jusqu’à leur séparation, puis écrivez une ligne de carte postale pour chacun.',
+      'Les deux cartes postales commencent par « Tu ne vas jamais croire ____ ».',
+    ],
+    palms: [
+      'Jusqu’où s’ouvre votre câlin météo ?',
+      'Choisissez « Une foule de vingt » et joignez les paumes. Écartez-les à mesure que la foule se disperse, et terminez sur votre pose la plus théâtrale.',
+      'L’espace entre mes mains pourrait contenir ____.',
+    ],
+    wings: [
+      'Une chorégraphie pour deux coudes',
+      'Appuyez sur « Relâcher les jumeaux ». Chaque fois qu’une trajectoire fait le tour d’une aile, levez le coude du même côté. Retenez les derniers mouvements et inventez un final.',
+      'Mon dernier mouvement annonce au public que ____.',
+    ],
+    shadow: [
+      'Tournez la météo jusqu’à voir une créature.',
+      'Décochez « Le laisser tourner » et faites glisser le papillon sous un drôle d’angle. Tracez en l’air un contour surprenant, avec un détail imaginaire en plus.',
+      'Ma créature météo ne sort jamais sans ____.',
+    ],
+    date: [
+      'La dernière bonne prévision',
+      'Choisissez « Six décimales » et appuyez sur « Relâcher les jumeaux ». Quand les trajectoires se séparent, passez d’un bulletin météo à deux. Donnez à l’un d’eux une prévision complètement farfelue.',
+      'Demain, il y a de fortes chances de ____.',
+    ],
+    flutter: [
+      'Deux bouts de papier quittent le nid ensemble.',
+      'Lâchez côte à côte deux bouts de papier semblables, à hauteur d’épaule. Comparez leurs points de chute, puis dessinez en l’air le trajet de chacun.',
+      'Un bout de papier a dansé comme une plume, tandis que l’autre remuait comme ____.',
+    ],
+  },
   eyebrow: 'CHAOS · PRÉVISION',
   name: 'Les jumeaux de la météo',
   tagline: 'Deux météos partent presque identiques. Quelques semaines plus tard, elles n’ont plus rien en commun.',

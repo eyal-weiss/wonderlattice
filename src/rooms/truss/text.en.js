@@ -1,5 +1,37 @@
 /* The stubborn triangle · visitor-facing words (English). */
 Wonderlattice.defineText('truss', 'en', {
+  invitations: {
+    parade: [
+      'One toy truck. One extremely slow parade.',
+      'Choose “A Pratt truss.” With “Show what each bar carries” on, drag the truck across. Give the parade one gesture for each bar color.',
+      'The crowd at the finish is wildly cheering for ____.',
+    ],
+    rescue: [
+      'One spare bar gets a new address',
+      'Choose “Counted, but floppy.” Tap out one diagonal from a crossed square. Tap a dashed diagonal in an unbraced square. Write the headline for moving day.',
+      'The bridge made the front page because ____.',
+    ],
+    nap: [
+      'A bridge plays the blues',
+      'Choose “A Pratt truss.” With “Show what each bar carries” on, drag the truck across. Give blue bars low notes and red bars high ones. Humming is optional.',
+      'My tune changes when ____.',
+    ],
+    flip: [
+      'Turn one diagonal. What changes color?',
+      'Choose A Pratt truss and show the bar loads. Park midway, remove one diagonal, then add the opposite diagonal and compare the colors.',
+      'These new stripes would look fabulous on ____.',
+    ],
+    pattern: [
+      'Give your bridge a zigzag hairdo',
+      'Choose “Squares only.” Tap dashed lines to add a diagonal to each square in your own pattern, then drag the truck across.',
+      'My zigzag bridge leads directly to ____.',
+    ],
+    spot: [
+      'Triangles are hiding in plain sight.',
+      'Look around for three triangles, perhaps in a bicycle frame, folded napkin, or bent arm. Trace your favorite in the air.',
+      'If my favorite triangle were a doorway, it would open onto ____.',
+    ],
+  },
   eyebrow: 'STRUCTURES',
   name: 'The stubborn triangle',
   tagline:

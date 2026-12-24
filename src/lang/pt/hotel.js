@@ -1,5 +1,37 @@
 /* O hotel sempre lotado · palavras para o visitante (pt). */
 Wonderlattice.defineText('hotel', 'pt', {
+  invitations: {
+    bell: [
+      'Um plim quer dizer calce as pantufas.',
+      'Escolha “Mais um hóspede” e toque em +1. Invente um sinal de mudança para o quarto ao lado, com um plim bem baixinho ou uma mexidinha de dedos em silêncio.',
+      'Neste hotel, dois plins significam ____.',
+    ],
+    suites: [
+      'Quatro quartos vazios. O que vai dentro?',
+      'Escolha “Mais um hóspede” e toque em +5. Depois que quem chegou entrar no quarto 1, mobilie os quartos vazios de 2 a 5 com rabiscos rápidos no ar.',
+      'O quarto que ninguém espera está cheio até o teto de ____.',
+    ],
+    trail: [
+      'Leve a palma da mão num tour em zigue-zague pelo hotel.',
+      'Escolha “Infinitos ônibus” e toque em “Zigue-zague”. Trace na palma da mão uma rota de check-in que vai e volta, com um pequeno floreio do dedo em cada curva.',
+      'Na próxima curva, meu tour pelo hotel revela ____.',
+    ],
+    contrary: [
+      'Uma batida secreta para quem ficou de fora',
+      'Escolha “O ônibus de cara ou coroa”. Toque em lances na diagonal. Transforme os cinco primeiros lances do novo passageiro em batidas na porta, usando um dedo para cara e dois para coroa.',
+      'Meu padrão daria uma ótima batida secreta para ____.',
+    ],
+    wide: [
+      'Um corredor que pula um compasso',
+      'Escolha “Mais um hóspede” e toque em ×2. Acompanhe os hóspedes antigos até as portas pares. Invente um padrão de placas para as portas ímpares depois do quarto 1.',
+      'Agora, porta sim, porta não, meu hotel diz “____”.',
+    ],
+    shoes: [
+      'Todo mundo chega pra lá. Até o pé esquerdo do sapato.',
+      'Enfileire vários sapatos ou colheres. Começando pela ponta mais distante, mova cada um uma posição para liberar o primeiro lugar. Imagine uma fila sem fim.',
+      'A visita inesperada no primeiro lugar é ____.',
+    ],
+  },
   concept: 'Hotel de Hilbert',
   playQuestion: 'Um hotel lotado pode receber mais uma infinidade de hóspedes?',
   eyebrow: 'INFINITO',

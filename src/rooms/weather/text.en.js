@@ -1,5 +1,37 @@
 /* Weather twins · visitor-facing words (English). */
 Wonderlattice.defineText('weather', 'en', {
+  invitations: {
+    twins: [
+      'One departure, two travel diaries',
+      'Press “Release again.” Imagine each wing is a different land. Follow the twins until they split, then write one postcard line from each.',
+      'Both postcards start with “You wouldn’t believe ____.”',
+    ],
+    palms: [
+      'How wide can your weather hug get?',
+      'Choose A crowd of twenty and hold your palms together. Move them apart as the crowd spreads, finishing with your most dramatic pose.',
+      'The space between my hands could hold ____.',
+    ],
+    wings: [
+      'Write a dance for two elbows',
+      'Press “Release again.” Each time one path circles a wing, lift the elbow on that side. Keep the last few moves and invent an ending.',
+      'My last move tells the audience ____.',
+    ],
+    shadow: [
+      'Turn the weather until a creature appears.',
+      'Turn off Let it turn and drag the butterfly to an odd angle. Trace a surprising outline in the air, adding one imaginary feature.',
+      'My weather creature never leaves home without ____.',
+    ],
+    date: [
+      'The last good forecast',
+      'Choose “Six decimal places” and press “Release again.” When the paths part, switch from one weather report to two. Give one of them a wildly unlikely forecast.',
+      'Tomorrow there’s a good chance of ____.',
+    ],
+    flutter: [
+      'Two paper scraps leave home together.',
+      'Drop two similar paper scraps side by side from shoulder height. Compare their landing spots, then draw a trail in the air for each scrap.',
+      'One scrap danced like a feather, while the other moved like ____.',
+    ],
+  },
   eyebrow: 'CHAOS · PREDICTION',
   name: 'Weather twins',
   tagline: 'Two weathers start almost identical. A few weeks later they have nothing in common.',

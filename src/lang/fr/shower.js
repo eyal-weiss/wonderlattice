@@ -1,5 +1,37 @@
 /* La douche qui ne se stabilise jamais · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('shower', 'fr', {
+  invitations: {
+    echo: [
+      'Vos épaules ont reçu le message en retard',
+      'Choisissez « Votre main ». Faites glisser le robinet à l’écran vers le chaud. Restez figé comme une statue jusqu’à ce que l’eau change, puis imitez le changement avec vos épaules. Essayez le froid avec les coudes.',
+      'Ma danse à retardement serait parfaite pour ____.',
+    ],
+    mirror: [
+      'Une main s’agite. L’autre prend son temps.',
+      'Choisissez « Deux baigneurs ». Mimez la température de « Pressé » avec la main gauche et celle de « Patient » avec la droite, en montant quand ça chauffe et en descendant quand ça refroidit.',
+      'Ensemble, mes mains ont l’air de diriger ____.',
+    ],
+    swell: [
+      'Surfez sur une vague qui refuse de rapetisser.',
+      'Choisissez « Sur le fil du rasoir ». Suivez la ligne qui oscille avec le bout du nez. Donnez à votre vague une bande-son, fredonnée ou imaginée.',
+      'Surfer sur cette vague, c’est comme voyager en ____.',
+    ],
+    thumb: [
+      'Chaque oscillation a son écriture',
+      'Choisissez « Un baigneur ». Changez « Longueur du tuyau » ou « Impatience ». Suivez la température du doigt, en l’air. Transformez la courbe en signature.',
+      'Seul ____ aurait pu signer ça.',
+    ],
+    sips: [
+      'Trois tours de robinet pour une histoire',
+      'Choisissez « Votre main ». Déplacez trois fois le robinet à l’écran, en attendant après chaque geste. Offrez au baigneur une réplique à chaque changement.',
+      'Juste avant le générique de fin, le baigneur lance « ____ ».',
+    ],
+    steer: [
+      'Dessinez les consignes d’hier',
+      'Tracez une forme avec un doigt. Demandez à l’autre main de copier chaque virage avec deux temps de retard. Accélérez, puis trouvez un métier à la forme née par accident.',
+      'Mon dessin en retard peut aussi servir de ____.',
+    ],
+  },
   eyebrow: 'RÉTROACTION',
   name: 'La douche qui ne se stabilise jamais',
   tagline: 'Trop froid, trop chaud, trop froid… et plus vous vous acharnez, pire c’est.',

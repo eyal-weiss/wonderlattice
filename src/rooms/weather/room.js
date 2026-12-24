@@ -277,6 +277,17 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'fireflies' },
 
+    awayIdeas: ['flutter'],
+    invitationStart: (s) =>
+      [
+        t.digits + ' ' + s.digits,
+        t.twins + ' ' + s.twins,
+        t.speed + ' ' + s.speed.toLocaleString(W.numberLocale) + '×',
+        s.ghost && t.ghost,
+        s.spin && t.spin,
+      ]
+        .filter(Boolean)
+        .join('\n'),
     defaults: { digits: 6, twins: 1, speed: 1, seed: 1, ghost: true, spin: true },
     ranges: { digits: [1, 12, 'integer'], twins: [1, 20, 'integer'], speed: [0.25, 2], seed: [1, 9999, 'integer'] },
     defaultPreset: 1,

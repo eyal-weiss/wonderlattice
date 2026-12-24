@@ -379,6 +379,7 @@
         s.mode = Number(b.dataset.mode);
         pending = -1;
         panel.querySelectorAll('[data-mode]').forEach((x) => x.setAttribute('aria-pressed', x === b));
+        W.invitations.refresh('floor');
         stage.draw();
       }),
     );
@@ -439,6 +440,19 @@
     connection: { html: t.connection.html, go: 'sudoku', label: t.connection.label },
 
     // holesA, holesB: the removed squares as two whole numbers (squares 0–31, 32–63). mode: 0 lay, 1 remove.
+    awayIdeas: ['leftovers'],
+    invitationStart: (s) => {
+      const preset = presetSettings.findIndex((p) => p.holesA === s.holesA && p.holesB === s.holesB);
+      const counts = F.counts(F.fromMasks(s.holesA, s.holesB));
+      return [
+        preset < 0 ? t.yourFloor : t.presets[preset].name,
+        t.byColour + ' ' + t.countLine(counts.light, counts.dark),
+        t.modeLabel + ' ' + t.modes[s.mode],
+        s.colours && t.colours,
+      ]
+        .filter(Boolean)
+        .join('\n');
+    },
     defaults: { ...presetSettings[0], mode: 0 },
     ranges: { holesA: [0, 4294967295, 'integer'], holesB: [0, 4294967295, 'integer'], mode: [0, 1, 'integer'] },
     defaultPreset: 0,

@@ -1,4 +1,36 @@
 Wonderlattice.defineText('weather', 'pt', {
+  invitations: {
+    twins: [
+      'Uma partida, dois diários de viagem',
+      'Aperte “Soltar de novo”. Imagine que cada asa é uma terra diferente. Siga os gêmeos até eles se separarem e escreva uma linha de cartão-postal em nome de cada um.',
+      'Os dois cartões-postais começam com “Você não vai acreditar, mas ____”.',
+    ],
+    palms: [
+      'Qual é o tamanho do seu abraço meteorológico?',
+      'Escolha “Uma multidão de vinte” e junte as palmas das mãos. Vá afastando as mãos conforme a multidão se espalha e termine na sua pose mais dramática.',
+      'No espaço entre minhas mãos caberia ____.',
+    ],
+    wings: [
+      'Crie uma dança para dois cotovelos',
+      'Aperte “Soltar de novo”. Cada vez que uma trajetória contornar uma asa, levante o cotovelo daquele lado. Guarde os últimos movimentos e invente um final.',
+      'Meu último passo conta ao público ____.',
+    ],
+    shadow: [
+      'Gire o tempo até aparecer um bicho.',
+      'Desmarque “Deixar girar” e arraste a borboleta até um ângulo esquisito. Trace no ar um contorno surpreendente e acrescente um detalhe imaginário.',
+      'Meu bicho do tempo nunca sai de casa sem ____.',
+    ],
+    date: [
+      'A última previsão confiável',
+      'Escolha “Seis casas decimais” e aperte “Soltar de novo”. Quando os caminhos se separarem, passe de um boletim do tempo para dois. Dê a um deles uma previsão totalmente improvável.',
+      'Amanhã há grandes chances de ____.',
+    ],
+    flutter: [
+      'Dois pedacinhos de papel saem juntos de casa.',
+      'Solte dois pedacinhos de papel parecidos, lado a lado, da altura do ombro. Compare onde eles caem e desenhe no ar o rastro de cada um.',
+      'Um pedacinho dançou como uma pena, enquanto o outro se mexia como ____.',
+    ],
+  },
   eyebrow: 'CAOS · PREVISÃO',
   name: 'Gêmeos do tempo',
   tagline: 'Dois climas começam quase idênticos. Algumas semanas depois, não têm nada em comum.',

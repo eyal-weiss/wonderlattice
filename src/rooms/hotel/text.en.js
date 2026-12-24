@@ -1,5 +1,37 @@
 /* The hotel that is always full · visitor-facing words (English). */
 Wonderlattice.defineText('hotel', 'en', {
+  invitations: {
+    bell: [
+      'One ding means grab your slippers.',
+      'Choose One more guest and tap +1. Invent a moving-next-door signal with a softly spoken ding or a silent finger wiggle.',
+      'At this hotel, two dings mean ____.',
+    ],
+    suites: [
+      'Four empty rooms. What goes inside?',
+      'Choose One more guest and tap +5. After the newcomer enters room 1, furnish empty rooms 2 through 5 with quick air doodles.',
+      'The room nobody expects is completely filled with ____.',
+    ],
+    trail: [
+      'Take your palm on a zigzag hotel tour.',
+      'Choose Endless coaches and tap Zigzag. Trace a back-and-forth check-in route across your palm, adding a tiny finger flourish at each turn.',
+      'Around the next corner, my hotel tour reveals ____.',
+    ],
+    contrary: [
+      'A secret knock for the missing passenger',
+      'Choose “The coin-flip coach.” Tap flips on the diagonal. Turn the new passenger’s first five flips into a knock, using one finger for heads and two for tails.',
+      'My pattern would make an excellent secret knock for ____.',
+    ],
+    wide: [
+      'A corridor that skips a beat',
+      'Choose “One more guest” and tap ×2. Follow the old guests to even doors. Invent a pattern of signs for the odd doors beyond room 1.',
+      'Every other door in my hotel now says “____.”',
+    ],
+    shoes: [
+      'Everyone scoot. Yes, even the left shoe.',
+      'Line up several shoes or spoons. Starting at the far end, move each along one space to free the first spot. Imagine an endless line.',
+      'The unexpected newcomer in the first spot is ____.',
+    ],
+  },
   concept: 'Hilbert’s hotel',
   playQuestion: 'Can a full hotel take infinitely many new guests?',
   eyebrow: 'INFINITY',

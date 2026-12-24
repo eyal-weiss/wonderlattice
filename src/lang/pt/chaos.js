@@ -1,5 +1,37 @@
 /* Saltos ao acaso, triângulo perfeito · palavras para o visitante (pt). */
 Wonderlattice.defineText('chaos', 'pt', {
+  invitations: {
+    window: [
+      'O que há além de um buraco feito ao acaso?',
+      'Escolha “Três cantos” e veja o desenho aparecer. Emoldure um triângulo vazio com os dedos e imagine que ele é uma janela para outro lugar.',
+      'Do lado de fora da minha janelinha triangular há ____.',
+    ],
+    lace: [
+      'Uma cidade no horizonte, construída aos saltos',
+      'Escolha “Três cantos”. Deslize “Até onde vai cada salto” até as falhas lembrarem prédios. Trace a silhueta de uma cidade e acenda uma luzinha numa janela.',
+      'Atrás da única janela acesa, ____.',
+    ],
+    fronds: [
+      'Uma samambaia com samambainhas dentro.',
+      'Marque “Fazer crescer a samambaia de Barnsley”. Ache uma folhinha parecida com a planta inteira e enrole o braço imitando a forma dela.',
+      'Meu braço se desenrolaria assim toda vez que sentisse ____.',
+    ],
+    guess: [
+      'Deixe um ponto compor a melodia',
+      'Escolha “Três cantos”. Dê uma sílaba a cada canto. Aperte “Um salto” cinco vezes. Junte numa palavra nova as sílabas dos cantos em direção aos quais o ponto salta.',
+      'Na minha língua, essa palavra significa ____.',
+    ],
+    sail: [
+      'Estique uns pontos até formar uma vela esquisitíssima.',
+      'Escolha “Três cantos”. Arraste um canto pela imagem. Veja o padrão mudar de forma. Continue esticando até seu barco imaginário ter a vela de que precisa.',
+      'Minha vela pontilhada está me levando rumo a ____.',
+    ],
+    pencil: [
+      'Pule com o lápis até meio caminho de algum lugar.',
+      'Desenhe três pontos para serem os cantos. Comece em qualquer lugar, escolha um canto e marque o meio do caminho. Repita a partir de cada nova marca. Ligue algumas marcas numa minúscula constelação.',
+      'Minha constelação ajuda quem viaja a encontrar ____.',
+    ],
+  },
   eyebrow: 'O JOGO DO CAOS',
   name: 'Saltos ao acaso, triângulo perfeito',
   tagline:

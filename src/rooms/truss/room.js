@@ -882,6 +882,16 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'arch' },
 
+    awayIdeas: ['spot'],
+    invitationStart: (s) =>
+      [
+        t.sceneNames[M.nameOf(s.panels, s.bars) || 'own'],
+        t.panels + ' ' + s.panels,
+        t.readout.have(M.barsOf(s.panels, s.bars).length, 4 * s.panels + 1),
+        s.forces && t.forces,
+      ]
+        .filter(Boolean)
+        .join('\n'),
     defaults: { panels: 4, bars: SQUARES, auto: true, forces: true },
     ranges: { panels: [M.MIN_PANELS, M.MAX_PANELS, 'integer'], bars: [0, 2 ** 31 - 1, 'integer'] },
     defaultPreset: 0,

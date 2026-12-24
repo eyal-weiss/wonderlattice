@@ -1,4 +1,36 @@
 Wonderlattice.defineText('weather', 'es', {
+  invitations: {
+    twins: [
+      'Una salida, dos diarios de viaje',
+      'Pulsa «Soltar de nuevo». Imagina que cada ala es un país distinto. Sigue a los gemelos hasta que se separen y escribe una frase de postal desde cada uno.',
+      'Las dos postales empiezan con «No te vas a creer ____».',
+    ],
+    palms: [
+      '¿Cuánto puede abarcar tu abrazo al tiempo?',
+      'Elige «Una multitud de veinte» y junta las palmas. Sepáralas a medida que la multitud se dispersa y termina con tu pose más dramática.',
+      'En el espacio entre mis manos cabría ____.',
+    ],
+    wings: [
+      'Escribe una danza para dos codos',
+      'Pulsa «Soltar de nuevo». Cada vez que una trayectoria dé una vuelta a un ala, levanta el codo de ese lado. Quédate con los últimos movimientos e inventa un final.',
+      'Mi último movimiento le dice al público ____.',
+    ],
+    shadow: [
+      'Gira el tiempo hasta que aparezca una criatura.',
+      'Desactiva «Dejar que gire» y arrastra la mariposa hasta un ángulo raro. Traza en el aire una silueta sorprendente y añádele un rasgo imaginario.',
+      'Mi criatura del tiempo nunca sale de casa sin ____.',
+    ],
+    date: [
+      'El último pronóstico bueno',
+      'Elige «Seis decimales» y pulsa «Soltar de nuevo». Cuando las trayectorias se separen, pasa de un parte del tiempo a dos. Dale a uno de ellos un pronóstico disparatadamente improbable.',
+      'Mañana hay bastantes probabilidades de ____.',
+    ],
+    flutter: [
+      'Dos trocitos de papel se van juntos de casa.',
+      'Deja caer a la vez dos trocitos de papel parecidos, uno al lado del otro, desde la altura del hombro. Compara dónde aterrizan y dibuja en el aire el rastro de cada uno.',
+      'Un trocito bailó como una pluma, mientras el otro se movió como ____.',
+    ],
+  },
   eyebrow: 'CAOS · PREDICCIÓN',
   name: 'Gemelos del tiempo',
   tagline: 'Dos tiempos empiezan casi idénticos. Unas semanas después no tienen nada en común.',

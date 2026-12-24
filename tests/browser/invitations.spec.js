@@ -31,6 +31,12 @@ const examples = {
   handshakes: 'relay',
   julia: 'coast',
   voltage: 'festival',
+  floor: 'rug',
+  shower: 'echo',
+  truss: 'parade',
+  weather: 'twins',
+  chaos: 'window',
+  hotel: 'bell',
 };
 const rooms = Object.keys(examples);
 
@@ -275,4 +281,17 @@ test('moving the Julia seed updates the prompt settings and preserves an edit', 
   await page.locator('#c-cy').press('ArrowUp');
   await expect(preview).toContainText('0.746');
   await expect(draft).toHaveValue('two editions');
+});
+
+test('changing the floor tool refreshes the prompt without replacing an edit', async ({ page }) => {
+  await page.goto('/?lang=en#room=floor&idea=rug');
+  await page.locator('#invite-explore').click();
+  await page.locator('#invite-ai').click();
+  const preview = page.locator('#invite-settings');
+  await expect(preview).toContainText('Lay dominoes');
+  const draft = page.locator('#invite-prompt');
+  await draft.fill('a secret view');
+  await page.locator('#scene-controls [data-mode="1"]').click();
+  await expect(preview).toContainText('Remove squares');
+  await expect(draft).toHaveValue('a secret view');
 });
