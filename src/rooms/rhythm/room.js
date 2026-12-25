@@ -650,7 +650,8 @@
       stage.slider(nk, t.steps, 2, MAX_STEPS, 1, s[nk]) +
       stage.slider(kk, t.beats, 0, s[nk], 1, s[kk]) +
       stage.slider(rk, t.start, 0, s[nk] - 1, 1, s[rk], '', t.startHint) +
-      stage.slider('speed', t.speed, 1, 6, 0.1, s.speed, t.seconds)
+      stage.slider('speed', t.speed, 1, 6, 0.1, s.speed, t.seconds) +
+      '<a class="button wide" id="rhythm-weave" target="_blank" rel="noopener" hidden></a>'
     );
   }
 
@@ -670,6 +671,12 @@
         $('scene-controls').querySelector(`[data-edit="${editing}"]`)?.focus();
       }),
     );
+    const weave = panel.querySelector('#rhythm-weave');
+    weave.textContent = t.weave;
+    weave.addEventListener('click', stopSound);
+    weave.addEventListener('auxclick', (event) => {
+      if (event.button === 1) stopSound();
+    });
     // Say what a slider made, once it is let go.
     panel.querySelectorAll('[data-key]').forEach((input) => input.addEventListener('change', () => settle(s)));
   }
@@ -742,6 +749,25 @@
     $('scene-name').textContent = name ? t.scene(name.name, name.from) : t.unnamed;
     $('scene-status').textContent = t.status(A.k, A.n);
     $('scene-action').textContent = sounding ? t.soundOn : t.soundOff;
+
+    // Only a four-step ring fits the loom exactly. Follow the selected ring as its sliders move.
+    const link = $('rhythm-weave');
+    const [steps, beats, start] = KEYS[Math.min(editing, s.rings - 1)];
+    link.hidden = s[steps] !== 4;
+    if (link.hidden) {
+      link.removeAttribute('href');
+      return;
+    }
+    const params = new URLSearchParams({
+      room: 'loom',
+      tieup: R.loomTieup(s[beats], s[start]),
+      threading: 0,
+      treadling: 0,
+      warpColours: 0,
+      weftColours: 4,
+      palette: 0,
+    });
+    link.href = W.isWeb() ? W.shareLink(params) : `?lang=${W.lang}#${params}`;
   }
 
   /** The explanation's worked example uses the outer ring's own numbers. */
@@ -864,9 +890,10 @@
 
     enter(s, stage) {
       const before = JSON.stringify(s);
-      tidy(s);
-      if (JSON.stringify(s) !== before) stage.refresh();
+      const previousRing = editing;
       editing = 0;
+      tidy(s);
+      if (previousRing !== 0 || JSON.stringify(s) !== before) stage.refresh();
       phase = 0;
       if (reduced || !stage.playing) aim(s, true);
       else bunch(s);

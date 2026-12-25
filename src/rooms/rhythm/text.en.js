@@ -1,5 +1,6 @@
 /* Rhythms from Euclid · visitor-facing words (English). */
 Wonderlattice.defineText('rhythm', 'en', {
+  weave: 'Weave this ring in a new tab',
   invitationContext:
     'The experiment spaces a chosen number of beats as evenly as possible around a repeating circle of steps.',
   invitations: {
@@ -25,7 +26,7 @@ Wonderlattice.defineText('rhythm', 'en', {
     ],
     fabric: [
       'Weave a beat into a scarf.',
-      'Make a rhythm with four steps. Draw four squares and shade the beats. Repeat the row below, shifting it one square sideways and wrapping the end around. When will you reverse direction?',
+      'Make a four-step rhythm with one or three beats. Weave it with the link, then change “Pedal order” to “Point” and watch the pattern turn back. Or draw shifting rows on paper.',
       'The pattern turns back when ____.',
     ],
     echo: [
