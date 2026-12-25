@@ -1,6 +1,6 @@
 # Project state
 
-Wonderlattice has 51 rooms in seven themes, in six languages (English, Hebrew, Spanish, Brazilian Portuguese, French
+Wonderlattice has 53 rooms in seven themes, in six languages (English, Hebrew, Spanish, Brazilian Portuguese, French
 and Arabic). Visitors can keep moments in My trail, share any
 room with its settings, show a room on a big screen or send it to phones with a QR code, make the text larger or raise
 the contrast, and send a message from the end of any explanation. It runs in the browser with no accounts or
@@ -39,6 +39,13 @@ This file is a changelog of the site, newest first. How the code fits together i
   the prisoner's dilemma, the butterfly effect, Diffie–Hellman key exchange, six degrees of separation, the
   Sierpiński triangle, the secretary problem, the base rate fallacy, the Gale–Shapley algorithm, the catenary and
   the Shepard tone. That makes fifteen.
+
+## 2026-12-18
+
+- **The straight road that looks bent** joins the map in all six languages. Two planes race from New York to Tokyo
+  at the same speed, and the one whose route looks bent on the map lands first.
+- **Everyone gets the biggest slice** joins the map in all six languages. Cut one cake for three people with
+  different tastes so that each of them gets more than half, by their own taste.
 
 ## 2026-12-14
 
