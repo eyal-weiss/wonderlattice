@@ -1,5 +1,39 @@
 /* La regla de canto · palabras para el visitante (es). */
 Wonderlattice.defineText('beam', 'es', {
+  invitationContext:
+    'Pinta la sección de una viga de acero y mira cómo se comba bajo un peso. El acero unido que se coloca más lejos por encima y por debajo del centro forma una viga mucho más rígida.',
+  invitations: {
+    creature: [
+      'Dales a los cuadrados de acero una silueta maravillosamente rara.',
+      'Presiona «Borrar». Crea una criatura con hasta 24 cuadrados de acero que se toquen lado con lado. Intenta reducir la comba sin perder su rasgo más reconocible.',
+      'Conservo ____ de mi figura, aunque aumente un poco la comba.',
+    ],
+    magic: [
+      'Un cuarto de vuelta. Un truco de magia espectacular.',
+      'Elige «Una plancha plana» e inventa un gesto de mago. Remátalo presionando «Girar 90°» y revela la nueva comba con una reverencia teatral.',
+      'Antes del giro, anunciaré la palabra mágica «____».',
+    ],
+    nibble: [
+      'Mordisquea una viga en I y conviértela en algo nuevo.',
+      'Elige «Una viga en I» y toca para quitar cuadrados uno por uno. Observa la comba tras cada mordisco imaginario y usa «Deshacer» cuando un mordisco se pase de la raya.',
+      'La forma que me sobra sería el bocadillo perfecto para ____.',
+    ],
+    reunion: [
+      'Parte la viga y organiza el reencuentro.',
+      'Elige «Una viga en I» y toca un cuadrado de la parte delgada del centro para quitarlo. Observa cómo cambia la comba. Pinta una nueva conexión entre las mitades.',
+      'Volveré a unir las dos piezas con ____.',
+    ],
+    lucky: [
+      'Afina una viga según tu número de la suerte.',
+      'Elige un número del 2 al 30. Presiona «Borrar» y luego pinta y ajusta cuadrados conectados hasta que la comba en milímetros quede tan cerca de tu número como quieras.',
+      'Mi meta de la suerte son ____ milímetros de gloriosa comba.',
+    ],
+    fold: [
+      'Dobla una tira plana para hacer un puente.',
+      'Apoya una tira de papel sobre dos libros. Dobla otra igual a lo largo, con la forma que quieras, y cubre el mismo hueco. Intenta que un pasajero de papel cruce por las dos.',
+      'Mi puente de papel espera que lo cruce ____ en miniatura.',
+    ],
+  },
   eyebrow: 'VIGAS',
   name: 'La regla de canto',
   tagline:

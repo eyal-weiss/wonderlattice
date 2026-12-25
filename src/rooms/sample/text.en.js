@@ -1,5 +1,39 @@
 /* Words · A spoonful of a city (English). Every visitor-facing string for the sampling room. */
 Wonderlattice.defineText('sample', 'en', {
+  invitationContext:
+    'Poll a toy city choosing orange or blue. Compare random, neighborhood-only, and volunteer surveys, then reveal the whole population to see why more replies can still mislead.',
+  invitations: {
+    headline: [
+      'Let one neighborhood write the city’s headlines.',
+      'Tap any neighborhood, press “Ask once,” and turn the result into a huge headline. Then choose “At random,” ask again, and publish your second edition.',
+      'My second-edition headline reads “City Discovers ____.”',
+    ],
+    dots: [
+      'Grow a creature from tiny polls.',
+      'Choose “At random” under “How to ask,” then press “Ask 50 times.” Imagine a creature shaped by the dot cloud and add its missing features in the air.',
+      'My dot creature has a magnificent ____.',
+    ],
+    decree: [
+      'A tiny poll. A wildly confident king.',
+      'Choose “At random”, set the survey size to its smallest value and press “Ask once”. Orange wins? Decree something loud. Blue? Something quiet. Ask again.',
+      'My loudest decree calls for ____.',
+    ],
+    banner: [
+      'Make a parade for the unheard residents.',
+      'Choose “Volunteers,” press “Ask 50 times,” then turn on “Show what the whole city prefers.” Design an imaginary banner inviting quieter residents into the conversation.',
+      'My banner for quieter residents says ____.',
+    ],
+    legend: [
+      'Found a city with a curious tradition.',
+      'Press “A new city,” tap a neighborhood, then press “Ask once.” Let its orange or blue lean inspire a local legend about an imaginary tradition.',
+      'My neighborhood paints its doors because of the legendary ____.',
+    ],
+    bowl: [
+      'Hold an election inside a soup bowl.',
+      'Mix marked and plain paper scraps in a bowl. Draw a small handful without peeking. Look, guess the mixture, return the scraps and try again before counting everything.',
+      'My paper citizens are voting about ____.',
+    ],
+  },
   eyebrow: 'SAMPLING',
   name: 'A spoonful of a city',
   tagline: 'A huge poll can be sure and wrong. A small random one is roughly right.',

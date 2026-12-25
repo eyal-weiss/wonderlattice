@@ -1,5 +1,39 @@
 /* The punishment illusion · visitor-facing words (English). */
 Wonderlattice.defineText('regress', 'en', {
+  invitationContext:
+    'Praise or scold a dart thrower and tally the next throw. Scolding can seem powerful because unusually bad throws tend to be followed by better ones anyway.',
+  invitations: {
+    nonsense: [
+      'Coach a champion using only imaginary vegetable wisdom.',
+      'Choose “You coach”. Before tapping “Praise” or “Scold”, announce your own ridiculous translation, then watch the next dart and keep coaching as this peculiar mentor.',
+      'My legendary coaching advice is to ____.',
+    ],
+    superstition: [
+      'Invent a lucky ritual that seems suspiciously brilliant.',
+      'Choose “You coach”. After a disappointing throw, make a silly gesture and tap “Scold”. Otherwise tap “Say nothing”. Watch what follows, then press “Show the wiring”.',
+      'My completely unproven lucky move is ____.',
+    ],
+    backwards: [
+      'Give the worst throws a standing ovation.',
+      'Choose “You coach”. Tap “Praise” after low scores, “Scold” after high ones and “Say nothing” in between. Use the tallies to illustrate an upside-down coaching manual.',
+      'The first rule in my upside-down manual is ____.',
+    ],
+    silent: [
+      'The quiet coach has a marvelous secret.',
+      'Choose “You coach” and tap “Say nothing” after each dart. Watch what follows a low score. Sketch the expression of a coach taking credit for doing nothing.',
+      'My silent coach takes credit by ____.',
+    ],
+    nudge: [
+      'Now the kind words actually have a little power.',
+      'Choose “Praise really helps” and press “Show the wiring”. Sketch a tiny machine that adds the extra lift. Give it a switch and decide when to flip it.',
+      'My encouragement machine runs on ____.',
+    ],
+    sockshot: [
+      'Stage the world’s most dramatic sock championship.',
+      'Toss balled socks toward a basket. After a wild miss, invent a ceremonial coaching gesture, toss again, and draw both landing spots before deciding what legend to tell.',
+      'My sock-throwing legend begins when ____.',
+    ],
+  },
   eyebrow: 'STATISTICS',
   name: 'The punishment illusion',
   tagline: 'Scold a bad throw and the next one is better, nine times in ten. The scolding did nothing.',

@@ -1,4 +1,38 @@
 Wonderlattice.defineText('parrondo', 'es', {
+  invitationContext:
+    'Juega a dos juegos de monedas de mentira que van perdiendo con el tiempo, luego combínalos y mira cómo suben las ganancias promedio de una multitud. Algunos patrones ganan y otros siguen perdiendo.',
+  invitations: {
+    spell: [
+      'Conjura una remontada usando solo dos letras.',
+      'Elige «A A B B». Pulsa «Deshacer» tres veces. Usa «Añadir A» y «Añadir B» para terminar un hechizo. Traza el camino promedio como un movimiento de varita.',
+      'Mi varita cambia de dirección cada vez que ____.',
+    ],
+    rhythm: [
+      'Convierte un patrón de monedas en un bailecito.',
+      'Elige «A A B B». Haz un gesto para cada letra y repite la secuencia. Añade una letra y mira cómo cambian el movimiento y las ganancias.',
+      'Mi paso de la B se parece a ____.',
+    ],
+    underdogs: [
+      'Dos equipos que se hunden forman una alianza sorprendente.',
+      'Elige «Los tres a la vez» y pulsa «Jugadores nuevos». Ponle nombre de equipo a cada línea y narra la carrera mientras A, B y su mezcla se separan.',
+      'El grito de victoria del equipo mixto es ____.',
+    ],
+    buckets: [
+      'Tres cubos esconden el giro de la trama.',
+      'Elige «Solo B» y comprueba que se vean los cubos. Dibuja tres habitaciones de hotel con tamaños como los de las barras. Elige «Mezcla al azar» y vuelve a dibujar el plano.',
+      'Cuando las habitaciones cambian de tamaño, el hotel saca ____ al pasillo.',
+    ],
+    trap: [
+      'Diseña un patrón prometedor con un fallo escurridizo.',
+      'Elige «A A B B». Pulsa «Deshacer» tres veces y luego «Añadir B». Mira qué pasa a la larga. Añade letras para ayudar a un personaje a escapar de este bucle perdedor.',
+      'Mi héroe escapa del bucle perdedor ____.',
+    ],
+    ladder: [
+      'Cada tercer peldaño tiene una suerte distinta.',
+      'Dibuja una escalera, sombrea un peldaño de cada tres y mueve un botón lanzando monedas. Inventa reglas distintas para subir o resbalar en los peldaños lisos y en los sombreados, y luego prueba tu juego.',
+      'En un peldaño sombreado, quien juegue debe ____.',
+    ],
+  },
   eyebrow: 'AZAR',
   name: 'Dos juegos perdedores que ganan',
   tagline: 'Cada juego de monedas te va quitando dinero poco a poco. Mézclalos, y el dinero sube.',

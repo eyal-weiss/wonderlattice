@@ -346,6 +346,14 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'sample' },
 
+    awayIdeas: ['tournament'],
+    invitationStart: (s) =>
+      [
+        t.players.a + ' · ' + t.closeLabel + ' ' + s.aClose,
+        t.players.a + ' · ' + t.farLabel + ' ' + s.aFar,
+        t.players.b + ' · ' + t.closeLabel + ' ' + s.bClose,
+        t.players.b + ' · ' + t.farLabel + ' ' + s.bFar,
+      ].join('\n'),
     defaults: { aClose: 10, aFar: 900, bClose: 900, bFar: 10 },
     previewSettings: { aClose: 10, aFar: 900, bClose: 900, bFar: 10 },
     ranges: {

@@ -521,6 +521,17 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'flock' },
 
+    awayIdeas: ['coins'],
+    invitationStart: (s) =>
+      [
+        edited ? t.mixed : t.sceneNames[s.start],
+        t.temptation + ' ' + s.b.toLocaleString(W.numberLocale),
+        s.together ? t.together : t.sceneNames[2],
+        t.speed + ' ' + t.perSecond(RATES[s.speed - 1]),
+        s.fresh && t.fresh,
+      ]
+        .filter(Boolean)
+        .join('\n'),
     defaults,
     ranges: { b: [1, 2.5], start: [0, 1, 'integer'], speed: [1, RATES.length, 'integer'] },
     defaultPreset: 0,
@@ -619,6 +630,7 @@
     },
     reset(s, stage) {
       fresh(s);
+      W.invitations.refresh('cheaters');
       stage.draw();
     },
     onPreset(s, stage) {

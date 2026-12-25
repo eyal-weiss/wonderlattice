@@ -1,5 +1,39 @@
 /* Agulhas que conhecem π · palavras para o visitante (pt). */
 Wonderlattice.defineText('needles', 'pt', {
+  invitationContext:
+    'Agulhas e formas tortas chovem sobre um assoalho cheio de linhas. Contar os cruzamentos com as linhas estima π e revela uma ligação surpreendente entre quedas ao acaso e círculos.',
+  invitations: {
+    ring: [
+      'Dois cruzamentos, um minibalé',
+      'Escolha “Agulhas nas tábuas” e depois “Anel”. Encontre os dois cruzamentos em um anel. Deslize um anel imaginário pela palma da mão, com as pontas de dois dedos seguindo esses cruzamentos.',
+      'Quando os cruzamentos se aproximam, meus dedos ____.',
+    ],
+    noodle: [
+      'O jantar caiu pelo chão todo.',
+      'Escolha “Entorte-as” e mude o comprimento. Pause se o macarrão ainda estiver caindo. Pegue um fio que cruze uma linha e invente por que ele precisa passar para o outro lado.',
+      'Do outro lado, meu macarrão espera encontrar ____.',
+    ],
+    stars: [
+      'Ache uma constelação no assoalho.',
+      'Escolha “Agulhas nas tábuas”. Pause se as agulhas ainda estiverem caindo. Ligue algumas peças brilhantes com fios imaginários até surgir uma criatura.',
+      'Minha constelação do assoalho é um ____ de cotovelos bem pontudos.',
+    ],
+    race: [
+      'Narre a corrida entre seu palpite e π.',
+      'Escolha “Agulhas nas tábuas”. Aponte acima ou abaixo de π e pressione “Jogar de novo”. Siga o traçado da estimativa e narre a virada mais maluca como um locutor esportivo.',
+      'Na curva mais fechada, vou gritar ____.',
+    ],
+    suspect: [
+      'Uma resposta suspeitamente perfeita entra em cena.',
+      'Escolha “Um cientista sortudo”. Ache um ponto perto de π. Escreva a manchete que um cientista poderia publicar se ninguém visse os outros pontos.',
+      'Em letras miudinhas logo abaixo, vou admitir ____.',
+    ],
+    strips: [
+      'Transforme uma mesa num jogo de cruzamentos.',
+      'Desenhe linhas bem espaçadas num papel e solte com cuidado tirinhas curtas de papel. Marque pontos pelos cruzamentos do seu jeito e invente um poder surpreendente para qualquer tirinha que escape de todas as linhas.',
+      'Uma tirinha que para entre as linhas ganha meu poder de ____.',
+    ],
+  },
   eyebrow: 'PROBABILIDADE GEOMÉTRICA',
   name: 'Agulhas que conhecem π',
   tagline: 'Jogue agulhas num assoalho de tábuas e conte quantas caem atravessando uma linha. Dali sai π.',

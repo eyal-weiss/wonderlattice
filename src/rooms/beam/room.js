@@ -888,6 +888,8 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'truss' },
 
+    awayIdeas: ['fold'],
+    invitationStart: () => [sceneName(), t.picture.squares(info.count, M.BUDGET), status()].join('\n'),
     defaults: { ...M.toSettings(M.SHAPES.plank), auto: true },
     ranges: Object.fromEntries(M.KEYS.map((k) => [k, [0, 2 ** N - 1, 'integer']])),
     defaultPreset: 0,

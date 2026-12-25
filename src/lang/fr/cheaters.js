@@ -1,5 +1,39 @@
 /* Kaléidoscope de tricheurs · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('cheaters', 'fr', {
+  invitationContext:
+    'Sur une grille, chaque joueur coopère ou triche, puis copie le meilleur autour de lui. Changez des cases et regardez cette règle toute simple tisser des motifs complexes et mouvants où la coopération peut survivre.',
+  invitations: {
+    monogram: [
+      'Glissez votre initiale dans le tapis.',
+      'Choisissez « Un tricheur » et mettez en pause si la grille bouge. Touchez des cases pour dessiner votre initiale. Appuyez sur « Génération suivante » jusqu’à trouver un blason que vous aimeriez porter.',
+      'Mon blason appartient à la maison ____.',
+    ],
+    mirror: [
+      'Une touche, et le miroir se brise.',
+      'Choisissez « Un tricheur », laissez grandir le motif en miroir, puis touchez une case loin du centre. Suivez la perturbation et choisissez une nouvelle forme pour votre drapeau.',
+      'Mon drapeau célèbre le mystérieux ____.',
+    ],
+    weather: [
+      'Avis de tempête dans un coin',
+      'Appuyez sur « Ajouter un tricheur au hasard ». Mettez en pause si la grille bouge. Observez un coin en appuyant quelques fois sur « Génération suivante ». Présentez un bulletin météo spectaculaire.',
+      'Ce soir, sur mon coin, attendez-vous à ____.',
+    ],
+    mood: [
+      'La tentation devient baromètre d’humeur.',
+      'Déplacez le curseur « Tentation », appuyez sur « Ajouter un tricheur au hasard » et observez la grille. Essayez un autre réglage, puis gardez le motif qui ressemble le plus à votre humeur.',
+      'Aujourd’hui, mon humeur ressemble à un tapis fait de ____.',
+    ],
+    refuge: [
+      'Un rempart peut-il tenir une génération ?',
+      'Choisissez « Une foule mélangée ». Mettez en pause au besoin. Touchez des cases une à une pour bâtir un mur autour d’un tricheur. Appuyez sur « Génération suivante » et réaménagez ce qui a survécu.',
+      'Mon mur a une porte qui s’ouvre chaque fois que ____.',
+    ],
+    coins: [
+      'Menez une mini-révolution avec des pièces.',
+      'Disposez des pièces en carré, face pour coopérer et pile pour tricher. Inventez une règle pour copier les voisins, décidez d’abord tous les changements, puis retournez les pièces en même temps.',
+      'Dans mon village de pièces, tout le monde copie quiconque ____.',
+    ],
+  },
   eyebrow: 'COOPÉRATION',
   name: 'Kaléidoscope de tricheurs',
   tagline:

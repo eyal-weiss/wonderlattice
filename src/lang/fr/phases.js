@@ -1,5 +1,39 @@
 /* Trois fils, aucun retour · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('phases', 'fr', {
+  invitationContext:
+    'Trois courants alternatifs, décalés d’un tiers de cycle, s’annulent quand ils sont égaux. Changez les charges des rues pour réveiller le fil de retour commun ou regardez des bobines immobiles créer un champ magnétique tournant.',
+  invitations: {
+    balance: [
+      'Qu’est-ce qui illuminerait trois rues ?',
+      'Choisissez « Bouilloires dans une rue ». Augmentez les courants des fils 2 et 3 jusqu’à ce que le retour indique 0 A. Inventez une raison pour laquelle les trois rues ont besoin d’autant de puissance.',
+      'Ce soir, chaque maison alimente ____.',
+    ],
+    compass: [
+      'Dansez la rotation et sa volte-face surprise.',
+      'Choisissez « Un champ qui tourne », suivez de la main l’aiguille de la boussole, puis appuyez sur « Inverser les fils 2 et 3 ». Faites des deux mouvements une petite danse.',
+      'Ma danse à l’envers s’appelle ____.',
+    ],
+    nightlife: [
+      'La fête derrière les fenêtres',
+      'Choisissez « Équilibré », puis « Puissance ». Changez le courant d’une rue. Imaginez une fête dans une de ses maisons et mimez l’arrivée qui a changé les lumières.',
+      'Les lumières ont changé quand quelqu’un a apporté ____.',
+    ],
+    hands: [
+      'Devenez une créature faite de trois ondes.',
+      'Choisissez « Équilibré » et sélectionnez « Courants » sous « Afficher ». Suivez une onde avec chaque main, puis ajoutez un mouvement de tête pour la troisième.',
+      'Ma créature à trois ondes bouge comme ____.',
+    ],
+    hills: [
+      'Dressez des collines autour d’une ville rêvée.',
+      'Choisissez « Courants ». Tirez les pointes des flèches ou déplacez les curseurs pour donner à chaque fil un courant différent. Dessinez la somme, l’onde blanche, comme horizon de votre ville.',
+      'Au-delà des collines ondulées de ma ville se trouve ____.',
+    ],
+    triangle: [
+      'Trois flèches referment une porte secrète.',
+      'Depuis un même point, dessinez trois flèches égales vers midi, quatre heures et huit heures. Redessinez-les bout à bout en gardant leurs directions, puis décorez le triangle.',
+      'Ma porte triangulaire s’ouvre sur ____.',
+    ],
+  },
   eyebrow: 'COURANT TRIPHASÉ',
   name: 'Trois fils, aucun retour',
   tagline: 'Trois courants se poursuivent autour d’un cercle, et à chaque instant leur somme est nulle.',

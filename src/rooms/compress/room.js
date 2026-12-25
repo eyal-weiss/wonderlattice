@@ -295,6 +295,13 @@
     connection: { html: t.connection.html, go: 'storm', label: t.connection.label },
 
     // picture: which built-in picture; mode: 0 keep the strongest, 1 the weakest; keep: percent of the numbers.
+    awayIdeas: ['eight'],
+    invitationStart: (s) =>
+      [
+        edited ? t.yourPicture : t.pictures[PICTURE_ORDER[s.picture]],
+        t.modeLabel + ' ' + t.modes[s.mode],
+        t.keepLabel + ' ' + s.keep + '%',
+      ].join('\n'),
     defaults,
     ranges: {
       picture: [0, PICTURE_ORDER.length - 1, 'integer'],

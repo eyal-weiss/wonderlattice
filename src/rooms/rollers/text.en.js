@@ -1,5 +1,39 @@
 /* Rollers that aren't round · visitor-facing words (English). */
 Wonderlattice.defineText('rollers', 'en', {
+  invitationContext:
+    'Some noncircular shapes are equally wide in every direction. Roll them under a perfectly level plank, watch matching wheels bob, or turn a triangle inside a square.',
+  invitations: {
+    vehicle: [
+      'Invent a wheel that looks completely wrong.',
+      'Press “New lopsided shape” until one catches your eye. Choose “Rollers” under “What to try,” drag sideways, and unveil your latest vehicle design.',
+      'My improbable vehicle delivers ____.',
+    ],
+    passengers: [
+      'Conduct a bumpy ride with one finger.',
+      'Choose “Triangle rollers” and drag the plank sideways. Tap the rhythm of the cart’s wavy line on your knee. Give the crate a very different ride.',
+      'On the bumpy cart I would never carry ____.',
+    ],
+    window: [
+      'Carve a window into an imaginary house.',
+      'Choose “Drill a square hole”. Adjust “Rounded corners” and let the drill turn or drag it sideways. Trace the window you would cut for an imaginary house.',
+      'Through my almost-square window, I see ____.',
+    ],
+    tie: [
+      'Commentate a race that ends in a tie.',
+      'Choose “One turn each”. Look at the four shapes at the finish. Rewind with the left arrow or imagine the replay. Give each racer a different excuse for tying.',
+      'The triangle blames the tie on ____.',
+    ],
+    scaffold: [
+      'Uncover a wheel’s secret scaffolding.',
+      'Choose “Rollers”, then “Lopsided”. Slide “Lines it’s drawn from”. Draw that many intersecting lines on paper and turn the crossings into a map.',
+      'My wheel diagram leads to a hidden ____.',
+    ],
+    barge: [
+      'Launch a royal barge across the table.',
+      'Place several matching round markers beneath a thin book and gently push it along the table. Keep moving rear markers to the front for a longer voyage.',
+      'My royal barge carries one very precious ____.',
+    ],
+  },
   eyebrow: 'CONSTANT WIDTH',
   name: 'Rollers that aren’t round',
   tagline:

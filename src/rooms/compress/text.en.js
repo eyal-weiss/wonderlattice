@@ -1,5 +1,39 @@
 /* How much picture can you throw away? · visitor-facing words (English). */
 Wonderlattice.defineText('compress', 'en', {
+  invitationContext:
+    'Draw or pick a picture, then rebuild it from only some of its numbers. Keeping the strongest few can preserve it surprisingly well, while discarding them can ruin it.',
+  invitations: {
+    ghost: [
+      'Draw a friendly ghost, then make it mysterious.',
+      'Choose “Sunset” and “The strongest”. Draw a ghost on the picture by dragging or using the arrows and Enter. Slide “How many numbers to keep” until it almost vanishes.',
+      'My ghost appears only when ____.',
+    ],
+    opposite: [
+      'Meet the picture hiding in the leftovers.',
+      'Choose “Face” and “The weakest”. Adjust how many numbers stay. Sketch whatever the leftovers suggest and add a creature or landscape of your own.',
+      'In the leftovers, I discovered ____.',
+    ],
+    disguise: [
+      'Give your secret mascot a blurry disguise.',
+      'Pick “Rings”, draw a mascot over them, and choose “The strongest”. Lower the number kept until the disguise feels right, then invent the character’s alibi.',
+      'My mascot insists they were busy ____.',
+    ],
+    weave: [
+      'Turn a checkerboard into impossible fabric.',
+      'Choose “Checks”. Draw a few bold marks. Compare “The strongest” with “The weakest” at 10%. Pick a surviving pattern and sketch an outfit made from it.',
+      'I would wear this fabric to ____.',
+    ],
+    ripples: [
+      'Which ripple deserves to be a sea monster?',
+      'Pick “Face”, draw waves over it, and watch “The building blocks” change. Choose one tile from that panel and enlarge it into a monster on paper.',
+      'My ripple monster feeds on ____.',
+    ],
+    eight: [
+      'Fit an entire teapot into eight straight lines.',
+      'Draw a household object using only eight straight lines. Move one line in a second sketch to change its personality. Leave both for someone to guess, even your future self.',
+      'The one line I would never remove is ____.',
+    ],
+  },
   eyebrow: 'COMPRESSION',
   name: 'How much picture can you throw away?',
   tagline: 'Throw away 90% of a picture’s numbers and you can barely tell. Throw away the wrong 10% and it’s ruined.',

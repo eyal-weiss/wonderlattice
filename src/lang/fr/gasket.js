@@ -1,5 +1,39 @@
 /* Des cercles à perte de vue · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('gasket', 'fr', {
+  invitationContext:
+    'Chaque trou reçoit le plus grand cercle qui y tient, à l’infini. Zoomez, touchez et redimensionnez les cercles de départ. Avec certains départs, chaque courbure, soit un divisé par le rayon, est un nombre entier.',
+  invitations: {
+    house: [
+      'Dénichez un petit logis parmi les cercles.',
+      'Choisissez « Tiers », zoomez dans un trou et touchez un petit cercle qui vous plaît. Prenez sa courbure comme numéro de maison et imaginez ce qui entoure la porte d’entrée.',
+      'Ma maison ronde a un jardin rempli de ____.',
+    ],
+    snout: [
+      'Une drôle de frimousse se cache là-dessous.',
+      'Appuyez sur « Plonger » et explorez jusqu’à ce que quelques cercles évoquent des yeux ou un museau. Recopiez cette vue sur du papier et ajoutez seulement trois traits de votre cru.',
+      'J’appellerais ma créature ronde ____.',
+    ],
+    recipe: [
+      'Poussez un cercle, inventez une recette impossible.',
+      'Choisissez « Moitiés », puis faites glisser un cercle de départ pour l’agrandir un peu. Touchez des cercles aux nouveaux nombres à virgule et choisissez-en un comme dosage absurdement précis d’un plat imaginaire.',
+      'Mon plat d’une précision impossible est parfumé avec ____.',
+    ],
+    royals: [
+      'Découvrez une famille royale de cercles.',
+      'Choisissez « Quarts » et touchez un petit cercle. Repérez les trois voisins en bleu et le cercle en pointillés. Inventez le scandale familial qui les unit.',
+      'Dans ma famille royale, le cercle en pointillés est en secret ____.',
+    ],
+    film: [
+      'Filmez un voyage dans un univers de poche.',
+      'Choisissez « Moitiés » et appuyez sur « Plonger ». Pincez, faites défiler ou utilisez + et − pour cadrer votre vue préférée. Racontez le premier plan d’un film.',
+      'Mon film commence au plus profond du pays de ____.',
+    ],
+    plates: [
+      'Garnissez une assiette d’un royaume de cercles.',
+      'Tracez le contour d’une grande assiette sur du papier, puis celui de deux petits couvercles à l’intérieur. Remplissez les trous de petits cercles à main levée et décorez-en un en capitale.',
+      'La capitale de mon royaume de cercles est célèbre pour ____.',
+    ],
+  },
   eyebrow: 'CERCLES TANGENTS',
   name: 'Des cercles à perte de vue',
   tagline:

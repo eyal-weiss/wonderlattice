@@ -1,4 +1,38 @@
 Wonderlattice.defineText('secret', 'pt', {
+  invitationContext:
+    'Dois amigos trocam em público misturas de tinta de faz de conta. Cada um acrescenta a própria cor à mistura que recebe. As mesmas três cores chegam às duas paletas em ordens diferentes.',
+  invitations: {
+    potion: [
+      'Prepare a cor oficial de um reino bem pequenino.',
+      'Escolha “Misturar tinta”, dê a cada amigo uma cor de tinta e toque em “Próximo passo” até o fim da troca. Dê um nome ao tom final e desenhe no papel a bandeira real.',
+      'Meu reino agita essa cor sempre que ____.',
+    ],
+    twins: [
+      'Duas receitas diferentes vão parar na mesma cor.',
+      'Escolha “Misturar tinta” e cores bem diferentes para os amigos. Siga com “Próximo passo” e depois desenhe duas criaturas nada parecidas, ambas vestindo o mesmo tom final.',
+      'Minhas criaturas descombinadas são secretamente parecidas porque as duas ____.',
+    ],
+    forecast: [
+      'Adivinhe o final antes de as tintas se encontrarem.',
+      'Escolha “Misturar tinta” e duas cores. Descreva o tom que você espera. Toque em “Próximo passo” até o fim e transforme o tom final em uma criatura imaginária.',
+      'Minha criatura se camufla perfeitamente no meio de ____.',
+    ],
+    comic: [
+      'Um gibi de amizade em três respingos.',
+      'Escolha “Misturar tinta” e as duas cores. Toque três vezes em “Próximo passo”. Faça um quadrinho para cada passo, com dois personagens cooperando em algo deliciosamente desnecessário.',
+      'No meu último quadrinho, os dois amigos finalmente ____.',
+    ],
+    sunsets: [
+      'Que horas são debaixo deste céu?',
+      'Escolha “Misturar tinta”. Pegue uma cor para o amanhecer e outra para o entardecer. Toque em “Próximo passo” até o fim. Imagine um céu onde a manhã e a noitinha se encontram.',
+      'No céu que dividimos, eu colocaria ____.',
+    ],
+    stamps: [
+      'Troquem rabiscos e criem monstros iguais.',
+      'Desenhe o mesmo círculo duas vezes. Coloque um par de orelhas em um e alguns dentes no outro. Troquem de folha ou de lugar. Acrescentem em cada um a parte que falta, no mesmo ponto.',
+      'Vou dar ao nosso monstro em comum ____.',
+    ],
+  },
   eyebrow: 'TEORIA DOS NÚMEROS',
   name: 'Um segredo gritado pela sala',
   tagline: 'Duas pessoas combinam um segredo enquanto todos escutam, e quem escuta continua sem descobrir.',

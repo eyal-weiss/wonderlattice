@@ -1,5 +1,39 @@
 /* Tres cables, sin retorno · palabras para el visitante (es). */
 Wonderlattice.defineText('phases', 'es', {
+  invitationContext:
+    'Tres corrientes alternas, separadas un tercio de ciclo, se anulan cuando son iguales. Cambia las cargas de las calles para despertar el cable de retorno compartido o mira cómo unas bobinas quietas crean un campo magnético que gira.',
+  invitations: {
+    balance: [
+      '¿Qué encendería las luces de tres calles?',
+      'Elige «Hervidores en una calle». Sube las corrientes de los cables 2 y 3 hasta que el retorno marque 0 A. Inventa una razón para que las tres calles necesiten tanta potencia.',
+      'Esta noche todas las casas dan energía a un ____.',
+    ],
+    compass: [
+      'Crea la coreografía de un giro y su marcha atrás sorpresa.',
+      'Elige «Un campo que gira», sigue la aguja de la brújula con la mano y luego pulsa «Intercambiar los cables 2 y 3». Convierte ambos movimientos en un bailecito.',
+      'Mi baile de marcha atrás se llama el ____.',
+    ],
+    nightlife: [
+      'Fiesta detrás de las ventanas',
+      'Elige «Equilibrado» y luego «Potencia». Cambia la corriente de una calle. Imagina una fiesta dentro de una casa de allí y representa con mímica la llegada que cambió las luces.',
+      'Las luces cambiaron cuando alguien trajo ____.',
+    ],
+    hands: [
+      'Conviértete en una criatura hecha de tres ondas.',
+      'Elige «Equilibrado» y selecciona «Corrientes» en «Mostrar». Sigue una onda con cada mano y añade un movimiento de cabeza para la tercera.',
+      'Mi criatura de tres ondas se mueve como un ____.',
+    ],
+    hills: [
+      'Levanta colinas alrededor de un pueblo imaginario.',
+      'Elige «Corrientes». Arrastra las puntas de las flechas o mueve los deslizadores para dar a cada cable una corriente distinta. Dibuja la onda blanca de la suma como el horizonte de tu pueblo.',
+      'Más allá de las colinas onduladas de mi pueblo está ____.',
+    ],
+    triangle: [
+      'Cierra una puerta secreta con tres flechas.',
+      'Dibuja tres flechas iguales desde un punto hacia las doce, las cuatro y las ocho de un reloj. Vuelve a dibujarlas encadenadas, punta con cola, sin cambiar su dirección, y decora el triángulo.',
+      'Mi puerta triangular se abre hacia ____.',
+    ],
+  },
   eyebrow: 'CORRIENTE TRIFÁSICA',
   name: 'Tres cables, sin retorno',
   tagline: 'Tres corrientes se persiguen alrededor de un círculo, y en cada instante suman cero.',

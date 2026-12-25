@@ -1,6 +1,6 @@
 # Project state
 
-Wonderlattice has 51 rooms in seven themes, in six languages (English, Hebrew, Spanish, Brazilian Portuguese, French
+Wonderlattice has 53 rooms in seven themes, in six languages (English, Hebrew, Spanish, Brazilian Portuguese, French
 and Arabic). Visitors can keep moments in My trail, share any
 room with its settings, show a room on a big screen or send it to phones with a QR code, make the text larger or raise
 the contrast, and send a message from the end of any explanation. It runs in the browser with no accounts or
@@ -22,14 +22,16 @@ This file is a changelog of the site, newest first. How the code fits together i
   to the activity on wonderlattice.com. The link includes the language and leaves out personal edits
   and settings. The explanation works without opening the link, including in the offline edition.
 
-- **Something to make** offers six creative invitations each in 36 rooms in all six languages. The second set
+- **Something to make** offers six creative invitations in each of the 53 rooms, in all six languages. The second set
   covers tiles, cake, waves, paper folding, fireflies and arches. The third set covers sunflowers,
   the puzzle cube, maps, matching, the staircase of sound and the leaning tower of blocks. The fourth set
   covers the Galton board, sending pictures through noise, the Möbius strip, heartbeat waves, food
   recommendations and square wheels. The fifth set covers bending the plane, treasure detection,
   billiards, handshakes, Julia sets and power lines. The sixth set covers dominoes, delayed feedback,
-  bridge bracing, weather twins, the chaos game and Hilbert’s hotel. Try a new idea, bring the
-  instructions to the drawing, or keep an idea in My trail.
+  bridge bracing, weather twins, the chaos game and Hilbert’s hotel. The remaining rooms invite visitors
+  to trace a city in a fingerprint, turn a Sudoku into a dance or draw a ghost that almost disappears
+  as they keep fewer numbers. Try a new idea, bring the instructions to the drawing, or keep an idea
+  in My trail.
   The optional prompt editor shows current settings separately. Edits stay in the room for the visit and are
   left out of shared links and saved ideas. The site makes no requests to an AI service.
 - **Every language has its own home page in search.** The home page told search engines that its Hebrew, Spanish,

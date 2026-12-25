@@ -1,5 +1,39 @@
 /* The triangle with three right angles · visitor-facing words (English). */
 Wonderlattice.defineText('globe', 'en', {
+  invitationContext:
+    'Carry an arrow around a triangle on a ball. The angles add up to more than 180°, and the arrow comes home pointing a different way.',
+  invitations: {
+    dance: [
+      'Your arrow comes home facing a new way.',
+      'Choose “Three right angles” and press “Walk it round again”. Turn the arrow’s journey into a three-step dance with a surprising pose at home.',
+      'My final pose for the returning arrow is the ____.',
+    ],
+    postcard: [
+      'An ant insists the world is flat.',
+      'Start with “An ant’s triangle”, then slowly raise “Size of the triangle”. Pause where the curve catches your eye and imagine sending a postcard from there.',
+      'My ant writes, “Everything seemed flat until I saw ____.”',
+    ],
+    sail: [
+      'Stretch a sail across a tiny planet.',
+      'Drag the triangle’s three corners into a sail you like. Turn the ball by dragging it, then invent a harbor waiting around the other side.',
+      'My curved sail carries passengers toward ____.',
+    ],
+    kingdom: [
+      'Four matching kingdoms could cover this planet.',
+      'Choose “A quarter of the ball” and drag the globe around. Design one of four matching kingdoms, including a peculiar custom for crossing its border.',
+      'Visitors crossing into my kingdom are welcomed with ____.',
+    ],
+    museum: [
+      'Open a museum of peculiar triangles.',
+      'Drag the corners to make a skinny triangle, then a roomy one. Watch how both meet the chart’s line and pick a favorite for your imaginary exhibit.',
+      'I’m calling my exhibit “The Triangle That ____.”',
+    ],
+    orange: [
+      'Three right turns on a ball',
+      'Trace a path on a ball with your finger. Start at the top, go to the equator, travel a quarter around it and return straight to the top.',
+      'At each right turn I’ll leave a tiny ____.',
+    ],
+  },
   eyebrow: 'CURVED SPACE',
   name: 'The triangle with three right angles',
   tagline: 'On a ball, a triangle can have three right angles, and an arrow carried round it comes home turned.',

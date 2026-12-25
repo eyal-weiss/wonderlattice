@@ -1,5 +1,39 @@
 /* El triángulo de tres ángulos rectos · palabras para el visitante (es). */
 Wonderlattice.defineText('globe', 'es', {
+  invitationContext:
+    'Lleva una flecha alrededor de un triángulo sobre una pelota. Los ángulos suman más de 180° y la flecha vuelve a casa apuntando hacia otro lado.',
+  invitations: {
+    dance: [
+      'Tu flecha vuelve a casa mirando hacia otro lado.',
+      'Elige «Tres ángulos rectos» y presiona «Dar otra vuelta». Convierte el viaje de la flecha en un baile de tres pasos con una pose sorprendente al llegar a casa.',
+      'Mi pose final para la flecha que regresa es ____.',
+    ],
+    postcard: [
+      'Una hormiga insiste en que el mundo es plano.',
+      'Empieza con «El triángulo de una hormiga» y sube despacio el «Tamaño del triángulo». Haz una pausa donde la curva te llame la atención e imagina que envías una postal desde allí.',
+      'Mi hormiga escribe «Todo parecía plano hasta que vi ____».',
+    ],
+    sail: [
+      'Despliega una vela sobre un planeta diminuto.',
+      'Arrastra las tres esquinas del triángulo hasta formar una vela que te guste. Arrastra la pelota para girarla e inventa un puerto que espera al otro lado.',
+      'Mi vela curva lleva pasajeros hacia ____.',
+    ],
+    kingdom: [
+      'Cuatro reinos iguales podrían cubrir este planeta.',
+      'Elige «Un cuarto de la pelota» y arrastra la pelota. Diseña uno de cuatro reinos iguales, con una costumbre peculiar para cruzar su frontera.',
+      'A quienes cruzan hacia mi reino se les da la bienvenida con ____.',
+    ],
+    museum: [
+      'Abre un museo de triángulos peculiares.',
+      'Arrastra las esquinas para hacer un triángulo flaco y luego uno amplio. Mira cómo ambos caen sobre la recta del gráfico y elige un favorito para tu exposición imaginaria.',
+      'Mi exposición se llamará «El triángulo que ____».',
+    ],
+    orange: [
+      'Tres giros en ángulo recto sobre una pelota',
+      'Traza con el dedo un camino en una pelota. Empieza arriba, baja al ecuador, recorre por él un cuarto de vuelta y regresa directo arriba.',
+      'En cada giro en ángulo recto dejaré ____ en miniatura.',
+    ],
+  },
   eyebrow: 'ESPACIO CURVO',
   name: 'El triángulo de tres ángulos rectos',
   tagline:

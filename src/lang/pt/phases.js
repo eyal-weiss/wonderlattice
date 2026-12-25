@@ -1,5 +1,39 @@
 /* Três fios, nenhum de volta · palavras para o visitante (pt). */
 Wonderlattice.defineText('phases', 'pt', {
+  invitationContext:
+    'Três correntes alternadas, defasadas em um terço de ciclo, se anulam quando são iguais. Mude as cargas das ruas para acordar o fio de retorno comum ou veja bobinas paradas criarem um campo magnético que gira.',
+  invitations: {
+    balance: [
+      'O que acenderia três ruas?',
+      'Escolha “Chaleiras numa rua”. Aumente as correntes nos fios 2 e 3 até o retorno marcar 0 A. Invente um motivo para as três ruas precisarem de tanta potência.',
+      'Hoje à noite, todas as casas estão dando energia a ____.',
+    ],
+    compass: [
+      'Coreografe um giro e sua reviravolta surpresa.',
+      'Escolha “Um campo que gira”, siga a agulha da bússola com a mão e depois aperte “Trocar os fios 2 e 3”. Transforme os dois movimentos numa dancinha.',
+      'Minha dança que vira ao contrário se chama ____.',
+    ],
+    nightlife: [
+      'Uma festa atrás das janelas',
+      'Escolha “Equilibrado” e depois “Potência”. Mude a corrente de uma rua. Imagine uma festa numa casa dessa rua e faça a mímica da chegada que mudou as luzes.',
+      'As luzes mudaram quando alguém trouxe ____.',
+    ],
+    hands: [
+      'Vire uma criatura feita de três ondas.',
+      'Escolha “Equilibrado” e selecione “Correntes” em “Mostrar”. Siga uma onda com cada mão e acrescente um movimento de cabeça para a terceira.',
+      'Minha criatura de três ondas se mexe como ____.',
+    ],
+    hills: [
+      'Erga colinas em volta de uma cidade imaginária.',
+      'Escolha “Correntes”. Arraste as pontas das setas ou mova os controles para dar a cada fio uma corrente diferente. Desenhe a onda branca da soma como o horizonte da sua cidade.',
+      'Além das colinas onduladas da minha cidade fica ____.',
+    ],
+    triangle: [
+      'Feche uma porta secreta com três setas.',
+      'Desenhe três setas iguais saindo de um ponto rumo às doze, quatro e oito horas. Redesenhe cada uma começando na ponta da anterior, sem mudar as direções, e enfeite o triângulo.',
+      'Minha porta triangular se abre para ____.',
+    ],
+  },
   eyebrow: 'ENERGIA TRIFÁSICA',
   name: 'Três fios, nenhum de volta',
   tagline: 'Três correntes se perseguem em volta de um círculo, e a cada instante somam zero.',

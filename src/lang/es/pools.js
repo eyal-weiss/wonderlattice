@@ -1,5 +1,39 @@
 /* Mil muestras, diez pruebas · palabras para el visitante (es). */
 Wonderlattice.defineText('pools', 'es', {
+  invitationContext:
+    'Esconde un brillo en un tubo de una gradilla imaginaria. Cada luz indica si un grupo contiene el brillo. Juntas, las luces escriben el número del tubo.',
+  invitations: {
+    fingers: [
+      'Convierte una fila de luces en una llamada a la puerta.',
+      'Elige «Un tubo que brilla» y toca un tubo o presiona «Esconder otro tubo». Lee las luces de izquierda a derecha. Da un golpecito por cada luz encendida y desliza la mano por cada una apagada.',
+      'Mi llamada secreta abre ____.',
+    ],
+    club: [
+      'Cada pocillo tiene un club muy peculiar.',
+      'Elige «Diez pruebas a la vez» y toca un pocillo para descubrir sus tubos. Estudia el patrón de sus miembros e inventa un uniforme o un saludo de club inspirado en él.',
+      'Los miembros del club de mi pocillo siempre ____.',
+    ],
+    island: [
+      'Dos brillos mandan tu mapa a un lugar extraño.',
+      'Elige «Dos tubos que brillan» y halla el número que escriben las luces. Trátalo como una isla misteriosa y cuenta cómo se enredaron dos pistas de un mapa imaginario.',
+      'Mi mapa del tesoro revuelto lleva a los exploradores a ____.',
+    ],
+    train: [
+      'Un tren nocturno con ventanas curiosas',
+      'Elige «Un tubo que brilla». Presiona «Esconder otro tubo» hasta que te guste el patrón. Imagina que los pocillos son ventanas de un tren y dibuja a un pasajero en una.',
+      'Detrás de mi ventana iluminada favorita, un pasajero está ____.',
+    ],
+    party: [
+      'Organiza una fiesta de farolillos para invitados imaginarios.',
+      'Elige «Una prueba para muchos». Pon el «Tamaño del grupo» por encima de 1 y presiona «Una multitud nueva». Imagina las mesas de una fiesta e inventa un ritual para las mesas a las que llaman para otro turno.',
+      'Cuando a una mesa le toca otro turno, mis invitados ____.',
+    ],
+    cards: [
+      'Monta un espectáculo para un número.',
+      'Haz tarjetas que valgan 1, 2 y 4. Elige algunas, escribe su suma y dales la vuelta. Inventa una forma de mostrar qué tarjetas elegiste usando solo luces.',
+      'En mi espectáculo de luces, la tarjeta del 4 se ilumina ____.',
+    ],
+  },
   eyebrow: 'PRUEBAS AGRUPADAS',
   name: 'Mil muestras, diez pruebas',
   tagline: 'Entre mil tubos, uno brilla. Diez pruebas, todas a la vez, dicen cuál.',

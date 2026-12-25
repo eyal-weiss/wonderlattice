@@ -1,5 +1,39 @@
 /* L’illusion de la punition · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('regress', 'fr', {
+  invitationContext:
+    'Félicitez ou grondez un lanceur de fléchettes et tenez le décompte du lancer suivant. Les reproches peuvent sembler puissants, car les très mauvais lancers sont souvent suivis de meilleurs de toute façon.',
+  invitations: {
+    nonsense: [
+      'Coachez un champion avec la seule sagesse de légumes imaginaires.',
+      'Choisissez « Vous coachez ». Avant de toucher « Féliciter » ou « Gronder », annoncez votre propre traduction farfelue, puis observez la fléchette suivante et continuez à coacher dans la peau de ce curieux mentor.',
+      'Mon légendaire conseil de coach est de ____.',
+    ],
+    superstition: [
+      'Inventez un rituel porte-bonheur un peu trop génial pour être honnête.',
+      'Choisissez « Vous coachez ». Après un lancer décevant, faites un geste rigolo et touchez « Gronder ». Sinon, touchez « Ne rien dire ». Observez la suite, puis appuyez sur « Montrer le câblage ».',
+      'Mon geste porte-bonheur sans la moindre preuve est de ____.',
+    ],
+    backwards: [
+      'Offrez une ovation aux pires lancers.',
+      'Choisissez « Vous coachez ». Touchez « Féliciter » après les petits scores, « Gronder » après les gros et « Ne rien dire » entre les deux. Servez-vous des décomptes pour illustrer un manuel de coaching à l’envers.',
+      'La première règle de mon manuel à l’envers est ____.',
+    ],
+    silent: [
+      'Le coach silencieux détient un merveilleux secret.',
+      'Choisissez « Vous coachez » et touchez « Ne rien dire » après chaque fléchette. Observez ce qui suit un petit score. Dessinez la mine d’un coach qui s’attribue le mérite de n’avoir rien fait.',
+      'Mon coach silencieux s’attribue le mérite en ____.',
+    ],
+    nudge: [
+      'Cette fois, les mots gentils ont vraiment un petit pouvoir.',
+      'Choisissez « L’éloge aide vraiment » et appuyez sur « Montrer le câblage ». Dessinez une petite machine qui ajoute ce coup de pouce. Donnez-lui un interrupteur et décidez quand l’actionner.',
+      'Ma machine à encouragements fonctionne grâce à ____.',
+    ],
+    sockshot: [
+      'Organisez le championnat de chaussettes le plus spectaculaire du monde.',
+      'Lancez des chaussettes roulées en boule vers un panier. Après un tir complètement raté, inventez un geste solennel de coach, relancez et dessinez les deux points de chute avant de choisir quelle légende raconter.',
+      'Ma légende du lancer de chaussettes commence quand ____.',
+    ],
+  },
   eyebrow: 'STATISTIQUE',
   name: 'L’illusion de la punition',
   tagline: 'Grondez un mauvais lancer, et le suivant est meilleur neuf fois sur dix. Les reproches n’y sont pour rien.',

@@ -1,4 +1,38 @@
 Wonderlattice.defineText('sample', 'es', {
+  invitationContext:
+    'Encuesta a una ciudad de juguete que elige entre naranja y azul. Compara encuestas al azar, de un solo barrio y de voluntarios, y luego descubre qué prefiere toda la población para ver por qué tener más respuestas aún puede engañar.',
+  invitations: {
+    headline: [
+      'Deja que un barrio escriba los titulares de la ciudad.',
+      'Toca cualquier barrio, pulsa «Preguntar una vez» y convierte el resultado en un titular enorme. Luego elige «Al azar», vuelve a preguntar y publica tu segunda edición.',
+      'El titular de mi segunda edición dice «La ciudad descubre ____».',
+    ],
+    dots: [
+      'Cría un bichito a base de pequeñas encuestas.',
+      'Elige «Al azar» en «Cómo preguntar» y pulsa «Preguntar 50 veces». Imagina una criatura con la forma de la nube de puntos y añade en el aire los rasgos que le faltan.',
+      'Mi criatura de puntos luce un magnífico ____.',
+    ],
+    decree: [
+      'Una encuesta diminuta. Un rey segurísimo.',
+      'Elige «Al azar», pon «Personas en cada encuesta» en el valor más pequeño y pulsa «Preguntar una vez». ¿Gana el naranja? Decreta algo a gritos. ¿Gana el azul? Algo en voz baja. Pregunta otra vez.',
+      'Mi decreto más ruidoso exige ____.',
+    ],
+    banner: [
+      'Monta un desfile para quienes no se han hecho oír.',
+      'Elige «Voluntarios», pulsa «Preguntar 50 veces» y luego activa «Mostrar qué prefiere la ciudad entera». Diseña una pancarta imaginaria que invite a la gente más callada a unirse a la conversación.',
+      'Mi pancarta para la gente más callada dice ____.',
+    ],
+    legend: [
+      'Funda una ciudad con una curiosa tradición.',
+      'Pulsa «Una ciudad nueva», toca un barrio y pulsa «Preguntar una vez». Deja que su preferencia por el naranja o el azul inspire una leyenda local sobre una tradición imaginaria.',
+      'En mi barrio pintan las puertas por culpa del legendario ____.',
+    ],
+    bowl: [
+      'Celebra unas elecciones dentro de un plato sopero.',
+      'Mezcla en un plato hondo papelitos marcados y sin marcar. Saca un puñadito sin mirar. Míralo, adivina la mezcla, devuelve los papelitos y prueba otra vez antes de contarlos todos.',
+      'Mis habitantes de papel están votando sobre ____.',
+    ],
+  },
   eyebrow: 'MUESTREO',
   name: 'Una cucharada de ciudad',
   tagline: 'Una encuesta enorme puede estar segura y equivocarse. Una pequeña al azar acierta más o menos.',

@@ -1,5 +1,39 @@
 /* Círculos sin fin · palabras para el visitante (es). */
 Wonderlattice.defineText('gasket', 'es', {
+  invitationContext:
+    'Cada hueco recibe el mayor círculo que quepa, sin fin. Haz zoom, toca y cambia el tamaño de los círculos iniciales. Con comienzos especiales, cada curvatura, es decir, uno dividido entre el radio, es un número entero.',
+  invitations: {
+    house: [
+      'Encuentra una casita entre los círculos.',
+      'Elige «Tercios», haz zoom en un hueco y toca un circulito que te guste. Adopta su curvatura como tu número de casa e imagina qué rodea la puerta principal.',
+      'Mi casa circular tiene un jardín lleno de ____.',
+    ],
+    snout: [
+      'Ahí abajo se esconde una cara graciosa.',
+      'Pulsa «Sumérgete» y explora hasta que varios círculos parezcan unos ojos o un hocico. Copia esa vista en papel y añade solo tres líneas tuyas.',
+      'Yo llamaría a mi criatura circular ____.',
+    ],
+    recipe: [
+      'Retoca un círculo e inventa una receta imposible.',
+      'Elige «Mitades» y arrastra un círculo inicial para agrandarlo un poco. Toca donde aparezcan los nuevos decimales y elige uno como medida absurdamente precisa para un plato imaginario.',
+      'Mi plato de precisión imposible tiene sabor a ____.',
+    ],
+    royals: [
+      'Descubre una familia real de círculos.',
+      'Elige «Cuartos» y toca un circulito. Busca los tres vecinos resaltados y el círculo a trazos. Inventa el escándalo familiar que los une.',
+      'En mi familia real el círculo a trazos es en secreto un ____.',
+    ],
+    film: [
+      'Dirige un viaje a un universo de bolsillo.',
+      'Elige «Mitades» y pulsa «Sumérgete». Pellizca, usa la rueda o + y − para encuadrar tu vista favorita. Narra la primera escena de una película.',
+      'Mi película empieza en lo más profundo del país de ____.',
+    ],
+    plates: [
+      'Llena un plato con un reino de círculos.',
+      'Traza un plato grande en papel y luego dos tapas más pequeñas dentro. Rellena los huecos con círculos más pequeños hechos a mano y decora uno como la capital.',
+      'La capital de mi reino circular es famosa por ____.',
+    ],
+  },
   eyebrow: 'CÍRCULOS QUE SE BESAN',
   name: 'Círculos sin fin',
   tagline: 'Llena cada hueco con el mayor círculo que quepa, para siempre, y cada círculo recibe un número entero.',

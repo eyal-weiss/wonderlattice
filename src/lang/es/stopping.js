@@ -2,6 +2,40 @@
 Wonderlattice.defineText('stopping', 'es', {
   concept: 'Problema de la secretaria',
   playQuestion: '¿Cuándo conviene elegir y dejar de buscar?',
+  invitationContext:
+    'Descubre 100 cartas una a una. Deja pasar las primeras 37 y luego toma la primera que las supere a todas. Así encuentras la más alta cerca del 37% de las veces.',
+  invitations: {
+    treasure: [
+      'Esta carta podría ser el último tesoro del dragón.',
+      'Pulsa «Cartas nuevas» y usa «Siguiente carta» para explorar. Imagina que cada número es un montón de oro y pulsa «Tomar esta carta» cuando tu dragón quiera plantarse.',
+      'Mi dragón deja de buscar porque ____.',
+    ],
+    nerve: [
+      'Fija tu regla de valentía antes de descubrir la primera carta.',
+      'Pulsa «Cartas nuevas». Decide en secreto cuántas cartas dejarás pasar al principio. Toma la primera que las supere a todas, o la última carta si ninguna lo logra. Inventa una excepción.',
+      'Romperé mi regla si ____.',
+    ],
+    rival: [
+      'Reta con tu instinto a un robot paciente.',
+      'Pon «Cartas que la regla solo mira» en el número que quieras, pulsa «Cartas nuevas» y juega por instinto. Al terminar la partida, compara tu carta con la que marca la regla.',
+      'Mi instinto merece un trofeo diminuto por ____.',
+    ],
+    skyline: [
+      'Tu partida terminada deja una ciudad muy extraña.',
+      'Pulsa «Cartas nuevas», avanza por el mazo y toma cualquier carta. Copia parte de la franja revelada como si fueran edificios y añade habitantes a la torre más alta y a la más baja.',
+      'En mi torre más alta vive ____.',
+    ],
+    picky: [
+      '¿Qué tan exigente es tu mascota imaginaria?',
+      'Imagina una mascota que elige cama. Compara el pico con «Me vale cualquiera de las 10 mejores» marcada y sin marcar. Dale a tu mascota una regla para decidirse.',
+      'Mi mascota no se conforma hasta que ____.',
+    ],
+    cups: [
+      'Diez papelitos, un premio y sin vuelta atrás',
+      'Escribe diez números distintos en papelitos. Mézclalos boca abajo. Dales la vuelta uno a uno y quédate con uno antes de ver el resto. Inventa un premio a juego.',
+      'Si me planto demasiado pronto, mi premio se convierte en ____.',
+    ],
+  },
   eyebrow: 'PARADA ÓPTIMA',
   name: 'Detente en el 37%',
   tagline:

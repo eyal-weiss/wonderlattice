@@ -1,5 +1,39 @@
 /* Agujas que saben π · palabras para el visitante (es). */
 Wonderlattice.defineText('needles', 'es', {
+  invitationContext:
+    'Sobre un suelo rayado llueven agujas y formas dobladas. Contar cuántas veces cruzan las líneas permite estimar π y revela una sorprendente conexión entre las caídas al azar y los círculos.',
+  invitations: {
+    ring: [
+      'Dos cruces, un ballet diminuto',
+      'Elige «Agujas sobre tablones» y luego «Anillo». Busca los dos cruces de un anillo. Desliza un anillo imaginario por la palma de tu mano y deja que dos dedos sigan esos cruces.',
+      'Cuando los cruces se acercan, mis dedos ____.',
+    ],
+    noodle: [
+      'La cena aterrizó por todo el suelo.',
+      'Elige «Dóblalas» y cambia la longitud. Haz una pausa si los fideos aún están cayendo. Escoge uno que cruce una línea e inventa por qué necesita pasar al otro lado.',
+      'Al otro lado, mi fideo espera encontrar ____.',
+    ],
+    stars: [
+      'Encuentra una constelación entre los tablones.',
+      'Elige «Agujas sobre tablones». Haz una pausa si las agujas aún están cayendo. Une algunas piezas brillantes con hilos imaginarios hasta que aparezca una criatura.',
+      'Mi constelación de tablones es ____ con codos muy puntiagudos.',
+    ],
+    race: [
+      'Narra la carrera entre tu estimación y π.',
+      'Elige «Agujas sobre tablones». Señala por encima o por debajo de π y presiona «Lanzar de nuevo». Sigue con el dedo el recorrido de la estimación y narra el giro más loco como en una transmisión deportiva.',
+      'En la curva más cerrada, gritaré ____.',
+    ],
+    suspect: [
+      'Entra en escena una respuesta sospechosamente perfecta.',
+      'Elige «Un científico con suerte». Busca un punto cercano a π. Escribe el titular que un científico podría publicar si nadie viera los demás puntos.',
+      'Debajo, en letra diminuta, confesaré ____.',
+    ],
+    strips: [
+      'Convierte una mesa en un juego de cruces.',
+      'Dibuja líneas muy separadas en un papel y deja caer suavemente tiras cortas de papel. Puntúa los cruces a tu manera e inventa un poder sorprendente para cada tira que no toque ninguna línea.',
+      'Una tira que descansa entre las líneas gana el poder de ____.',
+    ],
+  },
   eyebrow: 'PROBABILIDAD GEOMÉTRICA',
   name: 'Agujas que saben π',
   tagline: 'Deja caer agujas sobre un suelo de tablones y cuenta cuántas quedan cruzando una línea. Sale π.',

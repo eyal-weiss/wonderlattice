@@ -1,4 +1,38 @@
 Wonderlattice.defineText('fingerprint', 'fr', {
+  invitationContext:
+    'Touchez un bout de doigt pour lancer des vagues de crêtes. Là où les vagues se rencontrent grandit un motif qui ressemble à une empreinte digitale.',
+  invitations: {
+    meet: [
+      'Tracez une frontière sans la toucher.',
+      'Choisissez « À vous » et touchez deux fois le bout du doigt. Cherchez la couture entre les vagues. Ajoutez un troisième point pour envoyer la couture là où on ne l’attend pas.',
+      'Je veux que ma couture vienne enlacer ____.',
+    ],
+    map: [
+      'Toute une ville sur un seul bout de doigt',
+      'Choisissez « À vous » et touchez trois villages imaginaires. Pendant que les crêtes poussent, tracez un trajet sinueux entre deux villages et choisissez une cachette en chemin.',
+      'Au bout de mon chemin sinueux, les voyageurs trouvent ____.',
+    ],
+    twins: [
+      'Voici un jumeau qu’une petite différence trahit.',
+      'Choisissez « Boucle » et, une fois la pousse terminée, retenez un petit virage. Appuyez sur « Faire repousser » et fouillez le même quartier de l’empreinte jumelle.',
+      'Je reconnaîtrais mon jumeau préféré à son virage en forme de ____.',
+    ],
+    furrow: [
+      'Devenez minuscule et promenez-vous entre les crêtes.',
+      'Choisissez « À vous », poussez « Espacement des crêtes » vers un bout ou l’autre et touchez un point de départ. Explorez les sillons des yeux jusqu’à y imaginer un habitant.',
+      'Entre ces crêtes, je construis une maison pour ____ en miniature.',
+    ],
+    prize: [
+      'Offrez à une vague un prix follement grandiose.',
+      'Choisissez « Verticille » et vérifiez que « Montrer où les crêtes commencent » est coché. Modifiez « Avance de la première vague ». Dessinez une médaille qui suit le contour de la vague gagnante.',
+      'Au dos de ma médaille, je graverai ____.',
+    ],
+    pencil: [
+      'Faites pousser une empreinte en papier, un anneau à la fois.',
+      'Marquez trois départs sur une feuille. Tour à tour, tracez autour de chacun un anneau plus large, en arrêtant les traits là où des voisins se rencontrent, puis ajoutez vos propres virages et petites fourches.',
+      'Là où mes crêtes se serrent, je cacherai ____ en miniature.',
+    ],
+  },
   eyebrow: 'PEAU',
   name: 'Faire pousser une empreinte',
   tagline: 'Personne ne la dessine : les crêtes poussent d’elles-mêmes en verticilles, boucles et arcs.',

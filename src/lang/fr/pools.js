@@ -1,5 +1,39 @@
 /* Mille échantillons, dix tests · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('pools', 'fr', {
+  invitationContext:
+    'Cachez une lueur dans un tube d’un portoir imaginaire. Chaque lumière dit si un groupe contient la lueur. Ensemble, les lumières écrivent le numéro du tube.',
+  invitations: {
+    fingers: [
+      'Transformez une rangée de lumières en toc-toc.',
+      'Choisissez « Un tube lumineux » et touchez un tube ou appuyez sur « Cacher la lueur ailleurs ». Lisez les lumières de gauche à droite. Tapez pour une lumière allumée, glissez pour une éteinte.',
+      'Mon toc-toc secret ouvre ____.',
+    ],
+    club: [
+      'Chaque puits a son drôle de petit club.',
+      'Choisissez « Dix tests à la fois » et touchez un puits pour révéler ses tubes. Étudiez qui en fait partie, puis inventez un uniforme ou une poignée de main de club inspirés de ce motif.',
+      'Les membres du club de mon puits ____ toujours.',
+    ],
+    island: [
+      'Deux lueurs envoient votre carte dans un drôle d’endroit.',
+      'Choisissez « Deux tubes lumineux » et trouvez le numéro que les lumières écrivent. Voyez-y une île mystère et racontez comment deux indices d’une carte imaginaire se sont emmêlés.',
+      'Ma carte au trésor tout embrouillée mène les explorateurs vers ____.',
+    ],
+    train: [
+      'Un train de nuit aux curieuses fenêtres',
+      'Choisissez « Un tube lumineux ». Appuyez sur « Cacher la lueur ailleurs » jusqu’à ce que le motif vous plaise. Imaginez que les puits sont les fenêtres d’un train et dessinez un passager dans l’une d’elles.',
+      'Derrière ma fenêtre allumée préférée, un passager est ____.',
+    ],
+    party: [
+      'Donnez une fête aux lanternes pour des invités imaginaires.',
+      'Choisissez « Un test pour plusieurs ». Réglez « Taille des groupes » au-dessus de 1, puis appuyez sur « Une nouvelle foule ». Imaginez des tables de fête et inventez un rituel pour les tables rappelées pour un autre tour.',
+      'Quand une table a droit à un autre tour, mes invités ____.',
+    ],
+    cards: [
+      'Montez un spectacle en l’honneur d’un nombre.',
+      'Fabriquez des cartes valant 1, 2 et 4. Choisissez-en quelques-unes, écrivez leur somme et retournez-les. Inventez une façon de montrer les cartes choisies uniquement avec des lumières.',
+      'Dans mon spectacle de lumières, la carte 4 illumine ____.',
+    ],
+  },
   eyebrow: 'TESTS GROUPÉS',
   name: 'Mille échantillons, dix tests',
   tagline: 'Un tube sur mille brille. Dix tests, lancés en même temps, disent lequel.',

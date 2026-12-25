@@ -1,5 +1,39 @@
 /* O triângulo com três ângulos retos · palavras para o visitante (pt). */
 Wonderlattice.defineText('globe', 'pt', {
+  invitationContext:
+    'Leve uma seta em volta de um triângulo numa bola. Os ângulos somam mais de 180°, e a seta volta para casa apontando para outro lado.',
+  invitations: {
+    dance: [
+      'Sua seta volta virada de um jeito novo.',
+      'Escolha “Três ângulos retos” e pressione “Dar a volta de novo”. Transforme a viagem da seta numa dança de três passos com uma pose surpreendente na chegada.',
+      'Minha pose final para a seta que volta é ____.',
+    ],
+    postcard: [
+      'Uma formiga insiste que o mundo é plano.',
+      'Comece com “O triângulo da formiga” e aumente devagar o “Tamanho do triângulo”. Pare onde a curva chamar sua atenção e imagine enviar um cartão-postal de lá.',
+      'Minha formiga escreve, “Tudo parecia plano até eu ver ____”.',
+    ],
+    sail: [
+      'Estique uma vela sobre um planeta minúsculo.',
+      'Arraste os três cantos do triângulo até formar uma vela do seu gosto. Arraste a bola para girá-la e invente um porto esperando do outro lado.',
+      'Minha vela curva leva passageiros rumo a ____.',
+    ],
+    kingdom: [
+      'Quatro reinos iguais poderiam cobrir este planeta.',
+      'Escolha “Um quarto da bola” e arraste o globo para girá-lo. Crie um dos quatro reinos iguais, com um costume peculiar para cruzar a fronteira.',
+      'Quem cruza a fronteira do meu reino é recebido com ____.',
+    ],
+    museum: [
+      'Abra um museu de triângulos peculiares.',
+      'Arraste os cantos para fazer um triângulo magrinho e depois um espaçoso. Veja como os dois caem na reta do gráfico e escolha um favorito para sua exposição imaginária.',
+      'Minha exposição vai se chamar “O Triângulo que ____”.',
+    ],
+    orange: [
+      'Três viradas à direita numa bola',
+      'Trace um caminho numa bola com o dedo. Comece no topo, vá até o equador, percorra um quarto de volta por ele e volte direto ao topo.',
+      'Em cada virada à direita, vou deixar um pequenino ____.',
+    ],
+  },
   eyebrow: 'ESPAÇO CURVO',
   name: 'O triângulo com três ângulos retos',
   tagline: 'Numa bola, um triângulo pode ter três ângulos retos, e uma seta levada ao redor dele volta girada.',

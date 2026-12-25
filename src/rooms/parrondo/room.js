@@ -578,6 +578,8 @@
     nudge: t.nudge,
     connection: { ...t.connection, go: 'dice' },
 
+    awayIdeas: ['ladder'],
+    invitationStart: (s) => [nameOf(s), s.buckets && t.buckets].filter(Boolean).join('\n'),
     defaults: { mode: RACE, pattern: DEFAULT_PATTERN, buckets: false, seed: 1 },
     ranges: {
       mode: [0, RACE, 'integer'],

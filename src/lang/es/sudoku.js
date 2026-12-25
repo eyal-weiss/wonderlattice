@@ -1,4 +1,38 @@
 Wonderlattice.defineText('sudoku', 'es', {
+  invitationContext:
+    'Un sudoku diminuto de cuatro por cuatro usa colores, formas o dígitos. Cada fila, columna y bloque tiene los cuatro una sola vez. Ver cómo desaparecen las posibilidades revela la lógica que hay bajo las etiquetas.',
+  invitations: {
+    fork: [
+      'Un sudoku, dos finales. Tú diriges ambos.',
+      'Elige «Dos respuestas» y pulsa «Dar un paso lógico» hasta que no haya ninguno obligado. Termina una versión, usa «Deshacer» para volver a la bifurcación y monta la otra.',
+      'Mis dos finales son mundos paralelos donde cambia ____.',
+    ],
+    dance: [
+      'Convierte cuatro formas en una coreografía.',
+      'Elige «Un comienzo suave» y luego «Formas». Dale un movimiento a cada símbolo. Pulsa «Dar un paso lógico» varias veces y suma a tu coreografía el movimiento de cada símbolo nuevo.',
+      'El movimiento estrella de mi rombo es el ____.',
+    ],
+    magic: [
+      'Haz desaparecer posibilidades como por arte de magia.',
+      'Elige «Un comienzo suave», toca una casilla vacía y coloca un símbolo. Mira cómo se apagan las marcas cercanas e inventa un gesto y un hechizo para tu próxima jugada.',
+      'Mi hechizo de desaparición empieza con la palabra ____.',
+    ],
+    stars: [
+      'Convierte los vínculos ocultos en un mapa estelar.',
+      'Pulsa «Mostrar la red» y elige una casilla. Recorre con el dedo un camino por casillas unidas e inventa una constelación con la figura que hayas trazado.',
+      'Bautizo mi nueva constelación como la ____.',
+    ],
+    quilt: [
+      'Cose una colcha con un sudoku resuelto.',
+      'Elige «Un comienzo suave». Da dos pasos lógicos y luego coloca tú algunos símbolos. Cambia a «Formas» y dibuja una tela distinta para cada forma.',
+      'La tela que elijo para mis círculos es ____.',
+    ],
+    drawer: [
+      'Saquea un cajón en busca de piezas.',
+      'Dibuja una cuadrícula de cuatro por cuatro. Coloca cuatro tipos de objetos para que cada fila, columna y bloque de dos por dos tenga los cuatro. Esconde algunas piezas. Las demás son pistas.',
+      'El tema secreto de mi colección de rompecabezas es ____.',
+    ],
+  },
   eyebrow: 'LÓGICA · GRAFOS',
   name: 'El sudoku, sin secretos',
   tagline: 'Un rompecabezas de números donde los números nunca importaron.',

@@ -1,5 +1,39 @@
 // El texto fijo de la página (index.html, elementos marcados con data-t).
 Wonderlattice.defineText('shots', 'es', {
+  invitationContext:
+    'Cambia cuántos tiros de cerca y de lejos hacen dos jugadores. Uno puede lograr un porcentaje mejor en ambas distancias y aun así ir por detrás en total, porque cada uno tiene una mezcla de tiros distinta.',
+  invitations: {
+    headline: [
+      'Dos ganadores se pelean por un titular',
+      'Elige «Mezcla sesgada». Entrevista al ganador en total y deja que el otro jugador interrumpa con los dos resultados que el ganador no mencionó.',
+      'Mi titular para esta victoria al revés es «____».',
+    ],
+    twist: [
+      'Cambia la mezcla de tiros. ¡Que entre la repetición en cámara lenta!',
+      'Elige «Mezcla sesgada» y presiona «Intercambiar la mezcla». Representa en cámara lenta la repetición del momento en que cambia el líder.',
+      'La primera persona en notar el cambio es ____.',
+    ],
+    cheer: [
+      'Dirige a una multitud con los controles de tiros.',
+      'Deja a un jugador solo con tiros de cerca llevando a cero sus tiros de lejos. Inventa una señal del público para un resultado que falta. Devuélvele diez intentos de lejos y cambia la señal.',
+      'Cuando falta un marcador, mi público ____.',
+    ],
+    creature: [
+      'Encuentra un animal entre los aciertos y los fallos.',
+      'Elige «Mezcla extrema» y traza un animal imaginario a través de los puntos rellenos y huecos de la cancha. Haz que al menos un punto hueco sea un ojo, una pata o una cola.',
+      'En mi criatura de la cancha, un punto hueco se convierte en su ____.',
+    ],
+    finish: [
+      'Prepara un final de foto. Inventa el desempate.',
+      'Mueve las cantidades de tiros hasta que los porcentajes totales estén tan parejos como quieras. Diseña un desempate divertido que premie algo que estos marcadores ignoran por completo.',
+      'Mi desempate da un punto por ____ de primerísima calidad.',
+    ],
+    tournament: [
+      'Un partido, dos portadas',
+      'Dibuja dos marcadores. Un jugador acierta 2 de 2 de cerca y 3 de 8 de lejos. El otro acierta 7 de 8 de cerca y 0 de 2 de lejos. Inventa titulares rivales.',
+      'Mi titular favorito omite ____.',
+    ],
+  },
   concept: 'Paradoja de Simpson',
   playQuestion: '¿Puede perder en total quien tira mejor?',
   eyebrow: 'ESTADÍSTICA',

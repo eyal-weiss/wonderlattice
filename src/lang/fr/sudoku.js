@@ -1,4 +1,38 @@
 Wonderlattice.defineText('sudoku', 'fr', {
+  invitationContext:
+    'Un mini-sudoku de quatre sur quatre se joue avec des couleurs, des formes ou des chiffres. Chaque ligne, colonne et bloc contient les quatre une fois. Voir des possibilités disparaître révèle la logique sous les étiquettes.',
+  invitations: {
+    fork: [
+      'Une grille, deux fins. Vous dirigez les deux.',
+      'Choisissez « Deux solutions » et appuyez sur « Faire une étape logique » jusqu’à ce que plus rien ne soit imposé. Terminez une version, utilisez « Annuler » pour revenir à la bifurcation, puis mettez l’autre en scène.',
+      'Mes deux fins sont des mondes parallèles où ____ change.',
+    ],
+    dance: [
+      'Quatre formes, une chorégraphie.',
+      'Choisissez « Un début en douceur », puis « Formes ». Donnez un mouvement à chaque symbole. Appuyez quelques fois sur « Faire une étape logique » en ajoutant à votre danse le mouvement de chaque nouveau symbole.',
+      'Le pas fétiche de mon losange s’appelle ____.',
+    ],
+    magic: [
+      'Faites disparaître des choix comme par magie.',
+      'Choisissez « Un début en douceur », touchez une case vide et placez un symbole. Regardez les marques voisines s’estomper, puis inventez un geste et une formule pour le prochain placement.',
+      'Ma formule d’escamotage commence par le mot ____.',
+    ],
+    stars: [
+      'Des liens cachés à la carte du ciel.',
+      'Appuyez sur « Montrer le réseau » et choisissez une case. Suivez du doigt un chemin à travers des cases liées, puis inventez une constellation à partir de la forme obtenue.',
+      'Je baptise ma nouvelle constellation ____.',
+    ],
+    quilt: [
+      'D’une grille résolue, cousez un patchwork.',
+      'Choisissez « Un début en douceur ». Faites deux étapes logiques, puis placez vous-même quelques symboles. Passez à « Formes » et dessinez un tissu différent pour chaque forme.',
+      'Le tissu que je choisis pour mes cercles est ____.',
+    ],
+    drawer: [
+      'Pillez un tiroir pour trouver des pièces.',
+      'Dessinez une grille de quatre sur quatre. Disposez quatre sortes d’objets pour que chaque ligne, colonne et bloc de deux sur deux contienne les quatre. Cachez quelques pièces. Les autres sont les indices.',
+      'Le thème secret de ma collection de casse-têtes est ____.',
+    ],
+  },
   eyebrow: 'LOGIQUE · GRAPHES',
   name: 'Le sudoku en transparence',
   tagline: 'Un casse-tête de chiffres où les chiffres n’ont jamais compté.',

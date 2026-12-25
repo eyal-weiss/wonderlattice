@@ -1,5 +1,39 @@
 /* Des aiguilles qui connaissent π · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('needles', 'fr', {
+  invitationContext:
+    'Des aiguilles et des formes tordues pleuvent sur un plancher ligné. Compter les lignes qu’elles croisent permet d’estimer π et révèle un lien surprenant entre les chutes au hasard et les cercles.',
+  invitations: {
+    ring: [
+      'Deux croisements, un tout petit ballet',
+      'Choisissez « Aiguilles sur planches », puis « Anneau ». Trouvez les deux croisements d’un anneau. Faites glisser un anneau imaginaire sur votre paume, en suivant ces croisements du bout de deux doigts.',
+      'Quand les croisements se rapprochent, mes doigts ____.',
+    ],
+    noodle: [
+      'Le dîner a atterri partout sur le plancher.',
+      'Choisissez « Tordez-les » et changez la longueur. Mettez en pause si les nouilles tombent encore. Prenez-en une à cheval sur une ligne et inventez pourquoi elle doit passer de l’autre côté.',
+      'De l’autre côté, ma nouille espère trouver ____.',
+    ],
+    stars: [
+      'Trouvez une constellation sur le plancher.',
+      'Choisissez « Aiguilles sur planches ». Mettez en pause si les aiguilles tombent encore. Reliez quelques pièces lumineuses avec des fils imaginaires jusqu’à voir apparaître une créature.',
+      'Ma constellation de plancher représente ____ aux coudes très pointus.',
+    ],
+    race: [
+      'Commentez la course entre votre pari et π.',
+      'Choisissez « Aiguilles sur planches ». Pointez le doigt au-dessus ou en dessous de π, puis appuyez sur « Relancer ». Suivez le tracé de l’estimation et racontez son virage le plus fou comme un commentateur sportif.',
+      'Au virage le plus serré, je crierai ____.',
+    ],
+    suspect: [
+      'Une réponse un peu trop parfaite entre en scène.',
+      'Choisissez « Un savant chanceux ». Trouvez un point proche de π. Écrivez le gros titre qu’un savant pourrait publier si personne ne voyait les autres points.',
+      'En tout petit juste en dessous, j’avouerai ____.',
+    ],
+    strips: [
+      'Transformez une table en jeu de croisements.',
+      'Tracez des lignes bien espacées sur du papier et lâchez doucement de courtes bandes de papier. Comptez les croisements à votre façon et inventez un pouvoir surprenant pour toute bande qui ne touche aucune ligne.',
+      'Une bande posée entre les lignes reçoit de moi le pouvoir de ____.',
+    ],
+  },
   eyebrow: 'PROBABILITÉS GÉOMÉTRIQUES',
   name: 'Des aiguilles qui connaissent π',
   tagline: 'Lâchez des aiguilles sur un plancher et comptez celles qui tombent à cheval sur une ligne. Il en sort π.',

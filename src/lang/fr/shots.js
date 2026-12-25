@@ -1,5 +1,39 @@
 // The fixed text of the page (index.html, elements marked data-t).
 Wonderlattice.defineText('shots', 'fr', {
+  invitationContext:
+    'Changez le nombre de tirs de près et de loin de deux joueurs. L’un peut avoir un meilleur pourcentage aux deux distances et pourtant être derrière au total, car leurs mélanges de tirs diffèrent.',
+  invitations: {
+    headline: [
+      'Deux vainqueurs se disputent un seul gros titre',
+      'Choisissez « Mélange déséquilibré ». Interviewez le vainqueur au total, puis laissez l’autre l’interrompre avec les deux résultats que le vainqueur a passés sous silence.',
+      'Mon gros titre pour cette victoire à l’envers est « ____ ».',
+    ],
+    twist: [
+      'Le mélange de tirs change. Place au ralenti !',
+      'Choisissez « Mélange déséquilibré » et appuyez sur « Échanger les mélanges ». Mimez au ralenti le moment où la tête change de mains.',
+      'La première personne à remarquer le changement est ____.',
+    ],
+    cheer: [
+      'Dirigez une foule avec les curseurs de tirs.',
+      'Ne laissez à un joueur que des tirs de près en glissant ses tirs de loin jusqu’à zéro. Inventez un signal de foule pour un résultat absent. Remettez dix tirs et changez de signal.',
+      'Quand un score disparaît, ma foule ____.',
+    ],
+    creature: [
+      'Trouvez un animal parmi les tirs réussis et manqués.',
+      'Choisissez « Mélange extrême » et tracez un animal imaginaire à travers les points pleins et creux du terrain. Faites d’au moins un point creux un œil, une patte ou une queue.',
+      'Chez ma créature du terrain, un point creux sert de ____.',
+    ],
+    finish: [
+      'Organisez une photo-finish. Inventez comment départager.',
+      'Réglez les nombres de tirs pour rapprocher les pourcentages au total autant que vous voulez. Imaginez un départage rigolo qui récompense une chose que ces classements ignorent complètement.',
+      'Mon départage accorde un point à la plus belle démonstration de ____.',
+    ],
+    tournament: [
+      'Un match, deux unes de journal',
+      'Dessinez deux feuilles de score. Un joueur réussit 2 tirs sur 2 de près et 3 sur 8 de loin. L’autre réussit 7 sur 8 de près et 0 sur 2 de loin. Inventez des gros titres rivaux.',
+      'Mon gros titre préféré oublie de dire ____.',
+    ],
+  },
   concept: 'Paradoxe de Simpson',
   playQuestion: 'Le meilleur tireur peut-il perdre au classement général ?',
   eyebrow: 'STATISTIQUE',

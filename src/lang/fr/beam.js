@@ -1,5 +1,39 @@
 /* La règle sur la tranche · les mots vus par le visiteur (fr). */
 Wonderlattice.defineText('beam', 'fr', {
+  invitationContext:
+    'Peignez la section d’une poutre d’acier et regardez-la fléchir sous un poids. De l’acier d’un seul tenant placé plus loin au-dessus et en dessous du milieu rend la poutre bien plus rigide.',
+  invitations: {
+    creature: [
+      'Donnez aux carrés d’acier une silhouette merveilleusement étrange.',
+      'Appuyez sur « Effacer ». Créez une créature avec au maximum 24 carrés d’acier qui se touchent par les côtés. Essayez de réduire la flèche en gardant son trait le plus reconnaissable.',
+      'Je garde ____ de ma forme, même si cela ajoute un peu de flèche.',
+    ],
+    magic: [
+      'Un quart de tour. Un tour de magie spectaculaire.',
+      'Choisissez « Une planche à plat » et inventez un geste de magicien. Terminez-le en appuyant sur « Tourner de 90° », puis dévoilez la nouvelle flèche avec une révérence théâtrale.',
+      'Avant de tourner, j’annoncerai le mot magique « ____ ».',
+    ],
+    nibble: [
+      'Grignotez une poutre en I pour en faire autre chose.',
+      'Choisissez « Une poutre en I » et touchez des carrés un à un pour les retirer. Observez la flèche après chaque bouchée imaginaire et utilisez « Annuler » dès qu’un grignotage va trop loin.',
+      'Ma forme restante ferait un en-cas parfait pour ____.',
+    ],
+    reunion: [
+      'Coupez la poutre, puis organisez les retrouvailles.',
+      'Choisissez « Une poutre en I » et touchez un carré de la partie fine du milieu pour le retirer. Observez la flèche changer. Peignez un nouveau lien entre les deux moitiés.',
+      'Je réunirai les deux morceaux avec ____.',
+    ],
+    lucky: [
+      'Réglez une poutre sur votre nombre porte-bonheur.',
+      'Choisissez un nombre de 2 à 30. Appuyez sur « Effacer », puis peignez et retouchez des carrés reliés jusqu’à ce que la flèche en millimètres s’en approche autant que vous voulez.',
+      'Mon objectif porte-bonheur, ce sont ____ millimètres de flèche glorieuse.',
+    ],
+    fold: [
+      'Pliez une bande plate pour en faire un pont.',
+      'Posez une bande de papier sur deux livres. Pliez une bande identique dans le sens de la longueur, comme vous voulez, et franchissez le même vide. Essayez d’envoyer un passager en papier sur les deux.',
+      'Mon pont de papier attend de voir traverser ____ en miniature.',
+    ],
+  },
   eyebrow: 'POUTRES',
   name: 'La règle sur la tranche',
   tagline:

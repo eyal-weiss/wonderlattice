@@ -474,6 +474,11 @@
     connection: { ...t.connection, go: 'storm' },
 
     // mode: 0 paint, 1 clock arithmetic; step: 0 … 3; clock: which clock size; a, b: secret numbers; pa, pb: secret paints.
+    awayIdeas: ['stamps'],
+    invitationStart: (s) =>
+      [t.modeLabel + ' ' + t.modes[s.mode], s.mode === 1 && t.clockLabel + ' ' + t.clockOption(clockOf(s).p), status(s)]
+        .filter(Boolean)
+        .join('\n'),
     defaults: { mode: 0, step: 0, clock: 1, a: 4, b: 3, pa: 0, pb: 1 },
     ranges: {
       mode: [0, 1, 'integer'],

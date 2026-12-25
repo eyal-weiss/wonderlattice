@@ -1,5 +1,39 @@
 /* La ilusión del castigo · palabras para el visitante (es). */
 Wonderlattice.defineText('regress', 'es', {
+  invitationContext:
+    'Elogia o regaña a quien lanza dardos y anota cómo sale el siguiente tiro. Regañar puede parecer poderoso porque, después de un tiro inusualmente malo, suele venir uno mejor de todos modos.',
+  invitations: {
+    nonsense: [
+      'Entrena a un campeón usando solo sabiduría vegetal imaginaria.',
+      'Elige «Entrenas tú». Antes de tocar «Elogiar» o «Regañar», anuncia tu propia traducción disparatada, mira el siguiente dardo y sigue entrenando en la piel de este peculiar mentor.',
+      'Mi legendario consejo de entrenador es ____.',
+    ],
+    superstition: [
+      'Inventa un ritual de la suerte sospechosamente brillante.',
+      'Elige «Entrenas tú». Tras un tiro decepcionante, haz un gesto tontorrón y toca «Regañar». Si no, toca «No decir nada». Mira qué pasa después y pulsa «Mostrar el cableado».',
+      'Mi jugada de la suerte, sin ninguna prueba, es ____.',
+    ],
+    backwards: [
+      'Dedica una ovación de pie a los peores tiros.',
+      'Elige «Entrenas tú». Toca «Elogiar» tras las puntuaciones bajas, «Regañar» tras las altas y «No decir nada» con las intermedias. Usa los recuentos para ilustrar un manual de entrenamiento al revés.',
+      'La primera regla de mi manual al revés es ____.',
+    ],
+    silent: [
+      'El entrenador callado tiene un secreto maravilloso.',
+      'Elige «Entrenas tú» y toca «No decir nada» después de cada dardo. Mira qué sigue a una puntuación baja. Dibuja la cara de un entrenador que se atribuye el mérito por no hacer nada.',
+      'Mi entrenador callado se atribuye el mérito ____.',
+    ],
+    nudge: [
+      'Ahora las palabras amables sí tienen un poquito de poder.',
+      'Elige «El elogio sí ayuda» y pulsa «Mostrar el cableado». Dibuja una maquinita que dé el empujón extra. Ponle un interruptor y decide cuándo accionarlo.',
+      'Mi máquina de dar ánimos funciona con ____.',
+    ],
+    sockshot: [
+      'Organiza el campeonato de calcetines más dramático del mundo.',
+      'Lanza calcetines hechos una bola hacia una cesta. Tras un fallo garrafal, inventa un gesto ceremonial de entrenador, lanza otra vez y dibuja dónde cayeron los dos antes de decidir qué leyenda contar.',
+      'Mi leyenda del lanzamiento de calcetines empieza cuando ____.',
+    ],
+  },
   eyebrow: 'ESTADÍSTICA',
   name: 'La ilusión del castigo',
   tagline: 'Regaña un mal tiro y el siguiente sale mejor, nueve veces de cada diez. El regaño no hizo nada.',

@@ -1,5 +1,39 @@
 /* A thousand samples, ten tests · visitor-facing words (English). */
 Wonderlattice.defineText('pools', 'en', {
+  invitationContext:
+    'Hide a glow in one tube on a pretend rack. Each light tells whether a group contains the glow. Together the lights spell the tube’s number.',
+  invitations: {
+    fingers: [
+      'Turn a row of lights into a knock.',
+      'Choose “One glowing tube” and tap a tube or press “Hide a new tube”. Read the lights from left to right. Tap for light, slide for dark.',
+      'My secret knock opens a ____.',
+    ],
+    club: [
+      'Every well has a peculiar little club.',
+      'Choose “Ten tests at once” and tap a well to reveal its tubes. Study the membership pattern, then invent a club uniform or handshake inspired by it.',
+      'Members of my well’s club always ____.',
+    ],
+    island: [
+      'Two glows send your map somewhere strange.',
+      'Choose “Two glowing tubes” and find the number the lights spell. Treat it as a mystery island and tell how two pretend map clues got tangled.',
+      'My mixed-up treasure map leads explorers to ____.',
+    ],
+    train: [
+      'A night train with curious windows',
+      'Choose “One glowing tube”. Press “Hide a new tube” until you like the pattern. Imagine the wells as train windows and sketch a passenger in one.',
+      'Behind my favorite lit window, a passenger is ____.',
+    ],
+    party: [
+      'Throw a lantern party for pretend guests.',
+      'Choose “One test for many”. Set “Pool size” above 1, then press “A new crowd”. Imagine party tables and invent a ritual for tables called back for another turn.',
+      'When a table gets another turn, my guests ____.',
+    ],
+    cards: [
+      'Put on a show for a number.',
+      'Make cards worth 1, 2 and 4. Pick a few, write their sum and turn them over. Invent a way to show which cards you picked using only lights.',
+      'In my light show, the 4 card lights up ____.',
+    ],
+  },
   eyebrow: 'GROUP TESTING',
   name: 'A thousand samples, ten tests',
   tagline: 'One tube in a thousand is glowing. Ten tests, all at once, say which.',

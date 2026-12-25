@@ -886,6 +886,15 @@
     connection: { ...t.connection, go: 'plane' },
 
     // The three corners, as latitude and longitude in degrees.
+    awayIdeas: ['orange'],
+    invitationStart: (s) => {
+      const m = measure(s);
+      return [
+        t.presets[presetIndex(s)]?.name ?? t.yourOwn,
+        t.status(degrees(m.rounded.total, m.digits)),
+        t.shareOf(percent(m.share)),
+      ].join('\n');
+    },
     defaults: { ...presetSettings[0] },
     ranges: range,
     defaultPreset: 0,

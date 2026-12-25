@@ -2,6 +2,40 @@
 Wonderlattice.defineText('cheaters', 'en', {
   concept: 'Prisoner’s dilemma',
   playQuestion: 'Can cooperation survive when cheating pays more?',
+  invitationContext:
+    'Each player on a grid cooperates or cheats, then copies the highest scorer nearby. Switch cells and watch this simple rule weave intricate, shifting patterns where cooperation can survive.',
+  invitations: {
+    monogram: [
+      'Plant your initial in the rug.',
+      'Choose “One cheater” and pause if the grid is moving. Tap cells to draw your initial. Press “Next generation” until you find a crest you would wear.',
+      'My crest belongs to the House of ____.',
+    ],
+    mirror: [
+      'One tap, and the mirror breaks.',
+      'Choose “One cheater,” let the mirrored pattern grow, then tap one off-center cell. Follow the disturbance and pick a new shape for your flag.',
+      'My flag celebrates the mysterious ____.',
+    ],
+    weather: [
+      'A storm in one corner',
+      'Press “Add a stray cheater”. Pause if the grid is moving. Watch one corner as you press “Next generation” a few times. Deliver a dramatic weather report.',
+      'Tonight over my corner, expect ____.',
+    ],
+    mood: [
+      'Turn temptation into a mood dial.',
+      'Move the “Temptation” slider, press “Add a stray cheater,” and watch the grid. Try another setting, then keep the pattern that best matches your mood.',
+      'My mood today looks like a rug made of ____.',
+    ],
+    refuge: [
+      'Can a fence survive one generation?',
+      'Choose “A mixed crowd”. Pause if needed. Tap individual cells to build a wall around one cheater. Press “Next generation” and redesign whatever survives.',
+      'My wall has a gate that opens whenever ____.',
+    ],
+    coins: [
+      'Run a tiny revolution with coins.',
+      'Arrange coins in a square, heads cooperating and tails cheating. Invent a rule for copying neighbors, decide every change first, then turn the coins over together.',
+      'In my coin village, everyone copies whoever ____.',
+    ],
+  },
   eyebrow: 'COOPERATION',
   name: 'Kaleidoscope of cheaters',
   tagline: 'One cheater among cooperators, one simple rule, and a rug of war and peace that keeps changing.',
